@@ -1,0 +1,18 @@
+{
+  "notes": "Admin manual overrides merged cleanly on top of Miraheze synced JSON (Option 3). Use this file to patch any wiki typos or '?' placeholder values between syncs.",
+  "pans": [],
+  "shovels": [],
+  "equipment": [
+    {
+      "id": "ring-of-ra",
+      "stats": {
+        "luck": { "min": 450, "max5": 800, "max6": 880, "isPercent": false, "isEstimated6": true },
+        "sell_boost": { "min": 80, "max5": 170, "max6": 187, "isPercent": true, "isEstimated6": true },
+        "size_boost": { "min": 30, "max5": 80, "max6": 88, "isPercent": true, "isEstimated6": true },
+        "walkspeed": { "min": 1, "max5": 3, "max6": 3.3, "isPercent": false, "isEstimated6": true }
+      }
+    }
+  ],
+  "equipmentMutations": [],
+  "museumOres": []
+}

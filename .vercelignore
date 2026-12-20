@@ -1,0 +1,10 @@
+.next
+node_modules
+.git
+.vercel
+.env
+.env*.local
+*.tsbuildinfo
+tests
+scripts
+README.md
