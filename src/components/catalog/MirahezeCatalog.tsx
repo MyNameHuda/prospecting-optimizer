@@ -1,7 +1,7 @@
 "use client";
 
 import { useDeferredValue, useMemo, useState } from "react";
-import { ExternalLink, MapPin, Search, Sliders } from "lucide-react";
+import { BookOpen, ExternalLink, MapPin, Search, Sliders } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { RarityBadge } from "@/components/ui/Badges";
@@ -13,18 +13,14 @@ import type {
 } from "@/types/optimizer";
 import { ALL_PROGRESSION_AREAS, AREA_META_BY_ID } from "@/lib/areas";
 import { cn, formatCash } from "@/lib/utils";
+import {
+  CategoryObtainmentBanner,
+  ItemObtainmentModal,
+  type CatalogGuideItem,
+  type CatalogGuideTab,
+} from "./CatalogObtainmentGuide";
 
-type CatalogTab =
-  | "equipment"
-  | "pans"
-  | "shovels"
-  | "panEnchants"
-  | "shovelEnchants"
-  | "mutations"
-  | "museumOres"
-  | "museumMods"
-  | "runesTrinkets"
-  | "potionsBuffs";
+type CatalogTab = CatalogGuideTab;
 
 export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
   const locale = useLocale() as Locale;
@@ -39,7 +35,11 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
   const [rarityFilter, setRarityFilter] = useState<RarityTier | "all">("all");
   const [areaFilter, setAreaFilter] = useState<ProgressionAreaId | "all">("all");
   const [hideLimited, setHideLimited] = useState(false);
+  const [selectedGuideItem, setSelectedGuideItem] =
+    useState<CatalogGuideItem | null>(null);
 
+  const isId = locale === "id";
+  const howToGetLabel = isId ? "Cara Dapat" : "How to Get";
   const q = deferredQuery.trim().toLowerCase();
 
   // Pre-compute lowercase search blobs once per dataset load!
@@ -48,13 +48,13 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
       equipment: new Map(
         dataset.equipment.map((e) => [
           e.id,
-          `${e.name} ${e.recipeText} ${Object.keys(e.stats).join(" ")}`.toLowerCase(),
+          `${e.name} ${e.recipeText} ${e.blueprintGuide ?? ""} ${Object.keys(e.stats).join(" ")}`.toLowerCase(),
         ])
       ),
       museumOres: new Map(
         dataset.museumOres.map((o) => [
           o.id,
-          `${o.name} ${Object.keys(o.boosts).join(" ")}`.toLowerCase(),
+          `${o.name} ${(o.locations ?? []).join(" ")} ${Object.keys(o.boosts).join(" ")}`.toLowerCase(),
         ])
       ),
     }),
@@ -263,7 +263,8 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
           {(tab === "equipment" ||
             tab === "pans" ||
             tab === "shovels" ||
-            tab === "museumOres") && (
+            tab === "museumOres" ||
+            tab === "runesTrinkets") && (
             <select
               value={areaFilter}
               onChange={(e) =>
@@ -289,6 +290,7 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
                 tab !== "museumOres" &&
                 tab !== "pans" &&
                 tab !== "shovels" &&
+                tab !== "runesTrinkets" &&
                 "col-span-2 sm:col-span-1"
             )}
           >
@@ -302,6 +304,9 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
           </label>
         </div>
       </div>
+
+      {/* CATEGORY OBTAINMENT GUIDE BANNER */}
+      <CategoryObtainmentBanner tab={tab} locale={locale} />
 
       {/* EQUIPMENT CARDS — HIGH-CONTRAST WHITE TITLES, ZERO NEON CLUTTER */}
       {tab === "equipment" && (
@@ -326,6 +331,11 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
                     {eq.maxCopies === 1 && eq.slot === "ring" && (
                       <span className="rounded bg-[#242938] px-1.5 py-0.5 font-mono text-[10px] text-[#9ca3b8]">
                         1-Only
+                      </span>
+                    )}
+                    {eq.requiresBlueprint && (
+                      <span className="rounded border border-[#e5a93b]/35 bg-[#211d15] px-1.5 py-0.5 font-mono text-[10px] text-[#e5a93b]">
+                        Blueprint
                       </span>
                     )}
                     {eq.minAreaId && !eq.isLimited && (
@@ -381,16 +391,34 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
                     {eq.recipeText}
                   </p>
                 )}
+                {eq.blueprintGuide && (
+                  <p className="mt-1.5 line-clamp-2 text-[11px] text-[#a5acc0]">
+                    <span className="font-semibold text-[#e5a93b]">Blueprint: </span>
+                    {eq.blueprintGuide}
+                  </p>
+                )}
               </div>
 
-              <div className="mt-3.5 flex items-center justify-between border-t border-[#1e2330] pt-3">
-                <Link
-                  href={`/?mode=autofill&pinType=${eq.slot}&pinId=${eq.id}`}
-                  className="inline-flex min-h-[36px] items-center gap-1.5 rounded-md border border-[#2a3042] bg-[#181c27] px-3 py-1.5 text-xs font-semibold text-[#f4f6fa] transition hover:border-[#e5a93b] hover:text-[#e5a93b] sm:min-h-0 sm:px-2.5 sm:py-1"
-                >
-                  <Sliders className="h-3 w-3" />
-                  {t("pinToOptimizer")}
-                </Link>
+              <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 border-t border-[#1e2330] pt-3">
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setSelectedGuideItem({ kind: "equipment", data: eq })
+                    }
+                    className="inline-flex min-h-[36px] items-center gap-1.5 rounded-md border border-[#e5a93b]/45 bg-[#211d15] px-2.5 py-1.5 text-xs font-semibold text-[#e5a93b] transition hover:bg-[#e5a93b] hover:text-[#0b0d12] sm:min-h-0 sm:py-1"
+                  >
+                    <BookOpen className="h-3 w-3" />
+                    {howToGetLabel}
+                  </button>
+                  <Link
+                    href={`/?mode=autofill&pinType=${eq.slot}&pinId=${eq.id}`}
+                    className="inline-flex min-h-[36px] items-center gap-1.5 rounded-md border border-[#2a3042] bg-[#181c27] px-2.5 py-1.5 text-xs font-semibold text-[#f4f6fa] transition hover:border-[#e5a93b] hover:text-[#e5a93b] sm:min-h-0 sm:py-1"
+                  >
+                    <Sliders className="h-3 w-3" />
+                    {t("pinToOptimizer")}
+                  </Link>
+                </div>
                 <a
                   href={eq.wikiUrl}
                   target="_blank"
@@ -450,11 +478,27 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
                   </div>
                 </div>
 
+                {p.location && (
+                  <p className="mt-2 inline-flex items-center gap-1 text-[11px] text-[#a5acc0]">
+                    <MapPin className="h-3 w-3 shrink-0 text-[#e5a93b]" />
+                    {p.location}
+                  </p>
+                )}
                 {p.passiveText && (
-                  <p className="mt-2 text-xs text-[#9ca3b8]">{p.passiveText}</p>
+                  <p className="mt-1 text-xs text-[#9ca3b8]">{p.passiveText}</p>
                 )}
 
-                <div className="mt-3 border-t border-[#1e2330] pt-2.5">
+                <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-[#1e2330] pt-2.5">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setSelectedGuideItem({ kind: "pan", data: p })
+                    }
+                    className="inline-flex min-h-[36px] items-center gap-1.5 rounded-md border border-[#e5a93b]/45 bg-[#211d15] px-2.5 py-1.5 text-xs font-semibold text-[#e5a93b] hover:bg-[#e5a93b] hover:text-[#0b0d12]"
+                  >
+                    <BookOpen className="h-3 w-3" />
+                    {howToGetLabel}
+                  </button>
                   <Link
                     href={`/?mode=autofill&pinType=pan&pinId=${p.id}`}
                     className="inline-flex min-h-[36px] items-center gap-1.5 rounded-md border border-[#2a3042] bg-[#181c27] px-3 py-1.5 text-xs font-semibold text-[#f4f6fa] hover:border-[#e5a93b] hover:text-[#e5a93b]"
@@ -469,7 +513,7 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
 
           <div className="surface-card hidden overflow-hidden rounded-xl md:block">
             <div className="overflow-x-auto">
-              <table className="w-full min-w-[780px] text-left text-xs">
+              <table className="w-full min-w-[820px] text-left text-xs">
                 <thead>
                   <tr className="border-b border-[#242938] bg-[#0f121a] font-mono text-[11px] uppercase text-[#8b93a8]">
                     <th className="px-4 py-3">Pan</th>
@@ -477,7 +521,7 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
                     <th className="px-4 py-3">Luck</th>
                     <th className="px-4 py-3">Cap</th>
                     <th className="px-4 py-3">Shake Str / Spd</th>
-                    <th className="px-4 py-3">Passive</th>
+                    <th className="px-4 py-3">{isId ? "Lokasi / Passive" : "Location / Passive"}</th>
                     <th className="px-4 py-3 text-right">Action</th>
                   </tr>
                 </thead>
@@ -505,15 +549,34 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
                         {p.shake_strength} / {p.shake_speed}%
                       </td>
                       <td className="px-4 py-3 text-[#9ca3b8]">
-                        {p.passiveText || "—"}
+                        <span className="font-medium text-[#d1d5e2]">
+                          {p.location}
+                        </span>
+                        {p.passiveText && (
+                          <span className="block text-[11px] text-[#7c849b]">
+                            {p.passiveText}
+                          </span>
+                        )}
                       </td>
                       <td className="px-4 py-3 text-right">
-                        <Link
-                          href={`/?mode=autofill&pinType=pan&pinId=${p.id}`}
-                          className="inline-flex items-center gap-1 rounded-md border border-[#2a3042] bg-[#181c27] px-2.5 py-1 font-semibold text-[#f4f6fa] hover:border-[#e5a93b] hover:text-[#e5a93b]"
-                        >
-                          {t("pinToOptimizer")}
-                        </Link>
+                        <div className="inline-flex items-center gap-1.5">
+                          <button
+                            type="button"
+                            onClick={() =>
+                              setSelectedGuideItem({ kind: "pan", data: p })
+                            }
+                            className="inline-flex items-center gap-1 rounded-md border border-[#e5a93b]/45 bg-[#211d15] px-2.5 py-1 font-semibold text-[#e5a93b] transition hover:bg-[#e5a93b] hover:text-[#0b0d12]"
+                          >
+                            <BookOpen className="h-3 w-3" />
+                            {howToGetLabel}
+                          </button>
+                          <Link
+                            href={`/?mode=autofill&pinType=pan&pinId=${p.id}`}
+                            className="inline-flex items-center gap-1 rounded-md border border-[#2a3042] bg-[#181c27] px-2.5 py-1 font-semibold text-[#f4f6fa] hover:border-[#e5a93b] hover:text-[#e5a93b]"
+                          >
+                            {t("pinToOptimizer")}
+                          </Link>
+                        </div>
                       </td>
                     </tr>
                   ))}
@@ -568,13 +631,27 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
                   </div>
                 </div>
 
-                {(s.passiveText || s.location) && (
-                  <p className="mt-2 text-xs text-[#9ca3b8]">
-                    {s.passiveText || s.location}
+                {s.location && (
+                  <p className="mt-2 inline-flex items-center gap-1 text-[11px] text-[#a5acc0]">
+                    <MapPin className="h-3 w-3 shrink-0 text-[#e5a93b]" />
+                    {s.location}
                   </p>
                 )}
+                {s.passiveText && (
+                  <p className="mt-1 text-xs text-[#9ca3b8]">{s.passiveText}</p>
+                )}
 
-                <div className="mt-3 border-t border-[#1e2330] pt-2.5">
+                <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-[#1e2330] pt-2.5">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setSelectedGuideItem({ kind: "shovel", data: s })
+                    }
+                    className="inline-flex min-h-[36px] items-center gap-1.5 rounded-md border border-[#e5a93b]/45 bg-[#211d15] px-2.5 py-1.5 text-xs font-semibold text-[#e5a93b] hover:bg-[#e5a93b] hover:text-[#0b0d12]"
+                  >
+                    <BookOpen className="h-3 w-3" />
+                    {howToGetLabel}
+                  </button>
                   <Link
                     href={`/?mode=autofill&pinType=shovel&pinId=${s.id}`}
                     className="inline-flex min-h-[36px] items-center gap-1.5 rounded-md border border-[#2a3042] bg-[#181c27] px-3 py-1.5 text-xs font-semibold text-[#f4f6fa] hover:border-[#e5a93b] hover:text-[#e5a93b]"
@@ -589,7 +666,7 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
 
           <div className="surface-card hidden overflow-hidden rounded-xl md:block">
             <div className="overflow-x-auto">
-              <table className="w-full min-w-[740px] text-left text-xs">
+              <table className="w-full min-w-[780px] text-left text-xs">
                 <thead>
                   <tr className="border-b border-[#242938] bg-[#0f121a] font-mono text-[11px] uppercase text-[#8b93a8]">
                     <th className="px-4 py-3">Shovel</th>
@@ -597,7 +674,7 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
                     <th className="px-4 py-3">Dig Str</th>
                     <th className="px-4 py-3">Dig Spd</th>
                     <th className="px-4 py-3">Toughness</th>
-                    <th className="px-4 py-3">Passive / Location</th>
+                    <th className="px-4 py-3">{isId ? "Lokasi / Passive" : "Location / Passive"}</th>
                     <th className="px-4 py-3 text-right">Action</th>
                   </tr>
                 </thead>
@@ -625,15 +702,34 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
                         T{s.toughness}
                       </td>
                       <td className="px-4 py-3 text-[#9ca3b8]">
-                        {s.passiveText || s.location}
+                        <span className="font-medium text-[#d1d5e2]">
+                          {s.location}
+                        </span>
+                        {s.passiveText && (
+                          <span className="block text-[11px] text-[#7c849b]">
+                            {s.passiveText}
+                          </span>
+                        )}
                       </td>
                       <td className="px-4 py-3 text-right">
-                        <Link
-                          href={`/?mode=autofill&pinType=shovel&pinId=${s.id}`}
-                          className="inline-flex items-center gap-1 rounded-md border border-[#2a3042] bg-[#181c27] px-2.5 py-1 font-semibold text-[#f4f6fa] hover:border-[#e5a93b] hover:text-[#e5a93b]"
-                        >
-                          {t("pinToOptimizer")}
-                        </Link>
+                        <div className="inline-flex items-center gap-1.5">
+                          <button
+                            type="button"
+                            onClick={() =>
+                              setSelectedGuideItem({ kind: "shovel", data: s })
+                            }
+                            className="inline-flex items-center gap-1 rounded-md border border-[#e5a93b]/45 bg-[#211d15] px-2.5 py-1 font-semibold text-[#e5a93b] transition hover:bg-[#e5a93b] hover:text-[#0b0d12]"
+                          >
+                            <BookOpen className="h-3 w-3" />
+                            {howToGetLabel}
+                          </button>
+                          <Link
+                            href={`/?mode=autofill&pinType=shovel&pinId=${s.id}`}
+                            className="inline-flex items-center gap-1 rounded-md border border-[#2a3042] bg-[#181c27] px-2.5 py-1 font-semibold text-[#f4f6fa] hover:border-[#e5a93b] hover:text-[#e5a93b]"
+                          >
+                            {t("pinToOptimizer")}
+                          </Link>
+                        </div>
                       </td>
                     </tr>
                   ))}
@@ -678,13 +774,25 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
                     {enc.aetheriumChance}
                   </p>
                 </div>
-                <Link
-                  href={`/?mode=autofill&pinType=panEnchant&pinId=${enc.id}`}
-                  className="mt-3 inline-flex w-fit items-center gap-1.5 rounded-md border border-[#2a3042] bg-[#181c27] px-2.5 py-1 text-xs font-semibold text-[#f4f6fa] hover:border-[#e5a93b] hover:text-[#e5a93b]"
-                >
-                  <Sliders className="h-3 w-3" />
-                  {t("pinToOptimizer")}
-                </Link>
+                <div className="mt-3 flex flex-wrap items-center gap-1.5 border-t border-[#1e2330] pt-2.5">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setSelectedGuideItem({ kind: "panEnchant", data: enc })
+                    }
+                    className="inline-flex min-h-[34px] items-center gap-1.5 rounded-md border border-[#e5a93b]/45 bg-[#211d15] px-2.5 py-1 text-xs font-semibold text-[#e5a93b] hover:bg-[#e5a93b] hover:text-[#0b0d12] sm:min-h-0"
+                  >
+                    <BookOpen className="h-3 w-3" />
+                    {howToGetLabel}
+                  </button>
+                  <Link
+                    href={`/?mode=autofill&pinType=panEnchant&pinId=${enc.id}`}
+                    className="inline-flex min-h-[34px] items-center gap-1.5 rounded-md border border-[#2a3042] bg-[#181c27] px-2.5 py-1 text-xs font-semibold text-[#f4f6fa] hover:border-[#e5a93b] hover:text-[#e5a93b] sm:min-h-0"
+                  >
+                    <Sliders className="h-3 w-3" />
+                    {t("pinToOptimizer")}
+                  </Link>
+                </div>
               </div>
             ))}
         </div>
@@ -701,20 +809,47 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
                 e.effectsText.toLowerCase().includes(q)
             )
             .map((enc) => (
-              <div key={enc.id} className="surface-card rounded-xl p-4">
-                <div className="flex items-center justify-between gap-2">
-                  <h3 className="font-display text-base font-bold text-[#f4f6fa]">
-                    {enc.name}
-                  </h3>
-                  {enc.seedOfLightLocked && (
-                    <span className="rounded bg-[#1f2433] px-2 py-0.5 font-mono text-[10px] text-[#9ca3b8]">
-                      Seed of Light
-                    </span>
-                  )}
+              <div
+                key={enc.id}
+                className="surface-card flex flex-col justify-between rounded-xl p-4"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2">
+                    <h3 className="font-display text-base font-bold text-[#f4f6fa]">
+                      {enc.name}
+                    </h3>
+                    {enc.seedOfLightLocked && (
+                      <span className="rounded bg-[#1f2433] px-2 py-0.5 font-mono text-[10px] text-[#e5a93b]">
+                        Seed of Light
+                      </span>
+                    )}
+                  </div>
+                  <p className="mt-1.5 text-xs text-[#c5cbdc]">
+                    {enc.effectsText}
+                  </p>
+                  <p className="mt-2 font-mono text-[11px] text-[#6c748a]">
+                    Aet {enc.aetheriteChance} · Aem {enc.aetheriumChance}
+                  </p>
                 </div>
-                <p className="mt-1.5 text-xs text-[#c5cbdc]">
-                  {enc.effectsText}
-                </p>
+                <div className="mt-3 flex flex-wrap items-center gap-1.5 border-t border-[#1e2330] pt-2.5">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setSelectedGuideItem({ kind: "shovelEnchant", data: enc })
+                    }
+                    className="inline-flex min-h-[34px] items-center gap-1.5 rounded-md border border-[#e5a93b]/45 bg-[#211d15] px-2.5 py-1 text-xs font-semibold text-[#e5a93b] hover:bg-[#e5a93b] hover:text-[#0b0d12] sm:min-h-0"
+                  >
+                    <BookOpen className="h-3 w-3" />
+                    {howToGetLabel}
+                  </button>
+                  <Link
+                    href={`/?mode=autofill&pinType=shovelEnchant&pinId=${enc.id}`}
+                    className="inline-flex min-h-[34px] items-center gap-1.5 rounded-md border border-[#2a3042] bg-[#181c27] px-2.5 py-1 text-xs font-semibold text-[#f4f6fa] hover:border-[#e5a93b] hover:text-[#e5a93b] sm:min-h-0"
+                  >
+                    <Sliders className="h-3 w-3" />
+                    {t("pinToOptimizer")}
+                  </Link>
+                </div>
               </div>
             ))}
         </div>
@@ -723,19 +858,49 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
       {/* MUTATIONS */}
       {tab === "mutations" && (
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {dataset.equipmentMutations.map((m) => (
-            <div key={m.id} className="surface-card rounded-xl p-4">
-              <div className="flex items-center justify-between">
-                <h3 className="font-display text-base font-bold text-[#f4f6fa]">
-                  {m.name}
-                </h3>
-                <span className="rounded-md bg-[#1f2433] px-2.5 py-0.5 font-mono text-sm font-bold text-[#e5a93b]">
-                  {m.universalMultiplier}×
-                </span>
+          {dataset.equipmentMutations
+            .filter(
+              (m) =>
+                !q ||
+                m.name.toLowerCase().includes(q) ||
+                m.notes.toLowerCase().includes(q) ||
+                (m.obtainmentGuide ?? "").toLowerCase().includes(q)
+            )
+            .map((m) => (
+              <div
+                key={m.id}
+                className="surface-card flex flex-col justify-between rounded-xl p-4"
+              >
+                <div>
+                  <div className="flex items-center justify-between">
+                    <h3 className="font-display text-base font-bold text-[#f4f6fa]">
+                      {m.name}
+                    </h3>
+                    <span className="rounded-md bg-[#1f2433] px-2.5 py-0.5 font-mono text-sm font-bold text-[#e5a93b]">
+                      {m.universalMultiplier}×
+                    </span>
+                  </div>
+                  <p className="mt-2 text-xs text-[#c5cbdc]">{m.notes}</p>
+                  {m.obtainmentGuide && (
+                    <p className="mt-2 line-clamp-2 text-[11px] text-[#8b93a8]">
+                      {m.obtainmentGuide}
+                    </p>
+                  )}
+                </div>
+                <div className="mt-3 border-t border-[#1e2330] pt-2.5">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setSelectedGuideItem({ kind: "mutation", data: m })
+                    }
+                    className="inline-flex min-h-[34px] items-center gap-1.5 rounded-md border border-[#e5a93b]/45 bg-[#211d15] px-2.5 py-1 text-xs font-semibold text-[#e5a93b] hover:bg-[#e5a93b] hover:text-[#0b0d12] sm:min-h-0"
+                  >
+                    <BookOpen className="h-3 w-3" />
+                    {howToGetLabel}
+                  </button>
+                </div>
               </div>
-              <p className="mt-2 text-xs text-[#9ca3b8]">{m.notes}</p>
-            </div>
-          ))}
+            ))}
         </div>
       )}
 
@@ -767,19 +932,44 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
                     )
                     .join(", ")}
                 </p>
+                {o.locations && o.locations.length > 0 && (
+                  <p className="mt-2 line-clamp-2 text-[11px] text-[#9ca3b8]">
+                    <span className="font-semibold text-[#e5a93b]">
+                      {isId ? "Lokasi: " : "Spawns: "}
+                    </span>
+                    {o.locations.slice(0, 4).join(", ")}
+                    {o.locations.length > 4
+                      ? ` (+${o.locations.length - 4})`
+                      : ""}
+                  </p>
+                )}
+                <div className="mt-2.5 border-t border-[#1e2330] pt-2">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setSelectedGuideItem({ kind: "museumOre", data: o })
+                    }
+                    className="inline-flex min-h-[34px] items-center gap-1.5 rounded-md border border-[#e5a93b]/45 bg-[#211d15] px-2.5 py-1 text-xs font-semibold text-[#e5a93b] hover:bg-[#e5a93b] hover:text-[#0b0d12]"
+                  >
+                    <BookOpen className="h-3 w-3" />
+                    {howToGetLabel}
+                  </button>
+                </div>
               </div>
             ))}
           </div>
 
           <div className="surface-card hidden overflow-hidden rounded-xl md:block">
             <div className="overflow-x-auto">
-              <table className="w-full min-w-[640px] text-left text-xs">
+              <table className="w-full min-w-[760px] text-left text-xs">
                 <thead>
                   <tr className="border-b border-[#242938] bg-[#0f121a] font-mono text-[11px] uppercase text-[#8b93a8]">
                     <th className="px-4 py-3">Ore</th>
                     <th className="px-4 py-3">Rarity</th>
-                    <th className="px-4 py-3">Min Weight Gate</th>
+                    <th className="px-4 py-3">Min Weight</th>
                     <th className="px-4 py-3">Museum Boosts</th>
+                    <th className="px-4 py-3">{isId ? "Lokasi Deposit" : "Spawn Locations"}</th>
+                    <th className="px-4 py-3 text-right">Guide</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-[#1e2330]">
@@ -802,6 +992,26 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
                           )
                           .join(", ")}
                       </td>
+                      <td className="max-w-[240px] px-4 py-2.5 text-[11px] text-[#9ca3b8]">
+                        {o.locations && o.locations.length > 0
+                          ? o.locations.slice(0, 3).join(", ") +
+                            (o.locations.length > 3
+                              ? ` (+${o.locations.length - 3})`
+                              : "")
+                          : "—"}
+                      </td>
+                      <td className="px-4 py-2.5 text-right">
+                        <button
+                          type="button"
+                          onClick={() =>
+                            setSelectedGuideItem({ kind: "museumOre", data: o })
+                          }
+                          className="inline-flex items-center gap-1 rounded-md border border-[#e5a93b]/45 bg-[#211d15] px-2.5 py-1 font-semibold text-[#e5a93b] transition hover:bg-[#e5a93b] hover:text-[#0b0d12]"
+                        >
+                          <BookOpen className="h-3 w-3" />
+                          {howToGetLabel}
+                        </button>
+                      </td>
                     </tr>
                   ))}
                 </tbody>
@@ -815,34 +1025,56 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
       {tab === "museumMods" && (
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {dataset.museumModifiers
-            .filter((m) => !q || m.name.toLowerCase().includes(q))
+            .filter(
+              (m) =>
+                !q ||
+                m.name.toLowerCase().includes(q) ||
+                (m.obtainmentGuide ?? "").toLowerCase().includes(q)
+            )
             .map((m) => (
-              <div key={m.id} className="surface-card rounded-xl p-4">
-                <div className="flex items-center justify-between gap-2">
-                  <div className="flex items-center gap-2">
-                    <span
-                      className="h-2.5 w-2.5 rounded-full"
-                      style={{ backgroundColor: m.color }}
-                    />
-                    <h3 className="font-display text-base font-bold text-[#f4f6fa]">
-                      {m.name}
-                    </h3>
+              <div
+                key={m.id}
+                className="surface-card flex flex-col justify-between rounded-xl p-4"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2">
+                    <div className="flex items-center gap-2">
+                      <span
+                        className="h-2.5 w-2.5 rounded-full"
+                        style={{ backgroundColor: m.color }}
+                      />
+                      <h3 className="font-display text-base font-bold text-[#f4f6fa]">
+                        {m.name}
+                      </h3>
+                    </div>
+                    {m.sellMultiplier && (
+                      <span className="rounded bg-[#1f2433] px-2 py-0.5 font-mono text-xs font-semibold text-[#e5a93b]">
+                        {m.sellMultiplier}× Sell
+                      </span>
+                    )}
                   </div>
-                  {m.sellMultiplier && (
-                    <span className="rounded bg-[#1f2433] px-2 py-0.5 font-mono text-xs font-semibold text-[#e5a93b]">
-                      {m.sellMultiplier}× Sell
-                    </span>
-                  )}
+                  <p className="mt-2 font-mono text-xs text-[#c5cbdc]">
+                    Rider:{" "}
+                    {m.stats.length > 0
+                      ? `${m.riderStrength === 2 ? "2× " : ""}${m.stats.map((s) => s.replace("_", " ")).join(" + ")}`
+                      : "None"}
+                  </p>
+                  <p className="mt-1 line-clamp-2 text-[11px] text-[#8b93a8]">
+                    {m.obtainmentGuide || `Chance: ${m.chanceText}`}
+                  </p>
                 </div>
-                <p className="mt-2 font-mono text-xs text-[#c5cbdc]">
-                  Rider:{" "}
-                  {m.stats.length > 0
-                    ? `${m.riderStrength === 2 ? "2× " : ""}${m.stats.map((s) => s.replace("_", " ")).join(" + ")}`
-                    : "None"}
-                </p>
-                <p className="mt-1 text-[11px] text-[#6c748a]">
-                  Chance: {m.chanceText}
-                </p>
+                <div className="mt-3 border-t border-[#1e2330] pt-2.5">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setSelectedGuideItem({ kind: "museumMod", data: m })
+                    }
+                    className="inline-flex min-h-[34px] items-center gap-1.5 rounded-md border border-[#e5a93b]/45 bg-[#211d15] px-2.5 py-1 text-xs font-semibold text-[#e5a93b] hover:bg-[#e5a93b] hover:text-[#0b0d12] sm:min-h-0"
+                  >
+                    <BookOpen className="h-3 w-3" />
+                    {howToGetLabel}
+                  </button>
+                </div>
               </div>
             ))}
         </div>
@@ -854,42 +1086,109 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
           {dataset.trinkets
             .filter(
               (tr) =>
-                !q ||
-                tr.name.toLowerCase().includes(q) ||
-                tr.perkText.toLowerCase().includes(q)
+                (!hideLimited || !tr.isLimited) &&
+                (areaFilter === "all" ||
+                  (tr.areaIds ?? []).includes(areaFilter)) &&
+                (!q ||
+                  tr.name.toLowerCase().includes(q) ||
+                  tr.perkText.toLowerCase().includes(q) ||
+                  tr.location.toLowerCase().includes(q) ||
+                  tr.obtainment.toLowerCase().includes(q))
             )
             .map((tr) => (
-              <div key={tr.id} className="surface-card rounded-xl p-4">
-                <span className="rounded bg-[#1f2433] px-2 py-0.5 font-mono text-[10px] font-semibold uppercase text-[#e5a93b]">
-                  Pan Trinket
-                </span>
-                <h3 className="mt-2 font-display text-base font-bold text-[#f4f6fa]">
-                  {tr.name}
-                </h3>
-                <p className="mt-1 text-xs text-[#c5cbdc]">{tr.perkText}</p>
-                <p className="mt-2 text-[11px] text-[#6c748a]">
-                  {tr.location} · {tr.obtainment}
-                </p>
+              <div
+                key={tr.id}
+                className="surface-card flex flex-col justify-between rounded-xl p-4"
+              >
+                <div>
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    <span className="rounded bg-[#1f2433] px-2 py-0.5 font-mono text-[10px] font-semibold uppercase text-[#e5a93b]">
+                      Pan Trinket
+                    </span>
+                    {tr.location && (
+                      <span className="inline-flex items-center gap-1 rounded bg-[#181c27] px-1.5 py-0.5 font-mono text-[10px] text-[#a5acc0]">
+                        <MapPin className="h-2.5 w-2.5 text-[#e5a93b]" />
+                        {tr.location}
+                      </span>
+                    )}
+                  </div>
+                  <h3 className="mt-2 font-display text-base font-bold text-[#f4f6fa]">
+                    {tr.name}
+                  </h3>
+                  <p className="mt-1 text-xs text-[#c5cbdc]">{tr.perkText}</p>
+                  <p className="mt-2 text-[11px] text-[#8b93a8]">
+                    {tr.obtainment}
+                  </p>
+                </div>
+                <div className="mt-3 flex flex-wrap items-center gap-1.5 border-t border-[#1e2330] pt-2.5">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setSelectedGuideItem({ kind: "trinket", data: tr })
+                    }
+                    className="inline-flex min-h-[34px] items-center gap-1.5 rounded-md border border-[#e5a93b]/45 bg-[#211d15] px-2.5 py-1 text-xs font-semibold text-[#e5a93b] hover:bg-[#e5a93b] hover:text-[#0b0d12] sm:min-h-0"
+                  >
+                    <BookOpen className="h-3 w-3" />
+                    {howToGetLabel}
+                  </button>
+                  <Link
+                    href={`/?mode=autofill&pinType=trinket&pinId=${tr.id}`}
+                    className="inline-flex min-h-[34px] items-center gap-1.5 rounded-md border border-[#2a3042] bg-[#181c27] px-2.5 py-1 text-xs font-semibold text-[#f4f6fa] hover:border-[#e5a93b] hover:text-[#e5a93b] sm:min-h-0"
+                  >
+                    <Sliders className="h-3 w-3" />
+                    {t("pinToOptimizer")}
+                  </Link>
+                </div>
               </div>
             ))}
 
           {dataset.runes
             .filter(
               (r) =>
-                !q ||
-                r.name.toLowerCase().includes(q) ||
-                r.description.toLowerCase().includes(q)
+                (areaFilter === "all" ||
+                  (r.areaIds ?? []).includes(areaFilter)) &&
+                (!q ||
+                  r.name.toLowerCase().includes(q) ||
+                  r.description.toLowerCase().includes(q) ||
+                  r.location.toLowerCase().includes(q))
             )
             .map((r) => (
-              <div key={r.id} className="surface-card rounded-xl p-4">
-                <span className="rounded bg-[#1f2433] px-2 py-0.5 font-mono text-[10px] font-semibold uppercase text-[#9ca3b8]">
-                  Rune
-                </span>
-                <h3 className="mt-2 font-display text-base font-bold text-[#f4f6fa]">
-                  {r.name}
-                </h3>
-                <p className="mt-1 text-xs text-[#c5cbdc]">{r.description}</p>
-                <p className="mt-2 text-[11px] text-[#6c748a]">{r.location}</p>
+              <div
+                key={r.id}
+                className="surface-card flex flex-col justify-between rounded-xl p-4"
+              >
+                <div>
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    <span className="rounded bg-[#1f2433] px-2 py-0.5 font-mono text-[10px] font-semibold uppercase text-[#9ca3b8]">
+                      Rune
+                    </span>
+                    {r.areaIds?.[0] && (
+                      <span className="inline-flex items-center gap-1 rounded bg-[#181c27] px-1.5 py-0.5 font-mono text-[10px] text-[#a5acc0]">
+                        <MapPin className="h-2.5 w-2.5 text-[#e5a93b]" />
+                        {AREA_META_BY_ID[r.areaIds[0]].shortName[locale]}
+                      </span>
+                    )}
+                  </div>
+                  <h3 className="mt-2 font-display text-base font-bold text-[#f4f6fa]">
+                    {r.name}
+                  </h3>
+                  <p className="mt-1 text-xs text-[#c5cbdc]">{r.description}</p>
+                  <p className="mt-2 line-clamp-2 text-[11px] text-[#8b93a8]">
+                    {r.location}
+                  </p>
+                </div>
+                <div className="mt-3 border-t border-[#1e2330] pt-2.5">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setSelectedGuideItem({ kind: "rune", data: r })
+                    }
+                    className="inline-flex min-h-[34px] items-center gap-1.5 rounded-md border border-[#e5a93b]/45 bg-[#211d15] px-2.5 py-1 text-xs font-semibold text-[#e5a93b] hover:bg-[#e5a93b] hover:text-[#0b0d12] sm:min-h-0"
+                  >
+                    <BookOpen className="h-3 w-3" />
+                    {howToGetLabel}
+                  </button>
+                </div>
               </div>
             ))}
         </div>
@@ -903,52 +1202,135 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
               (p) =>
                 !q ||
                 p.name.toLowerCase().includes(q) ||
-                p.effectText.toLowerCase().includes(q)
+                p.effectText.toLowerCase().includes(q) ||
+                p.vendor.toLowerCase().includes(q)
             )
             .map((p) => (
-              <div key={p.id} className="surface-card rounded-xl p-4">
-                <div className="flex items-center justify-between gap-2">
-                  <span className="rounded bg-[#1f2433] px-2 py-0.5 font-mono text-[10px] font-semibold text-emerald-300">
-                    POTION
-                  </span>
-                  <span className="font-mono text-xs text-[#e5a93b]">
-                    {p.costText}
-                  </span>
+              <div
+                key={p.id}
+                className="surface-card flex flex-col justify-between rounded-xl p-4"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="rounded bg-[#1f2433] px-2 py-0.5 font-mono text-[10px] font-semibold text-emerald-300">
+                      POTION
+                    </span>
+                    <span className="font-mono text-xs text-[#e5a93b]">
+                      {p.costText}
+                    </span>
+                  </div>
+                  <h3 className="mt-2 font-display text-base font-bold text-[#f4f6fa]">
+                    {p.name}
+                  </h3>
+                  <p className="mt-1 font-mono text-xs text-[#c5cbdc]">
+                    {p.effectText}
+                  </p>
+                  <p className="mt-1.5 text-[11px] text-[#8b93a8]">{p.vendor}</p>
                 </div>
-                <h3 className="mt-2 font-display text-base font-bold text-[#f4f6fa]">
-                  {p.name}
-                </h3>
-                <p className="mt-1 font-mono text-xs text-[#c5cbdc]">
-                  {p.effectText}
-                </p>
-                <p className="mt-1.5 text-[11px] text-[#6c748a]">{p.vendor}</p>
+                <div className="mt-3 border-t border-[#1e2330] pt-2.5">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setSelectedGuideItem({ kind: "potion", data: p })
+                    }
+                    className="inline-flex min-h-[34px] items-center gap-1.5 rounded-md border border-[#e5a93b]/45 bg-[#211d15] px-2.5 py-1 text-xs font-semibold text-[#e5a93b] hover:bg-[#e5a93b] hover:text-[#0b0d12] sm:min-h-0"
+                  >
+                    <BookOpen className="h-3 w-3" />
+                    {howToGetLabel}
+                  </button>
+                </div>
               </div>
             ))}
-          {dataset.totems.map((tot) => (
-            <div key={tot.id} className="surface-card rounded-xl p-4">
-              <span className="rounded bg-[#1f2433] px-2 py-0.5 font-mono text-[10px] font-semibold text-[#e5a93b]">
-                TOTEM
-              </span>
-              <h3 className="mt-2 font-display text-base font-bold text-[#f4f6fa]">
-                {tot.name}
-              </h3>
-              <p className="mt-1 text-xs text-[#c5cbdc]">{tot.description}</p>
-            </div>
-          ))}
-          {dataset.permanentBuffs.map((pb) => (
-            <div key={pb.id} className="surface-card rounded-xl p-4">
-              <span className="rounded bg-[#1f2433] px-2 py-0.5 font-mono text-[10px] font-semibold text-[#9ca3b8]">
-                {pb.isMvp ? "WEEKLY MVP" : "PERMANENT BUFF"}
-              </span>
-              <h3 className="mt-2 font-display text-base font-bold text-[#f4f6fa]">
-                {pb.name}
-              </h3>
-              <p className="mt-1 text-xs text-[#c5cbdc]">{pb.description}</p>
-              <p className="mt-1 text-[11px] text-[#6c748a]">{pb.source}</p>
-            </div>
-          ))}
+          {dataset.totems
+            .filter(
+              (tot) =>
+                !q ||
+                tot.name.toLowerCase().includes(q) ||
+                tot.description.toLowerCase().includes(q)
+            )
+            .map((tot) => (
+              <div
+                key={tot.id}
+                className="surface-card flex flex-col justify-between rounded-xl p-4"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="rounded bg-[#1f2433] px-2 py-0.5 font-mono text-[10px] font-semibold text-[#e5a93b]">
+                      TOTEM
+                    </span>
+                    <span className="font-mono text-xs text-[#e5a93b]">
+                      {tot.costText}
+                    </span>
+                  </div>
+                  <h3 className="mt-2 font-display text-base font-bold text-[#f4f6fa]">
+                    {tot.name}
+                  </h3>
+                  <p className="mt-1 text-xs text-[#c5cbdc]">
+                    {tot.description}
+                  </p>
+                </div>
+                <div className="mt-3 border-t border-[#1e2330] pt-2.5">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setSelectedGuideItem({ kind: "totem", data: tot })
+                    }
+                    className="inline-flex min-h-[34px] items-center gap-1.5 rounded-md border border-[#e5a93b]/45 bg-[#211d15] px-2.5 py-1 text-xs font-semibold text-[#e5a93b] hover:bg-[#e5a93b] hover:text-[#0b0d12] sm:min-h-0"
+                  >
+                    <BookOpen className="h-3 w-3" />
+                    {howToGetLabel}
+                  </button>
+                </div>
+              </div>
+            ))}
+          {dataset.permanentBuffs
+            .filter(
+              (pb) =>
+                !q ||
+                pb.name.toLowerCase().includes(q) ||
+                pb.description.toLowerCase().includes(q) ||
+                pb.source.toLowerCase().includes(q)
+            )
+            .map((pb) => (
+              <div
+                key={pb.id}
+                className="surface-card flex flex-col justify-between rounded-xl p-4"
+              >
+                <div>
+                  <span className="rounded bg-[#1f2433] px-2 py-0.5 font-mono text-[10px] font-semibold text-[#9ca3b8]">
+                    {pb.isMvp ? "WEEKLY MVP" : "PERMANENT BUFF"}
+                  </span>
+                  <h3 className="mt-2 font-display text-base font-bold text-[#f4f6fa]">
+                    {pb.name}
+                  </h3>
+                  <p className="mt-1 text-xs text-[#c5cbdc]">{pb.description}</p>
+                  <p className="mt-1.5 text-[11px] text-[#8b93a8]">
+                    {pb.source}
+                  </p>
+                </div>
+                <div className="mt-3 border-t border-[#1e2330] pt-2.5">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setSelectedGuideItem({ kind: "permBuff", data: pb })
+                    }
+                    className="inline-flex min-h-[34px] items-center gap-1.5 rounded-md border border-[#e5a93b]/45 bg-[#211d15] px-2.5 py-1 text-xs font-semibold text-[#e5a93b] hover:bg-[#e5a93b] hover:text-[#0b0d12] sm:min-h-0"
+                  >
+                    <BookOpen className="h-3 w-3" />
+                    {howToGetLabel}
+                  </button>
+                </div>
+              </div>
+            ))}
         </div>
       )}
+
+      {/* ITEM OBTAINMENT GUIDE MODAL / MOBILE BOTTOM SHEET */}
+      <ItemObtainmentModal
+        item={selectedGuideItem}
+        locale={locale}
+        onClose={() => setSelectedGuideItem(null)}
+      />
     </div>
   );
 }

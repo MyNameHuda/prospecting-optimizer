@@ -109,7 +109,9 @@ export interface EquipmentData {
   catalyst?: string;
   requiresBlueprint: boolean;
   blueprintAreaId?: ProgressionAreaId;
+  blueprintGuide?: string;
   requiredIngredientAreas?: ProgressionAreaId[][];
+  ingredientSources?: { name: string; locations: string[] }[];
   minAreaId?: ProgressionAreaId;
   isLimited: boolean;
   maxCopies: number; // 1 for "ONLY ONE CAN BE WORN" rings (Ring of the Stars, Ring of Ra); 8 otherwise
@@ -156,6 +158,7 @@ export interface EquipmentMutationData {
   additiveBonuses: StatMap; // e.g. Sunforged: +300 Luck, +30 Sell Boost
   isLimited: boolean;
   notes: string;
+  obtainmentGuide?: string;
   wikiUrl: string;
 }
 
@@ -167,6 +170,9 @@ export interface MuseumOreData {
   /** Additive decimal boosts (e.g. 0.48 means +48% -> +0.48 to the stat's Boosts pile) */
   boosts: Partial<Record<AllStatKey, number>>;
   areaIds?: ProgressionAreaId[];
+  locations?: string[];
+  valuePerKg?: number;
+  description?: string;
   isLimited: boolean;
   wikiUrl: string;
 }
@@ -180,6 +186,7 @@ export interface MuseumModifierData {
   /** Multiplier on top of rarity base rider (1 for standard, 2 for Treasured & Entombed) */
   riderStrength: number;
   chanceText: string;
+  obtainmentGuide?: string;
   isLimited: boolean;
   isSpecialSource: boolean; // Treasure chest / Geode / Void / Tomb / Admin
   sellMultiplier?: number;

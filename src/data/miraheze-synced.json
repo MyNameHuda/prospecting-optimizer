@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-21T07:01:49.318Z",
+  "syncedAt": "2026-12-21T09:09:12.894Z",
   "sourceUrl": "https://prospecting.miraheze.org",
-  "pagesCount": 14,
+  "pagesCount": 15,
   "pans": [
     {
       "id": "rusty-pan",
@@ -983,6 +983,38 @@
           "sunscorched-desert"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Gold",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Fortune River Delta",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Volcanic Sands",
+            "Magma Furnace",
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "North Pole",
+            "Fungal Marsh",
+            "Timelocked Sanctuary",
+            "Volcanic Springs",
+            "Enchanted Ruins",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        }
+      ],
       "minAreaId": "rubble-creek"
     },
     {
@@ -1046,6 +1078,61 @@
           "sunscorched-desert"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Titanium",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "North Pole"
+          ]
+        },
+        {
+          "name": "Pyrite",
+          "locations": [
+            "Rubble Creek Deposits",
+            "Meteor Falls",
+            "Starfall River"
+          ]
+        },
+        {
+          "name": "Gold",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Fortune River Delta",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Volcanic Sands",
+            "Magma Furnace",
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "North Pole",
+            "Fungal Marsh",
+            "Timelocked Sanctuary",
+            "Volcanic Springs",
+            "Enchanted Ruins",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        }
+      ],
       "minAreaId": "rubble-creek"
     },
     {
@@ -1091,6 +1178,29 @@
           "sunscorched-desert"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Amethyst",
+          "locations": [
+            "Rubble Creek Sands",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Platinum",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        }
+      ],
       "minAreaId": "rubble-creek"
     },
     {
@@ -1124,6 +1234,23 @@
           "snowy-mountains",
           "swamp-marsh"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Titanium",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "North Pole"
+          ]
+        }
       ],
       "minAreaId": "rubble-creek"
     },
@@ -1167,6 +1294,27 @@
           "sunscorched-desert"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Smoky Quartz",
+          "locations": [
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Timelocked Sanctuary",
+            "Enchanted Ruins",
+            "Seashell Beach",
+            "Pharaoh's Tomb"
+          ]
+        }
+      ],
       "minAreaId": "fortune-river"
     },
     {
@@ -1205,6 +1353,17 @@
           "fortune-river",
           "caldera-park"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Pearl",
+          "locations": [
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Windswept Beach",
+            "Seashell Beach"
+          ]
+        }
       ],
       "minAreaId": "fortune-river"
     },
@@ -1252,6 +1411,22 @@
           "snowy-mountains",
           "meteor-valley"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Jade",
+          "locations": [
+            "Fortune River",
+            "Fortune River Delta",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "North Pole",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns"
+          ]
+        }
       ],
       "minAreaId": "fortune-river"
     },
@@ -1309,6 +1484,42 @@
           "sunscorched-desert"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Titanium",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "North Pole"
+          ]
+        },
+        {
+          "name": "Topaz",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Fortune River Delta",
+            "Volcanic Sands",
+            "Windswept Beach",
+            "Magma Furnace",
+            "Infernal Heart",
+            "Timelocked Sanctuary",
+            "Volcanic Springs",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        }
+      ],
       "minAreaId": "rubble-creek"
     },
     {
@@ -1353,6 +1564,32 @@
           "fortune-river",
           "sunscorched-desert"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Platinum",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Ruby",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        }
       ],
       "minAreaId": "rubble-creek"
     },
@@ -1421,6 +1658,54 @@
           "sunscorched-desert"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Lapis Lazuli",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "Haunted Creek",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Gold",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Fortune River Delta",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Volcanic Sands",
+            "Magma Furnace",
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "North Pole",
+            "Fungal Marsh",
+            "Timelocked Sanctuary",
+            "Volcanic Springs",
+            "Enchanted Ruins",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        }
+      ],
       "minAreaId": "rubble-creek"
     },
     {
@@ -1473,6 +1758,49 @@
           "swamp-marsh"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Meteoric Iron",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Volcanic Sands",
+            "Windswept Beach",
+            "Volcanic Springs",
+            "Astral Caverns"
+          ]
+        },
+        {
+          "name": "Neodymium",
+          "locations": [
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Enchanted Ruins",
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Titanium",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "North Pole"
+          ]
+        }
+      ],
       "minAreaId": "fortune-river"
     },
     {
@@ -1520,6 +1848,20 @@
           "caldera-park",
           "meteor-valley"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Meteoric Iron",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Volcanic Sands",
+            "Windswept Beach",
+            "Volcanic Springs",
+            "Astral Caverns"
+          ]
+        }
       ],
       "minAreaId": "rubble-creek"
     },
@@ -1575,6 +1917,40 @@
           "meteor-valley"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Jade",
+          "locations": [
+            "Fortune River",
+            "Fortune River Delta",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "North Pole",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns"
+          ]
+        },
+        {
+          "name": "Opal",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Sunset Beach",
+            "Volcanic Sands",
+            "Windswept Beach",
+            "Magma Furnace",
+            "Infernal Heart",
+            "Volcanic Springs",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns",
+            "Seashell Beach"
+          ]
+        }
+      ],
       "minAreaId": "fortune-river"
     },
     {
@@ -1626,6 +2002,35 @@
           "snowy-mountains",
           "meteor-valley"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Moonstone",
+          "locations": [
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns",
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Iridium",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Fortune River Delta",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "North Pole",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns"
+          ]
+        }
       ],
       "minAreaId": "fortune-river"
     },
@@ -1679,6 +2084,53 @@
           "swamp-marsh",
           "sunscorched-desert"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Moonstone",
+          "locations": [
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns",
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Aurorite",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Fortune River Delta",
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "North Pole",
+            "Enchanted Ruins"
+          ]
+        },
+        {
+          "name": "Osmium",
+          "locations": [
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Volcanic Sands",
+            "Windswept Beach",
+            "Magma Furnace",
+            "Infernal Heart",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Timelocked Sanctuary",
+            "Volcanic Springs",
+            "Sandstone Stream",
+            "Pharaoh's Tomb"
+          ]
+        }
       ],
       "minAreaId": "fortune-river"
     },
@@ -1737,6 +2189,43 @@
           "caldera-park"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Silver Clamshell",
+          "locations": [
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Windswept Beach",
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Golden Pearl",
+          "locations": [
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Pearl",
+          "locations": [
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Windswept Beach",
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Coral",
+          "locations": [
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Windswept Beach",
+            "Seashell Beach"
+          ]
+        }
+      ],
       "minAreaId": "fortune-river"
     },
     {
@@ -1788,6 +2277,52 @@
           "swamp-marsh",
           "sunscorched-desert"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Pyronium",
+          "locations": [
+            "Volcanic Sands",
+            "Magma Furnace",
+            "Infernal Heart",
+            "Volcanic Springs"
+          ]
+        },
+        {
+          "name": "Peridot",
+          "locations": [
+            "Volcanic Sands",
+            "Windswept Beach",
+            "Magma Furnace",
+            "Infernal Heart",
+            "Volcanic Springs",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Onyx",
+          "locations": [
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Volcanic Sands",
+            "Windswept Beach",
+            "Magma Furnace",
+            "Infernal Heart",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Timelocked Sanctuary",
+            "Volcanic Springs",
+            "Seashell Beach",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        }
       ],
       "minAreaId": "caldera-park"
     },
@@ -1847,6 +2382,30 @@
           "magma-furnace",
           "sunscorched-desert"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Golden Pearl",
+          "locations": [
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Catseye",
+          "locations": [
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Volcanic Sands",
+            "Windswept Beach",
+            "Magma Furnace",
+            "Volcanic Springs",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        }
       ],
       "minAreaId": "fortune-river"
     },
@@ -1909,6 +2468,38 @@
           "meteor-valley"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Luminum",
+          "locations": [
+            "Sunset Beach",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Enchanted Ruins",
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Opal",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Sunset Beach",
+            "Volcanic Sands",
+            "Windswept Beach",
+            "Magma Furnace",
+            "Infernal Heart",
+            "Volcanic Springs",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns",
+            "Seashell Beach"
+          ]
+        }
+      ],
       "minAreaId": "fortune-river"
     },
     {
@@ -1970,6 +2561,51 @@
           "sunscorched-desert"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Aurorite",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Fortune River Delta",
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "North Pole",
+            "Enchanted Ruins"
+          ]
+        },
+        {
+          "name": "Uranium",
+          "locations": [
+            "Fortune River",
+            "Fortune River Delta",
+            "Azuralite Oasis",
+            "Infernal Heart"
+          ]
+        },
+        {
+          "name": "Osmium",
+          "locations": [
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Volcanic Sands",
+            "Windswept Beach",
+            "Magma Furnace",
+            "Infernal Heart",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Timelocked Sanctuary",
+            "Volcanic Springs",
+            "Sandstone Stream",
+            "Pharaoh's Tomb"
+          ]
+        }
+      ],
       "minAreaId": "fortune-river"
     },
     {
@@ -2024,6 +2660,36 @@
           "magma-furnace",
           "sunscorched-desert"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Fire Opal",
+          "locations": [
+            "Volcanic Sands",
+            "Magma Furnace",
+            "Infernal Heart",
+            "Volcanic Springs",
+            "Sandstone Stream",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Pyrelith",
+          "locations": [
+            "Magma Furnace",
+            "Infernal Heart"
+          ]
+        },
+        {
+          "name": "Cinnabar",
+          "locations": [
+            "Volcanic Sands",
+            "Magma Furnace",
+            "Infernal Heart",
+            "Volcanic Springs",
+            "Pharaoh's Tomb"
+          ]
+        }
       ],
       "minAreaId": "magma-furnace"
     },
@@ -2105,6 +2771,103 @@
           "sunscorched-desert"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Sapphire",
+          "locations": [
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "North Pole",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns"
+          ]
+        },
+        {
+          "name": "Emerald",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Frostbite River",
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Timelocked Sanctuary",
+            "Enchanted Ruins",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Diamond",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "North Pole",
+            "Timelocked Sanctuary",
+            "Meteor Falls"
+          ]
+        },
+        {
+          "name": "Gold",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Fortune River Delta",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Volcanic Sands",
+            "Magma Furnace",
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "North Pole",
+            "Fungal Marsh",
+            "Timelocked Sanctuary",
+            "Volcanic Springs",
+            "Enchanted Ruins",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Ruby",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        }
+      ],
       "minAreaId": "rubble-creek"
     },
     {
@@ -2158,6 +2921,32 @@
           "sunscorched-desert"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Ammonite Fossil",
+          "locations": [
+            "Windswept Beach",
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Dragon Bone",
+          "locations": [
+            "Magma Furnace",
+            "Infernal Heart",
+            "Windswept Beach"
+          ]
+        },
+        {
+          "name": "Bone",
+          "locations": [
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Pharaoh's Tomb"
+          ]
+        }
+      ],
       "minAreaId": "swamp-marsh"
     },
     {
@@ -2206,6 +2995,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "overgrown-caves",
+      "blueprintGuide": "Quest Giver: Ruins Archaeologist in Enchanted Ruins · Quest Name: Legacy of the Round Table",
       "requiredIngredientAreas": [
         [
           "overgrown-caves",
@@ -2235,6 +3025,74 @@
           "meteor-valley",
           "sunscorched-desert"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Radiant Gold",
+          "locations": [
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Timelocked Sanctuary",
+            "Enchanted Ruins"
+          ]
+        },
+        {
+          "name": "Rose Gold",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Volcanic Sands",
+            "Windswept Beach",
+            "Magma Furnace",
+            "Infernal Heart",
+            "Volcanic Springs",
+            "Enchanted Ruins",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Mythril",
+          "locations": [
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Enchanted Ruins"
+          ]
+        },
+        {
+          "name": "Gold",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Fortune River Delta",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Volcanic Sands",
+            "Magma Furnace",
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "North Pole",
+            "Fungal Marsh",
+            "Timelocked Sanctuary",
+            "Volcanic Springs",
+            "Enchanted Ruins",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        }
       ],
       "minAreaId": "overgrown-caves"
     },
@@ -2301,6 +3159,61 @@
           "meteor-valley"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Golden Pearl",
+          "locations": [
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Pink Diamond",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Fortune River Delta",
+            "Volcanic Sands",
+            "North Pole"
+          ]
+        },
+        {
+          "name": "Rose Gold",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Volcanic Sands",
+            "Windswept Beach",
+            "Magma Furnace",
+            "Infernal Heart",
+            "Volcanic Springs",
+            "Enchanted Ruins",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Diamond",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "North Pole",
+            "Timelocked Sanctuary",
+            "Meteor Falls"
+          ]
+        }
+      ],
       "minAreaId": "fortune-river"
     },
     {
@@ -2360,6 +3273,50 @@
           "crystal-caverns",
           "magma-furnace"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Starshine",
+          "locations": [
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Timelocked Sanctuary",
+            "Enchanted Ruins",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Inferlume",
+          "locations": [
+            "Infernal Heart",
+            "Windswept Beach",
+            "Sunset Beach",
+            "Volcanic Sands",
+            "Azuralite Oasis",
+            "Crystal Cavern River",
+            "Volcanic Springs",
+            "Seashell Beach",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Uranium",
+          "locations": [
+            "Fortune River",
+            "Fortune River Delta",
+            "Azuralite Oasis",
+            "Infernal Heart"
+          ]
+        }
       ],
       "minAreaId": "crystal-caverns"
     },
@@ -2434,6 +3391,60 @@
           "sunscorched-desert"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Meteoric Iron",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Volcanic Sands",
+            "Windswept Beach",
+            "Volcanic Springs",
+            "Astral Caverns"
+          ]
+        },
+        {
+          "name": "Vortessence",
+          "locations": [
+            "Fortune River Delta",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Windswept Beach",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Haunted Creek",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns"
+          ]
+        },
+        {
+          "name": "Moonstone",
+          "locations": [
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns",
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Catseye",
+          "locations": [
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Volcanic Sands",
+            "Windswept Beach",
+            "Magma Furnace",
+            "Volcanic Springs",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        }
+      ],
       "minAreaId": "fortune-river"
     },
     {
@@ -2504,6 +3515,54 @@
           "sunscorched-desert"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Palladium",
+          "locations": [
+            "Fortune River",
+            "Fortune River Delta",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Frostbite River",
+            "Starfall River",
+            "Astral Caverns"
+          ]
+        },
+        {
+          "name": "Ashvein",
+          "locations": [
+            "Sunset Beach",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Painite",
+          "locations": [
+            "Fortune River",
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Infernal Heart",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Volcanic Springs",
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Ruby",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        }
+      ],
       "minAreaId": "fortune-river"
     },
     {
@@ -2552,6 +3611,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "snowy-mountains",
+      "blueprintGuide": "Quest Giver: Apprentice Blacksmith in Snowy Shores · Quest Name: Finding Mythril",
       "requiredIngredientAreas": [
         [
           "snowy-mountains"
@@ -2572,6 +3632,53 @@
           "overgrown-caves",
           "swamp-marsh"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Tourmaline",
+          "locations": [
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak"
+          ]
+        },
+        {
+          "name": "Starshine",
+          "locations": [
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Timelocked Sanctuary",
+            "Enchanted Ruins",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Cinnabar",
+          "locations": [
+            "Volcanic Sands",
+            "Magma Furnace",
+            "Infernal Heart",
+            "Volcanic Springs",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Mythril",
+          "locations": [
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Enchanted Ruins"
+          ]
+        }
       ],
       "minAreaId": "snowy-mountains"
     },
@@ -2628,6 +3735,38 @@
           "magma-furnace",
           "sunscorched-desert"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Flarebloom",
+          "locations": [
+            "Volcanic Sands",
+            "Magma Furnace",
+            "Infernal Heart",
+            "Volcanic Springs"
+          ]
+        },
+        {
+          "name": "Fire Opal",
+          "locations": [
+            "Volcanic Sands",
+            "Magma Furnace",
+            "Infernal Heart",
+            "Volcanic Springs",
+            "Sandstone Stream",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Cinnabar",
+          "locations": [
+            "Volcanic Sands",
+            "Magma Furnace",
+            "Infernal Heart",
+            "Volcanic Springs",
+            "Pharaoh's Tomb"
+          ]
+        }
       ],
       "minAreaId": "caldera-park"
     },
@@ -2744,6 +3883,85 @@
           "overgrown-caves"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Pink Diamond",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Fortune River Delta",
+            "Volcanic Sands",
+            "North Pole"
+          ]
+        },
+        {
+          "name": "Borealite",
+          "locations": [
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "North Pole"
+          ]
+        },
+        {
+          "name": "Starshine",
+          "locations": [
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Timelocked Sanctuary",
+            "Enchanted Ruins",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Prismara",
+          "locations": [
+            "Azuralite Oasis",
+            "Overgrown Grotto",
+            "Enchanted Ruins"
+          ]
+        },
+        {
+          "name": "Diamond",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "North Pole",
+            "Timelocked Sanctuary",
+            "Meteor Falls"
+          ]
+        },
+        {
+          "name": "Luminum",
+          "locations": [
+            "Sunset Beach",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Enchanted Ruins",
+            "Seashell Beach"
+          ]
+        }
+      ],
       "minAreaId": "crystal-caverns"
     },
     {
@@ -2792,6 +4010,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "snowy-mountains",
+      "blueprintGuide": "Quest Giver: Builder in Snowy Shores · Quest Name: Repairing the Bridge",
       "requiredIngredientAreas": [
         [
           "snowy-mountains"
@@ -2813,6 +4032,60 @@
           "overgrown-caves",
           "swamp-marsh"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Frostshard",
+          "locations": [
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "North Pole"
+          ]
+        },
+        {
+          "name": "Borealite",
+          "locations": [
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "North Pole"
+          ]
+        },
+        {
+          "name": "Aetherite",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "North Pole",
+            "Timelocked Sanctuary",
+            "Enchanted Ruins",
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Mythril",
+          "locations": [
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Enchanted Ruins"
+          ]
+        }
       ],
       "minAreaId": "snowy-mountains"
     },
@@ -2869,6 +4142,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "overgrown-caves",
+      "blueprintGuide": "Quest Giver: Disgruntled Explorer in Overgrown Grotto · Quest Name: To Boldly Go",
       "requiredIngredientAreas": [
         [
           "overgrown-caves",
@@ -2892,6 +4166,58 @@
           "magma-furnace",
           "overgrown-caves"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Firefly Stone",
+          "locations": [
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Timelocked Sanctuary",
+            "Enchanted Ruins"
+          ]
+        },
+        {
+          "name": "Chrysoberyl",
+          "locations": [
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Rotwood Swamp"
+          ]
+        },
+        {
+          "name": "Lightshard",
+          "locations": [
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Timelocked Sanctuary",
+            "Enchanted Ruins"
+          ]
+        },
+        {
+          "name": "Glowmoss",
+          "locations": [
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Timelocked Sanctuary",
+            "Enchanted Ruins"
+          ]
+        },
+        {
+          "name": "Painite",
+          "locations": [
+            "Fortune River",
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Infernal Heart",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Volcanic Springs",
+            "Seashell Beach"
+          ]
+        }
       ],
       "minAreaId": "overgrown-caves"
     },
@@ -2948,6 +4274,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "swamp-marsh",
+      "blueprintGuide": "Quest Giver: Familiar Fisherman in Rotwood Swamp · Quest Name: Murky Waters",
       "requiredIngredientAreas": [
         [
           "overgrown-caves",
@@ -2971,6 +4298,64 @@
           "swamp-marsh",
           "meteor-valley"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Chrysoberyl",
+          "locations": [
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Rotwood Swamp"
+          ]
+        },
+        {
+          "name": "Diopside",
+          "locations": [
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Timelocked Sanctuary"
+          ]
+        },
+        {
+          "name": "Mercury",
+          "locations": [
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Timelocked Sanctuary",
+            "Meteor Falls",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Bismuth",
+          "locations": [
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Timelocked Sanctuary"
+          ]
+        },
+        {
+          "name": "Diamond",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "North Pole",
+            "Timelocked Sanctuary",
+            "Meteor Falls"
+          ]
+        }
       ],
       "minAreaId": "swamp-marsh"
     },
@@ -3054,6 +4439,50 @@
           "magma-furnace"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Volcanic Core",
+          "locations": [
+            "Magma Furnace",
+            "Infernal Heart"
+          ]
+        },
+        {
+          "name": "Vortessence",
+          "locations": [
+            "Fortune River Delta",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Windswept Beach",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Haunted Creek",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns"
+          ]
+        },
+        {
+          "name": "Fire Opal",
+          "locations": [
+            "Volcanic Sands",
+            "Magma Furnace",
+            "Infernal Heart",
+            "Volcanic Springs",
+            "Sandstone Stream",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Pyronium",
+          "locations": [
+            "Volcanic Sands",
+            "Magma Furnace",
+            "Infernal Heart",
+            "Volcanic Springs"
+          ]
+        }
+      ],
       "minAreaId": "magma-furnace"
     },
     {
@@ -3088,6 +4517,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "overgrown-caves",
+      "blueprintGuide": "Quest Giver: Professor in Overgrown Grotto · Quest Name: Terra Incognita",
       "requiredIngredientAreas": [
         [
           "overgrown-caves",
@@ -3101,6 +4531,35 @@
           "crystal-caverns",
           "overgrown-caves"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Chrysoberyl",
+          "locations": [
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Rotwood Swamp"
+          ]
+        },
+        {
+          "name": "Specterite",
+          "locations": [
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "Enchanted Ruins"
+          ]
+        },
+        {
+          "name": "Prismara",
+          "locations": [
+            "Azuralite Oasis",
+            "Overgrown Grotto",
+            "Enchanted Ruins"
+          ]
+        }
       ],
       "minAreaId": "overgrown-caves"
     },
@@ -3173,6 +4632,39 @@
           "sunscorched-desert"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Dinosaur Skull",
+          "locations": [
+            "Infernal Heart"
+          ]
+        },
+        {
+          "name": "Volcanic Core",
+          "locations": [
+            "Magma Furnace",
+            "Infernal Heart"
+          ]
+        },
+        {
+          "name": "Dragon Bone",
+          "locations": [
+            "Magma Furnace",
+            "Infernal Heart",
+            "Windswept Beach"
+          ]
+        },
+        {
+          "name": "Cinnabar",
+          "locations": [
+            "Volcanic Sands",
+            "Magma Furnace",
+            "Infernal Heart",
+            "Volcanic Springs",
+            "Pharaoh's Tomb"
+          ]
+        }
+      ],
       "minAreaId": "magma-furnace"
     },
     {
@@ -3228,6 +4720,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "snowy-mountains",
+      "blueprintGuide": "Quest Giver: Mountain Surveyor in Frostbitten Path · Quest Name: Clearing The Path",
       "requiredIngredientAreas": [
         [
           "snowy-mountains"
@@ -3248,6 +4741,59 @@
           "swamp-marsh",
           "meteor-valley"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Cryonic Artifact",
+          "locations": [
+            "Frozen Peak"
+          ]
+        },
+        {
+          "name": "Aquamarine",
+          "locations": [
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "North Pole",
+            "Starfall River",
+            "Astral Caverns"
+          ]
+        },
+        {
+          "name": "Tourmaline",
+          "locations": [
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak"
+          ]
+        },
+        {
+          "name": "Frostshard",
+          "locations": [
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "North Pole"
+          ]
+        },
+        {
+          "name": "Cobalt",
+          "locations": [
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "North Pole",
+            "Timelocked Sanctuary",
+            "Enchanted Ruins",
+            "Meteor Falls"
+          ]
+        }
       ],
       "minAreaId": "snowy-mountains"
     },
@@ -3297,6 +4843,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "overgrown-caves",
+      "blueprintGuide": "Quest Giver: Druid in Deeproot Spring · Quest Name: Spirits of the Grotto",
       "requiredIngredientAreas": [
         [
           "overgrown-caves",
@@ -3313,6 +4860,41 @@
         [
           "overgrown-caves"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Firefly Stone",
+          "locations": [
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Timelocked Sanctuary",
+            "Enchanted Ruins"
+          ]
+        },
+        {
+          "name": "Radiant Gold",
+          "locations": [
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Timelocked Sanctuary",
+            "Enchanted Ruins"
+          ]
+        },
+        {
+          "name": "Chrysoberyl",
+          "locations": [
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Rotwood Swamp"
+          ]
+        },
+        {
+          "name": "Vineheart",
+          "locations": [
+            "Deeproot Spring"
+          ]
+        }
       ],
       "minAreaId": "overgrown-caves"
     },
@@ -3362,6 +4944,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "the-void",
+      "blueprintGuide": "Quest Giver: Interdimensional Traveler in The Void · Quest Name: Void Searcher",
       "requiredIngredientAreas": [
         [
           "fortune-river",
@@ -3377,6 +4960,37 @@
           "crystal-caverns",
           "overgrown-caves"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Vortessence",
+          "locations": [
+            "Fortune River Delta",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Windswept Beach",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Haunted Creek",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns"
+          ]
+        },
+        {
+          "name": "Voidstone",
+          "locations": [
+            "The Void"
+          ]
+        },
+        {
+          "name": "Prismara",
+          "locations": [
+            "Azuralite Oasis",
+            "Overgrown Grotto",
+            "Enchanted Ruins"
+          ]
+        }
       ],
       "minAreaId": "the-void"
     },
@@ -3433,6 +5047,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "overgrown-caves",
+      "blueprintGuide": "This blueprint is located within the maze inside Abyssal Depth.",
       "requiredIngredientAreas": [
         [
           "magma-furnace"
@@ -3454,6 +5069,52 @@
         [
           "overgrown-caves"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Dinosaur Skull",
+          "locations": [
+            "Infernal Heart"
+          ]
+        },
+        {
+          "name": "Chrysoberyl",
+          "locations": [
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Rotwood Swamp"
+          ]
+        },
+        {
+          "name": "Specterite",
+          "locations": [
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "Enchanted Ruins"
+          ]
+        },
+        {
+          "name": "Painite",
+          "locations": [
+            "Fortune River",
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Infernal Heart",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Volcanic Springs",
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Umbrite",
+          "locations": [
+            "Abyssal Depth"
+          ]
+        }
       ],
       "minAreaId": "overgrown-caves"
     },
@@ -3510,6 +5171,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "swamp-marsh",
+      "blueprintGuide": "Quest Giver: Mushroom Man in Fungal Marsh · Quest Name: Mushroom Mania",
       "requiredIngredientAreas": [
         [
           "swamp-marsh"
@@ -3524,6 +5186,36 @@
         [
           "swamp-marsh"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Astral Spore",
+          "locations": [
+            "Fungal Marsh",
+            "Timelocked Sanctuary"
+          ]
+        },
+        {
+          "name": "Red Beryl",
+          "locations": [
+            "Fungal Marsh",
+            "Timelocked Sanctuary",
+            "Astral Caverns",
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Vineheart",
+          "locations": [
+            "Deeproot Spring"
+          ]
+        },
+        {
+          "name": "Gloomcap",
+          "locations": [
+            "Fungal Marsh"
+          ]
+        }
       ],
       "minAreaId": "swamp-marsh"
     },
@@ -3587,6 +5279,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "swamp-marsh",
+      "blueprintGuide": "Quest Giver: Swamp Man in Rotwood Swamp · Quest Name: Ominous Stones",
       "requiredIngredientAreas": [
         [
           "swamp-marsh",
@@ -3603,6 +5296,44 @@
           "overgrown-caves",
           "swamp-marsh"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Star Garnet",
+          "locations": [
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Timelocked Sanctuary",
+            "Meteor Falls",
+            "Starfall River"
+          ]
+        },
+        {
+          "name": "Bloodstone",
+          "locations": [
+            "Rotwood Swamp",
+            "Timelocked Sanctuary"
+          ]
+        },
+        {
+          "name": "Bismuth",
+          "locations": [
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Timelocked Sanctuary"
+          ]
+        },
+        {
+          "name": "Mythril",
+          "locations": [
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Enchanted Ruins"
+          ]
+        }
       ],
       "minAreaId": "swamp-marsh"
     },
@@ -3652,6 +5383,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "overgrown-caves",
+      "blueprintGuide": "Quest Giver: Ancient Sword in Enchanted Ruins · Quest Name: Caliburn's Rest",
       "requiredIngredientAreas": [
         [
           "overgrown-caves",
@@ -3669,6 +5401,43 @@
           "overgrown-caves",
           "swamp-marsh"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Radiant Gold",
+          "locations": [
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Timelocked Sanctuary",
+            "Enchanted Ruins"
+          ]
+        },
+        {
+          "name": "Adamantine",
+          "locations": [
+            "Enchanted Ruins"
+          ]
+        },
+        {
+          "name": "Prismara",
+          "locations": [
+            "Azuralite Oasis",
+            "Overgrown Grotto",
+            "Enchanted Ruins"
+          ]
+        },
+        {
+          "name": "Mythril",
+          "locations": [
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Enchanted Ruins"
+          ]
+        }
       ],
       "minAreaId": "overgrown-caves"
     },
@@ -3725,6 +5494,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "swamp-marsh",
+      "blueprintGuide": "Quest Giver: Timelocked Spirit in Timelocked Sanctuary · Quest Name: Lost in Time",
       "requiredIngredientAreas": [
         [
           "overgrown-caves",
@@ -3743,6 +5513,46 @@
         [
           "overgrown-caves"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Radiant Gold",
+          "locations": [
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Timelocked Sanctuary",
+            "Enchanted Ruins"
+          ]
+        },
+        {
+          "name": "Astral Spore",
+          "locations": [
+            "Fungal Marsh",
+            "Timelocked Sanctuary"
+          ]
+        },
+        {
+          "name": "Red Beryl",
+          "locations": [
+            "Fungal Marsh",
+            "Timelocked Sanctuary",
+            "Astral Caverns",
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Eternium",
+          "locations": [
+            "Timelocked Sanctuary"
+          ]
+        },
+        {
+          "name": "Umbrite",
+          "locations": [
+            "Abyssal Depth"
+          ]
+        }
       ],
       "minAreaId": "swamp-marsh"
     },
@@ -3799,6 +5609,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "sunscorched-desert",
+      "blueprintGuide": "Quest Giver: Craftsman in Sandstone Stream · Quest Name: Priority Supplies",
       "requiredIngredientAreas": [
         [
           "meteor-valley"
@@ -3816,6 +5627,47 @@
         [
           "sunscorched-desert"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Starpiercer",
+          "locations": [
+            "Meteor Falls"
+          ]
+        },
+        {
+          "name": "Inferlume",
+          "locations": [
+            "Infernal Heart",
+            "Windswept Beach",
+            "Sunset Beach",
+            "Volcanic Sands",
+            "Azuralite Oasis",
+            "Crystal Cavern River",
+            "Volcanic Springs",
+            "Seashell Beach",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Solarium",
+          "locations": [
+            "Sandstone Stream",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Agate",
+          "locations": [
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        }
       ],
       "minAreaId": "sunscorched-desert"
     },
@@ -3872,6 +5724,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "meteor-valley",
+      "blueprintGuide": "Quest Giver: Familiar Merchant in Meteor Falls · Quest Name: The Merchant's Request",
       "requiredIngredientAreas": [
         [
           "meteor-valley",
@@ -3891,6 +5744,48 @@
         [
           "meteor-valley"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Depleted Shard",
+          "locations": [
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns",
+            "Lifespring Oasis"
+          ]
+        },
+        {
+          "name": "Star Garnet",
+          "locations": [
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Timelocked Sanctuary",
+            "Meteor Falls",
+            "Starfall River"
+          ]
+        },
+        {
+          "name": "Vortessence",
+          "locations": [
+            "Fortune River Delta",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Windswept Beach",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Haunted Creek",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns"
+          ]
+        },
+        {
+          "name": "Starpiercer",
+          "locations": [
+            "Meteor Falls"
+          ]
+        }
       ],
       "minAreaId": "meteor-valley"
     },
@@ -3948,6 +5843,7 @@
       "statusTimerReductionPct": 30,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "meteor-valley",
+      "blueprintGuide": "Quest Giver: Astronomer in Starfall River · Quest Name: Valley Anomaly",
       "requiredIngredientAreas": [
         [
           "meteor-valley",
@@ -3962,6 +5858,38 @@
         [
           "meteor-valley"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Depleted Shard",
+          "locations": [
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns",
+            "Lifespring Oasis"
+          ]
+        },
+        {
+          "name": "Astral Spore",
+          "locations": [
+            "Fungal Marsh",
+            "Timelocked Sanctuary"
+          ]
+        },
+        {
+          "name": "Singularium",
+          "locations": [
+            "Starfall River"
+          ]
+        },
+        {
+          "name": "Sunstone",
+          "locations": [
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns"
+          ]
+        }
       ],
       "minAreaId": "meteor-valley"
     },
@@ -4018,6 +5946,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "fortune-river",
+      "blueprintGuide": "Quest Giver: Dredge Master in Fortune River · Quest Name: Dredge Master · Complete 100 quests to obtain the blueprint.",
       "requiredIngredientAreas": [
         [
           "overgrown-caves",
@@ -4037,6 +5966,47 @@
         [
           "overgrown-caves"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Chrysoberyl",
+          "locations": [
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Rotwood Swamp"
+          ]
+        },
+        {
+          "name": "Aquamarine",
+          "locations": [
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "North Pole",
+            "Starfall River",
+            "Astral Caverns"
+          ]
+        },
+        {
+          "name": "Adamantine",
+          "locations": [
+            "Enchanted Ruins"
+          ]
+        },
+        {
+          "name": "Prismara",
+          "locations": [
+            "Azuralite Oasis",
+            "Overgrown Grotto",
+            "Enchanted Ruins"
+          ]
+        },
+        {
+          "name": "Umbrite",
+          "locations": [
+            "Abyssal Depth"
+          ]
+        }
       ],
       "minAreaId": "overgrown-caves"
     },
@@ -4093,6 +6063,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "sunscorched-desert",
+      "blueprintGuide": "This blueprint is a possible reward from Pharaoh's Tomb treasure chests: · Gilded Tomb Treasure Chest · Royal Tomb Treasure Chest",
       "requiredIngredientAreas": [
         [
           "sunscorched-desert"
@@ -4103,6 +6074,27 @@
         [
           "sunscorched-desert"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Eye of the Sands",
+          "locations": [
+            "Mystic Floodplains",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Natron Salt",
+          "locations": [
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Ushabti",
+          "locations": [
+            "Pharaoh's Tomb"
+          ]
+        }
       ],
       "minAreaId": "sunscorched-desert"
     },
@@ -4165,6 +6157,8 @@
         }
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "meteor-valley",
+      "blueprintGuide": "Quest Giver: Meteor Guardian in Astral Caverns · Quest Name: Galactic Guardian",
       "requiredIngredientAreas": [
         [
           "meteor-valley"
@@ -4180,6 +6174,39 @@
           "overgrown-caves",
           "swamp-marsh"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Celestium",
+          "locations": [
+            "Astral Caverns"
+          ]
+        },
+        {
+          "name": "Sunstone",
+          "locations": [
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns"
+          ]
+        },
+        {
+          "name": "Eternium",
+          "locations": [
+            "Timelocked Sanctuary"
+          ]
+        },
+        {
+          "name": "Mythril",
+          "locations": [
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Enchanted Ruins"
+          ]
+        }
       ],
       "minAreaId": "meteor-valley"
     },
@@ -4222,6 +6249,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "sunscorched-desert",
+      "blueprintGuide": "This blueprint is a possible reward from Pharaoh's Tomb treasure chests: · Gilded Tomb Treasure Chest · Royal Tomb Treasure Chest",
       "requiredIngredientAreas": [
         [
           "sunscorched-desert"
@@ -4232,6 +6260,27 @@
         [
           "sunscorched-desert"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Scarab Amber",
+          "locations": [
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Canopic Gold",
+          "locations": [
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Key of Life",
+          "locations": [
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        }
       ],
       "minAreaId": "sunscorched-desert"
     },
@@ -4302,6 +6351,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "sunscorched-desert",
+      "blueprintGuide": "Quest Giver: Resting Traveler in Sandstone Stream · Quest Name: Eye of the Sands",
       "requiredIngredientAreas": [
         [
           "sunscorched-desert"
@@ -4316,6 +6366,39 @@
         [
           "overgrown-caves"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Eye of the Sands",
+          "locations": [
+            "Mystic Floodplains",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Singularium",
+          "locations": [
+            "Starfall River"
+          ]
+        },
+        {
+          "name": "Aetherium",
+          "locations": [
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Umbrite",
+          "locations": [
+            "Abyssal Depth"
+          ]
+        }
       ],
       "minAreaId": "sunscorched-desert"
     },
@@ -4344,6 +6427,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "sunscorched-desert",
+      "blueprintGuide": "Quest Giver: Environmentalist in Lifespring Oasis · Quest Name: Purifying the Oasis",
       "requiredIngredientAreas": [
         [
           "sunscorched-desert"
@@ -4362,6 +6446,46 @@
         [
           "sunscorched-desert"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Key of Life",
+          "locations": [
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Prismara",
+          "locations": [
+            "Azuralite Oasis",
+            "Overgrown Grotto",
+            "Enchanted Ruins"
+          ]
+        },
+        {
+          "name": "Catseye",
+          "locations": [
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Volcanic Sands",
+            "Windswept Beach",
+            "Magma Furnace",
+            "Volcanic Springs",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Agate",
+          "locations": [
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        }
       ],
       "minAreaId": "sunscorched-desert"
     },
@@ -4418,6 +6542,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "sunscorched-desert",
+      "blueprintGuide": "This blueprint is a possible reward from Pharaoh's Tomb treasure chests: · Gilded Tomb Treasure Chest · Royal Tomb Treasure Chest",
       "requiredIngredientAreas": [
         [
           "sunscorched-desert"
@@ -4428,6 +6553,26 @@
         [
           "sunscorched-desert"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Feather of Ma'at",
+          "locations": [
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Eternal Lotus",
+          "locations": [
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Scarab Amber",
+          "locations": [
+            "Pharaoh's Tomb"
+          ]
+        }
       ],
       "minAreaId": "sunscorched-desert"
     },
@@ -4477,6 +6622,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "sunscorched-desert",
+      "blueprintGuide": "This blueprint is a possible reward from Pharaoh's Tomb treasure chests: · Gilded Tomb Treasure Chest · Royal Tomb Treasure Chest",
       "requiredIngredientAreas": [
         [
           "sunscorched-desert"
@@ -4487,6 +6633,27 @@
         [
           "sunscorched-desert"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Canopic Gold",
+          "locations": [
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Sky Iron",
+          "locations": [
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Solarium",
+          "locations": [
+            "Sandstone Stream",
+            "Pharaoh's Tomb"
+          ]
+        }
       ],
       "minAreaId": "sunscorched-desert"
     },
@@ -4570,7 +6737,8 @@
         }
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
-      "blueprintAreaId": "swamp-marsh",
+      "blueprintAreaId": "caldera-park",
+      "blueprintGuide": "Quest Giver: The Greatest Prospector in Fungal Marsh · Quest Name: The Grand Challenge",
       "requiredIngredientAreas": [
         [
           "snowy-mountains"
@@ -4593,6 +6761,52 @@
         [
           "overgrown-caves"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Cryonic Artifact",
+          "locations": [
+            "Frozen Peak"
+          ]
+        },
+        {
+          "name": "Dinosaur Skull",
+          "locations": [
+            "Infernal Heart"
+          ]
+        },
+        {
+          "name": "Astral Spore",
+          "locations": [
+            "Fungal Marsh",
+            "Timelocked Sanctuary"
+          ]
+        },
+        {
+          "name": "Bloodstone",
+          "locations": [
+            "Rotwood Swamp",
+            "Timelocked Sanctuary"
+          ]
+        },
+        {
+          "name": "Vineheart",
+          "locations": [
+            "Deeproot Spring"
+          ]
+        },
+        {
+          "name": "Eternium",
+          "locations": [
+            "Timelocked Sanctuary"
+          ]
+        },
+        {
+          "name": "Umbrite",
+          "locations": [
+            "Abyssal Depth"
+          ]
+        }
       ],
       "minAreaId": "swamp-marsh"
     },
@@ -4656,6 +6870,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "meteor-valley",
+      "blueprintGuide": "Quest Giver: Clockmaker in Meteor Falls · Quest Name: Clockwork Coolant",
       "requiredIngredientAreas": [
         [
           "magma-furnace"
@@ -4677,6 +6892,57 @@
           "meteor-valley",
           "sunscorched-desert"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Dinosaur Skull",
+          "locations": [
+            "Infernal Heart"
+          ]
+        },
+        {
+          "name": "Bloodstone",
+          "locations": [
+            "Rotwood Swamp",
+            "Timelocked Sanctuary"
+          ]
+        },
+        {
+          "name": "Celestium",
+          "locations": [
+            "Astral Caverns"
+          ]
+        },
+        {
+          "name": "Gold",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Fortune River Delta",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Volcanic Sands",
+            "Magma Furnace",
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "North Pole",
+            "Fungal Marsh",
+            "Timelocked Sanctuary",
+            "Volcanic Springs",
+            "Enchanted Ruins",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        }
       ],
       "minAreaId": "meteor-valley"
     },
@@ -4747,6 +7013,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "meteor-valley",
+      "blueprintGuide": "Quest Giver: Fallen Crate in Starfall River · Quest Name: Mysterious Crate",
       "requiredIngredientAreas": [
         [
           "meteor-valley"
@@ -4757,6 +7024,26 @@
         [
           "meteor-valley"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Singularium",
+          "locations": [
+            "Starfall River"
+          ]
+        },
+        {
+          "name": "Starpiercer",
+          "locations": [
+            "Meteor Falls"
+          ]
+        },
+        {
+          "name": "Celestium",
+          "locations": [
+            "Astral Caverns"
+          ]
+        }
       ],
       "minAreaId": "meteor-valley"
     },
@@ -4806,6 +7093,7 @@
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
       "blueprintAreaId": "sunscorched-desert",
+      "blueprintGuide": "This blueprint is a possible reward from the Pharaoh's Tomb Sarcophagus Treasure Chest.",
       "requiredIngredientAreas": [
         [
           "sunscorched-desert"
@@ -4825,6 +7113,47 @@
         [
           "sunscorched-desert"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Eye of the Sands",
+          "locations": [
+            "Mystic Floodplains",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Feather of Ma'at",
+          "locations": [
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Eternal Lotus",
+          "locations": [
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Key of Life",
+          "locations": [
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Solarium",
+          "locations": [
+            "Sandstone Stream",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Ushabti",
+          "locations": [
+            "Pharaoh's Tomb"
+          ]
+        }
       ],
       "minAreaId": "sunscorched-desert"
     },
@@ -4873,6 +7202,7 @@
         }
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintGuide": "This blueprint can be bought in the Haunted Creek shop for 300 Candy",
       "requiredIngredientAreas": [
         [
           "rubble-creek",
@@ -4885,6 +7215,45 @@
           "swamp-marsh",
           "sunscorched-desert"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Lapis Lazuli",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "Haunted Creek",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Rock Candy",
+          "locations": [
+            "Haunted Creek"
+          ]
+        },
+        {
+          "name": "Lost Soul",
+          "locations": [
+            "Haunted Creek"
+          ]
+        },
+        {
+          "name": "Bone",
+          "locations": [
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Pharaoh's Tomb"
+          ]
+        }
       ],
       "minAreaId": "swamp-marsh"
     },
@@ -4962,6 +7331,70 @@
           "sunscorched-desert"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Emerald",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Frostbite River",
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Timelocked Sanctuary",
+            "Enchanted Ruins",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Catseye",
+          "locations": [
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Volcanic Sands",
+            "Windswept Beach",
+            "Magma Furnace",
+            "Volcanic Springs",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Diamond",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "North Pole",
+            "Timelocked Sanctuary",
+            "Meteor Falls"
+          ]
+        },
+        {
+          "name": "Bone",
+          "locations": [
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Pharaoh's Tomb"
+          ]
+        }
+      ],
       "minAreaId": "swamp-marsh"
     },
     {
@@ -5022,6 +7455,50 @@
           "sunscorched-desert"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Peppermint Prism",
+          "locations": [
+            "North Pole"
+          ]
+        },
+        {
+          "name": "Candy Cane",
+          "locations": [
+            "North Pole"
+          ]
+        },
+        {
+          "name": "Gold",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Fortune River Delta",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Volcanic Sands",
+            "Magma Furnace",
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "North Pole",
+            "Fungal Marsh",
+            "Timelocked Sanctuary",
+            "Volcanic Springs",
+            "Enchanted Ruins",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        }
+      ],
       "minAreaId": "rubble-creek"
     },
     {
@@ -5069,6 +7546,7 @@
         }
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintGuide": "This blueprint can be bought in the Haunted Creek shop for 550 Candy",
       "requiredIngredientAreas": [
         [
           "fortune-river",
@@ -5087,6 +7565,51 @@
           "swamp-marsh",
           "sunscorched-desert"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Vortessence",
+          "locations": [
+            "Fortune River Delta",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Windswept Beach",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Haunted Creek",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns"
+          ]
+        },
+        {
+          "name": "Lost Soul",
+          "locations": [
+            "Haunted Creek"
+          ]
+        },
+        {
+          "name": "Painite",
+          "locations": [
+            "Fortune River",
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Infernal Heart",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Volcanic Springs",
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Bone",
+          "locations": [
+            "Haunted Creek",
+            "Rotwood Swamp",
+            "Fungal Marsh",
+            "Pharaoh's Tomb"
+          ]
+        }
       ],
       "minAreaId": "swamp-marsh"
     },
@@ -5149,6 +7672,39 @@
           "sunscorched-desert"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Vortessence",
+          "locations": [
+            "Fortune River Delta",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Windswept Beach",
+            "Frostbite River",
+            "Frostbite Waterfall",
+            "Haunted Creek",
+            "Meteor Falls",
+            "Starfall River",
+            "Astral Caverns"
+          ]
+        },
+        {
+          "name": "Lost Soul",
+          "locations": [
+            "Haunted Creek"
+          ]
+        },
+        {
+          "name": "Cinnabar",
+          "locations": [
+            "Volcanic Sands",
+            "Magma Furnace",
+            "Infernal Heart",
+            "Volcanic Springs",
+            "Pharaoh's Tomb"
+          ]
+        }
+      ],
       "minAreaId": "caldera-park"
     },
     {
@@ -5200,6 +7756,28 @@
         [
           "snowy-mountains"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Peppermint Prism",
+          "locations": [
+            "North Pole"
+          ]
+        },
+        {
+          "name": "Candy Cane",
+          "locations": [
+            "North Pole"
+          ]
+        },
+        {
+          "name": "Frostshard",
+          "locations": [
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "North Pole"
+          ]
+        }
       ],
       "minAreaId": "snowy-mountains"
     },
@@ -5255,6 +7833,7 @@
         }
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintGuide": "This blueprint can be purchased in the Easter Event shop for 100 Eggs",
       "requiredIngredientAreas": [
         [
           "rubble-creek",
@@ -5277,6 +7856,54 @@
           "crystal-caverns",
           "overgrown-caves"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Pink Diamond",
+          "locations": [
+            "Rubble Creek Sands",
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Fortune River Delta",
+            "Volcanic Sands",
+            "North Pole"
+          ]
+        },
+        {
+          "name": "Flarebloom",
+          "locations": [
+            "Volcanic Sands",
+            "Magma Furnace",
+            "Infernal Heart",
+            "Volcanic Springs"
+          ]
+        },
+        {
+          "name": "Catseye",
+          "locations": [
+            "Rubble Creek Deposits",
+            "Fortune River",
+            "Volcanic Sands",
+            "Windswept Beach",
+            "Magma Furnace",
+            "Volcanic Springs",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Luminum",
+          "locations": [
+            "Sunset Beach",
+            "Crystal Cavern River",
+            "Azuralite Oasis",
+            "Overgrown Grotto",
+            "Deeproot Spring",
+            "Enchanted Ruins",
+            "Seashell Beach"
+          ]
+        }
       ],
       "minAreaId": "caldera-park"
     },
@@ -5339,6 +7966,7 @@
         }
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintGuide": "This blueprint can be purchased for 500 Sand Dollars at the Blueprint and Trinket Vendor on Seashell Isle.",
       "requiredIngredientAreas": [
         [
           "caldera-park"
@@ -5350,6 +7978,38 @@
           "magma-furnace",
           "sunscorched-desert"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Ammonite Fossil",
+          "locations": [
+            "Windswept Beach",
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Nautilus Shell",
+          "locations": [
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Inferlume",
+          "locations": [
+            "Infernal Heart",
+            "Windswept Beach",
+            "Sunset Beach",
+            "Volcanic Sands",
+            "Azuralite Oasis",
+            "Crystal Cavern River",
+            "Volcanic Springs",
+            "Seashell Beach",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        }
       ],
       "minAreaId": "caldera-park"
     },
@@ -5405,6 +8065,7 @@
         }
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintGuide": "This blueprint can be bought in the Haunted Creek shop for 800 Candy",
       "requiredIngredientAreas": [
         [
           "overgrown-caves",
@@ -5413,6 +8074,37 @@
         [
           "swamp-marsh"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Radiant Gold",
+          "locations": [
+            "Deeproot Spring",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Timelocked Sanctuary",
+            "Enchanted Ruins"
+          ]
+        },
+        {
+          "name": "Astral Spore",
+          "locations": [
+            "Fungal Marsh",
+            "Timelocked Sanctuary"
+          ]
+        },
+        {
+          "name": "Pumpkin Soul",
+          "locations": [
+            "Haunted Creek"
+          ]
+        },
+        {
+          "name": "Lost Soul",
+          "locations": [
+            "Haunted Creek"
+          ]
+        }
       ],
       "minAreaId": "swamp-marsh"
     },
@@ -5479,6 +8171,52 @@
           "crystal-caverns",
           "overgrown-caves"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Cryonic Artifact",
+          "locations": [
+            "Frozen Peak"
+          ]
+        },
+        {
+          "name": "Volcanic Core",
+          "locations": [
+            "Magma Furnace",
+            "Infernal Heart"
+          ]
+        },
+        {
+          "name": "Pumpkin Soul",
+          "locations": [
+            "Haunted Creek"
+          ]
+        },
+        {
+          "name": "Inferlume",
+          "locations": [
+            "Infernal Heart",
+            "Windswept Beach",
+            "Sunset Beach",
+            "Volcanic Sands",
+            "Azuralite Oasis",
+            "Crystal Cavern River",
+            "Volcanic Springs",
+            "Seashell Beach",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Prismara",
+          "locations": [
+            "Azuralite Oasis",
+            "Overgrown Grotto",
+            "Enchanted Ruins"
+          ]
+        }
       ],
       "minAreaId": "snowy-mountains"
     },
@@ -5553,6 +8291,32 @@
           "meteor-valley"
         ]
       ],
+      "ingredientSources": [
+        {
+          "name": "Pumpkin Soul",
+          "locations": [
+            "Haunted Creek"
+          ]
+        },
+        {
+          "name": "Lost Soul",
+          "locations": [
+            "Haunted Creek"
+          ]
+        },
+        {
+          "name": "Celestium",
+          "locations": [
+            "Astral Caverns"
+          ]
+        },
+        {
+          "name": "Moonspire",
+          "locations": [
+            "Haunted Creek"
+          ]
+        }
+      ],
       "minAreaId": "meteor-valley"
     },
     {
@@ -5608,6 +8372,34 @@
         [
           "swamp-marsh"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Peppermint Prism",
+          "locations": [
+            "North Pole"
+          ]
+        },
+        {
+          "name": "Frostshard",
+          "locations": [
+            "Frostbite Waterfall",
+            "Frozen Peak",
+            "North Pole"
+          ]
+        },
+        {
+          "name": "North Star",
+          "locations": [
+            "North Pole"
+          ]
+        },
+        {
+          "name": "Eternium",
+          "locations": [
+            "Timelocked Sanctuary"
+          ]
+        }
       ],
       "minAreaId": "swamp-marsh"
     },
@@ -5677,6 +8469,7 @@
         }
       },
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintGuide": "This blueprint can be purchased for 1000 Sand Dollars at the Blueprint and Trinket Vendor on Seashell Isle. · Category:Equipment · Category:Blueprints",
       "requiredIngredientAreas": [
         [
           "fortune-river",
@@ -5691,6 +8484,50 @@
           "magma-furnace",
           "overgrown-caves"
         ]
+      ],
+      "ingredientSources": [
+        {
+          "name": "Forgotten Totem",
+          "locations": [
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Nautilus Shell",
+          "locations": [
+            "Seashell Beach"
+          ]
+        },
+        {
+          "name": "Inferlume",
+          "locations": [
+            "Infernal Heart",
+            "Windswept Beach",
+            "Sunset Beach",
+            "Volcanic Sands",
+            "Azuralite Oasis",
+            "Crystal Cavern River",
+            "Volcanic Springs",
+            "Seashell Beach",
+            "Sandstone Stream",
+            "Mystic Floodplains",
+            "Lifespring Oasis",
+            "Pharaoh's Tomb"
+          ]
+        },
+        {
+          "name": "Painite",
+          "locations": [
+            "Fortune River",
+            "Sunset Beach",
+            "Fortune River Delta",
+            "Infernal Heart",
+            "Abyssal Depth",
+            "Haunted Creek",
+            "Volcanic Springs",
+            "Seashell Beach"
+          ]
+        }
       ],
       "minAreaId": "fortune-river"
     }
@@ -6081,7 +8918,7 @@
       "id": "crystal-touch",
       "name": "Crystal Touch",
       "effectsText": "10% chance for materials to be crystalline.",
-      "aetheriteChance": "0%00",
+      "aetheriteChance": "0%",
       "aetheriumChance": "8.40%",
       "seedOfLightLocked": true,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Enchanting#tabber-Shovels"
@@ -6091,7 +8928,7 @@
       "name": "Excavating",
       "effectsText": "25% chance to get 2-4 extra ores when they are Common to Rare.",
       "aetheriteChance": "17.02%",
-      "aetheriumChance": "0%00",
+      "aetheriumChance": "0%",
       "seedOfLightLocked": false,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Enchanting#tabber-Shovels"
     },
@@ -6100,7 +8937,7 @@
       "name": "Geothermal",
       "effectsText": "2% base chance of getting a Geode when digging. (higher dig speed = lower chance)",
       "aetheriteChance": "17.02%",
-      "aetheriumChance": "0%00",
+      "aetheriumChance": "0%",
       "seedOfLightLocked": false,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Enchanting#tabber-Shovels"
     },
@@ -6108,7 +8945,7 @@
       "id": "mastered",
       "name": "Mastered",
       "effectsText": "Auto-Panning now has 100% quality.",
-      "aetheriteChance": "0%00",
+      "aetheriteChance": "0%",
       "aetheriumChance": "3.36%",
       "seedOfLightLocked": true,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Enchanting#tabber-Shovels"
@@ -6139,7 +8976,7 @@
       "id": "overdrive",
       "name": "Overdrive",
       "effectsText": "60% chance to critically hit, giving 2× dig strength.",
-      "aetheriteChance": "0%00",
+      "aetheriteChance": "0%",
       "aetheriumChance": "8.40%",
       "seedOfLightLocked": true,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Enchanting#tabber-Shovels",
@@ -6170,7 +9007,7 @@
       "id": "tempered",
       "name": "Tempered",
       "effectsText": "+5% items per pan for every toughness above the deposit's toughness (max 5).",
-      "aetheriteChance": "0%00",
+      "aetheriteChance": "0%",
       "aetheriumChance": "8.40%",
       "seedOfLightLocked": true,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Enchanting#tabber-Shovels"
@@ -6180,7 +9017,7 @@
       "name": "Toughened",
       "effectsText": "Toughness increased by 2.",
       "aetheriteChance": "17.02%",
-      "aetheriumChance": "0%00",
+      "aetheriumChance": "0%",
       "seedOfLightLocked": false,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Enchanting#tabber-Shovels",
       "flatToughness": 2
@@ -6198,7 +9035,7 @@
       "id": "void-touched",
       "name": "Void Touched",
       "effectsText": "5% chance for ores to be Voidtorn once panned.",
-      "aetheriteChance": "0%00",
+      "aetheriteChance": "0%",
       "aetheriumChance": "8.40%",
       "seedOfLightLocked": true,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Enchanting#tabber-Shovels"
@@ -6208,7 +9045,7 @@
       "name": "Well Balanced",
       "effectsText": "Increase the perfect dig threshold by 3×.",
       "aetheriteChance": "17.02%",
-      "aetheriumChance": "0%00",
+      "aetheriumChance": "0%",
       "seedOfLightLocked": false,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Enchanting#tabber-Shovels"
     },
@@ -6230,7 +9067,8 @@
       "additiveBonuses": {},
       "isLimited": false,
       "notes": "Unmutated crafted equipment.",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mutations"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mutations",
+      "obtainmentGuide": "Default unmutated crafted equipment from Blacksmith Crafting Anvil."
     },
     {
       "id": "silver",
@@ -6239,7 +9077,8 @@
       "additiveBonuses": {},
       "isLimited": false,
       "notes": "1.1× universal stat multiplier",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mutations"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mutations",
+      "obtainmentGuide": "Randomly rolls on craft or reroll at the Mutation Forge (Frozen Peak) using the item's Catalyst (14%–32% odds)."
     },
     {
       "id": "gold",
@@ -6248,7 +9087,8 @@
       "additiveBonuses": {},
       "isLimited": false,
       "notes": "1.2× universal stat multiplier",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mutations"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mutations",
+      "obtainmentGuide": "Randomly rolls on craft or reroll at the Mutation Forge (Frozen Peak) using the item's Catalyst (5.6%–26% odds)."
     },
     {
       "id": "diamond",
@@ -6257,7 +9097,8 @@
       "additiveBonuses": {},
       "isLimited": false,
       "notes": "1.35× universal stat multiplier",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mutations"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mutations",
+      "obtainmentGuide": "Randomly rolls at the Mutation Forge (Frozen Peak) (2.5%–20% odds) or guaranteed via a Diamond Catalyst."
     },
     {
       "id": "granite",
@@ -6269,7 +9110,8 @@
       },
       "isLimited": false,
       "notes": "+24 Dig Strength, +6 Shake Strength",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mutations"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mutations",
+      "obtainmentGuide": "Randomly rolls at the Mutation Forge (Frozen Peak) using the item's Catalyst (1.2%–13% odds)."
     },
     {
       "id": "overclocked",
@@ -6281,7 +9123,8 @@
       },
       "isLimited": false,
       "notes": "+10% Dig Speed, +10% Shake Speed",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mutations"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mutations",
+      "obtainmentGuide": "Randomly rolls at the Mutation Forge (Frozen Peak) using the item's Catalyst (1.3%–16% odds)."
     },
     {
       "id": "festive",
@@ -6293,7 +9136,8 @@
       },
       "isLimited": true,
       "notes": "+50 Luck, +10% Size Boost",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mutations"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mutations",
+      "obtainmentGuide": "Limited Christmas mutation — rolls during Candy Canes event or guaranteed via a Festive Catalyst at Mutation Forge."
     },
     {
       "id": "prismatic",
@@ -6302,7 +9146,8 @@
       "additiveBonuses": {},
       "isLimited": false,
       "notes": "1.6× universal stat multiplier",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mutations"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mutations",
+      "obtainmentGuide": "Rare roll at the Mutation Forge (Frozen Peak) (0.56%–8% with 1–15 catalysts) or guaranteed via a Prismatic Catalyst."
     },
     {
       "id": "sunforged",
@@ -6314,7 +9159,8 @@
       },
       "isLimited": false,
       "notes": "+300 Luck, +30% Sell Boost",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mutations"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mutations",
+      "obtainmentGuide": "ONLY obtainable by applying a Scarab Catalyst at the Mutation Forge (Frozen Peak); Scarab Catalysts drop from Sunscorched Desert / Pharaoh's Tomb."
     }
   ],
   "museumOres": [
@@ -6332,7 +9178,15 @@
         "rubble-creek",
         "crystal-caverns",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Rubble Creek Sands",
+        "Crystal Cavern River",
+        "Azuralite Oasis",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 3500,
+      "description": "A purple amethyst gemstone."
     },
     {
       "id": "blue-ice",
@@ -6346,7 +9200,15 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Blue_Ice",
       "areaIds": [
         "snowy-mountains"
-      ]
+      ],
+      "locations": [
+        "Frostbite River",
+        "Frostbite Waterfall",
+        "Frozen Peak",
+        "North Pole"
+      ],
+      "valuePerKg": 1500,
+      "description": "A chunk of blue ice compressed in a glacier for millions of years."
     },
     {
       "id": "copper",
@@ -6365,7 +9227,23 @@
         "overgrown-caves",
         "swamp-marsh",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Crystal Cavern River",
+        "Azuralite Oasis",
+        "Volcanic Sands",
+        "Magma Furnace",
+        "Infernal Heart",
+        "Overgrown Grotto",
+        "Deeproot Spring",
+        "Abyssal Depth",
+        "Haunted Creek",
+        "Fungal Marsh",
+        "Volcanic Springs",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 800,
+      "description": "A malleable metal commonly used in electronics."
     },
     {
       "id": "gold",
@@ -6387,7 +9265,36 @@
         "swamp-marsh",
         "meteor-valley",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Rubble Creek Sands",
+        "Rubble Creek Deposits",
+        "Fortune River",
+        "Fortune River Delta",
+        "Crystal Cavern River",
+        "Azuralite Oasis",
+        "Volcanic Sands",
+        "Magma Furnace",
+        "Overgrown Grotto",
+        "Deeproot Spring",
+        "Abyssal Depth",
+        "Haunted Creek",
+        "Rotwood Swamp",
+        "North Pole",
+        "Fungal Marsh",
+        "Timelocked Sanctuary",
+        "Volcanic Springs",
+        "Enchanted Ruins",
+        "Meteor Falls",
+        "Starfall River",
+        "Astral Caverns",
+        "Sandstone Stream",
+        "Mystic Floodplains",
+        "Lifespring Oasis",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 1000,
+      "description": "A nugget of gold."
     },
     {
       "id": "obsidian",
@@ -6403,7 +9310,20 @@
         "caldera-park",
         "magma-furnace",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Volcanic Sands",
+        "Windswept Beach",
+        "Magma Furnace",
+        "Infernal Heart",
+        "Volcanic Springs",
+        "Sandstone Stream",
+        "Mystic Floodplains",
+        "Lifespring Oasis",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 3000,
+      "description": "A jet-black shard of obsidian. Formed when lava cools rapidly."
     },
     {
       "id": "pearl",
@@ -6418,7 +9338,15 @@
       "areaIds": [
         "fortune-river",
         "caldera-park"
-      ]
+      ],
+      "locations": [
+        "Sunset Beach",
+        "Fortune River Delta",
+        "Windswept Beach",
+        "Seashell Beach"
+      ],
+      "valuePerKg": 5000,
+      "description": "A round pearl from an oyster."
     },
     {
       "id": "platinum",
@@ -6434,7 +9362,18 @@
         "rubble-creek",
         "fortune-river",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Rubble Creek Sands",
+        "Rubble Creek Deposits",
+        "Fortune River",
+        "Sandstone Stream",
+        "Mystic Floodplains",
+        "Lifespring Oasis",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 2000,
+      "description": "A nugget of platinum."
     },
     {
       "id": "pyrite",
@@ -6449,7 +9388,14 @@
       "areaIds": [
         "rubble-creek",
         "meteor-valley"
-      ]
+      ],
+      "locations": [
+        "Rubble Creek Deposits",
+        "Meteor Falls",
+        "Starfall River"
+      ],
+      "valuePerKg": 500,
+      "description": "Also known as \"Fool's Gold\". Essentially worthless."
     },
     {
       "id": "seashell",
@@ -6464,7 +9410,14 @@
       "areaIds": [
         "fortune-river",
         "caldera-park"
-      ]
+      ],
+      "locations": [
+        "Sunset Beach",
+        "Windswept Beach",
+        "Seashell Beach"
+      ],
+      "valuePerKg": 2200,
+      "description": "The shell of a clam."
     },
     {
       "id": "silver",
@@ -6484,7 +9437,28 @@
         "swamp-marsh",
         "meteor-valley",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Sunset Beach",
+        "Fortune River Delta",
+        "Crystal Cavern River",
+        "Azuralite Oasis",
+        "Frostbite River",
+        "Frostbite Waterfall",
+        "Frozen Peak",
+        "Overgrown Grotto",
+        "Deeproot Spring",
+        "Abyssal Depth",
+        "Haunted Creek",
+        "North Pole",
+        "Timelocked Sanctuary",
+        "Enchanted Ruins",
+        "Astral Caverns",
+        "Seashell Beach",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 700,
+      "description": "A nugget of silver."
     },
     {
       "id": "coral",
@@ -6499,7 +9473,15 @@
       "areaIds": [
         "fortune-river",
         "caldera-park"
-      ]
+      ],
+      "locations": [
+        "Sunset Beach",
+        "Fortune River Delta",
+        "Windswept Beach",
+        "Seashell Beach"
+      ],
+      "valuePerKg": 23000,
+      "description": "A piece of coral from an endangered species."
     },
     {
       "id": "electrum",
@@ -6515,7 +9497,21 @@
         "swamp-marsh",
         "meteor-valley",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Rotwood Swamp",
+        "Fungal Marsh",
+        "Timelocked Sanctuary",
+        "Meteor Falls",
+        "Starfall River",
+        "Astral Caverns",
+        "Sandstone Stream",
+        "Mystic Floodplains",
+        "Lifespring Oasis",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 13000,
+      "description": "An alloy of silver and gold. Also known as 'green gold'."
     },
     {
       "id": "glowberry",
@@ -6529,7 +9525,14 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Glowberry",
       "areaIds": [
         "overgrown-caves"
-      ]
+      ],
+      "locations": [
+        "Overgrown Grotto",
+        "Deeproot Spring",
+        "Enchanted Ruins"
+      ],
+      "valuePerKg": 12000,
+      "description": "A luminescent berry."
     },
     {
       "id": "malachite",
@@ -6547,7 +9550,23 @@
         "overgrown-caves",
         "swamp-marsh",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Crystal Cavern River",
+        "Azuralite Oasis",
+        "Windswept Beach",
+        "Overgrown Grotto",
+        "Deeproot Spring",
+        "Abyssal Depth",
+        "Haunted Creek",
+        "Rotwood Swamp",
+        "Fungal Marsh",
+        "Timelocked Sanctuary",
+        "Enchanted Ruins",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 18000,
+      "description": "A vibrant green crystal, given its color by the copper within it."
     },
     {
       "id": "neodymium",
@@ -6563,7 +9582,20 @@
         "fortune-river",
         "crystal-caverns",
         "overgrown-caves"
-      ]
+      ],
+      "locations": [
+        "Sunset Beach",
+        "Fortune River Delta",
+        "Crystal Cavern River",
+        "Azuralite Oasis",
+        "Overgrown Grotto",
+        "Deeproot Spring",
+        "Abyssal Depth",
+        "Enchanted Ruins",
+        "Seashell Beach"
+      ],
+      "valuePerKg": 10000,
+      "description": "A key ingredient in high-strength magnets."
     },
     {
       "id": "nickel",
@@ -6577,7 +9609,14 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Nickel",
       "areaIds": [
         "meteor-valley"
-      ]
+      ],
+      "locations": [
+        "Meteor Falls",
+        "Starfall River",
+        "Astral Caverns"
+      ],
+      "valuePerKg": 6000,
+      "description": "A tough nugget of nickel."
     },
     {
       "id": "rock-candy",
@@ -6589,7 +9628,12 @@
       },
       "isLimited": true,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Rock_Candy",
-      "areaIds": []
+      "areaIds": [],
+      "locations": [
+        "Haunted Creek"
+      ],
+      "valuePerKg": 15000,
+      "description": "A chunk of rock candy. Tasty!"
     },
     {
       "id": "sapphire",
@@ -6606,7 +9650,20 @@
         "fortune-river",
         "snowy-mountains",
         "meteor-valley"
-      ]
+      ],
+      "locations": [
+        "Rubble Creek Deposits",
+        "Fortune River",
+        "Frostbite River",
+        "Frostbite Waterfall",
+        "Frozen Peak",
+        "North Pole",
+        "Meteor Falls",
+        "Starfall River",
+        "Astral Caverns"
+      ],
+      "valuePerKg": 25000,
+      "description": "A blue sapphire."
     },
     {
       "id": "smoky-quartz",
@@ -6624,7 +9681,25 @@
         "overgrown-caves",
         "swamp-marsh",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Sunset Beach",
+        "Fortune River Delta",
+        "Crystal Cavern River",
+        "Azuralite Oasis",
+        "Overgrown Grotto",
+        "Deeproot Spring",
+        "Abyssal Depth",
+        "Haunted Creek",
+        "Rotwood Swamp",
+        "Fungal Marsh",
+        "Timelocked Sanctuary",
+        "Enchanted Ruins",
+        "Seashell Beach",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 16000,
+      "description": "A type of quartz with a unique gray color."
     },
     {
       "id": "titanium",
@@ -6641,7 +9716,21 @@
         "fortune-river",
         "snowy-mountains",
         "swamp-marsh"
-      ]
+      ],
+      "locations": [
+        "Rubble Creek Sands",
+        "Rubble Creek Deposits",
+        "Fortune River",
+        "Frostbite River",
+        "Frostbite Waterfall",
+        "Frozen Peak",
+        "Haunted Creek",
+        "Rotwood Swamp",
+        "Fungal Marsh",
+        "North Pole"
+      ],
+      "valuePerKg": 7500,
+      "description": "A piece of pure titanium."
     },
     {
       "id": "topaz",
@@ -6660,7 +9749,25 @@
         "magma-furnace",
         "swamp-marsh",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Rubble Creek Sands",
+        "Rubble Creek Deposits",
+        "Fortune River",
+        "Fortune River Delta",
+        "Volcanic Sands",
+        "Windswept Beach",
+        "Magma Furnace",
+        "Infernal Heart",
+        "Timelocked Sanctuary",
+        "Volcanic Springs",
+        "Sandstone Stream",
+        "Mystic Floodplains",
+        "Lifespring Oasis",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 14000,
+      "description": "A topaz gemstone. A symbol of strength and honor."
     },
     {
       "id": "zircon",
@@ -6675,7 +9782,15 @@
       "areaIds": [
         "caldera-park",
         "magma-furnace"
-      ]
+      ],
+      "locations": [
+        "Volcanic Sands",
+        "Magma Furnace",
+        "Infernal Heart",
+        "Volcanic Springs"
+      ],
+      "valuePerKg": 25000,
+      "description": "A dark orange gemstone that contains zirconium."
     },
     {
       "id": "amber",
@@ -6689,7 +9804,14 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Amber",
       "areaIds": [
         "overgrown-caves"
-      ]
+      ],
+      "locations": [
+        "Deeproot Spring",
+        "Abyssal Depth",
+        "Enchanted Ruins"
+      ],
+      "valuePerKg": 110000,
+      "description": "A piece of fossilized amber."
     },
     {
       "id": "azuralite",
@@ -6705,7 +9827,18 @@
         "crystal-caverns",
         "overgrown-caves",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Crystal Cavern River",
+        "Azuralite Oasis",
+        "Overgrown Grotto",
+        "Deeproot Spring",
+        "Abyssal Depth",
+        "Enchanted Ruins",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 120000,
+      "description": "A mysterious azure crystal with strange growth properties and unknown origin."
     },
     {
       "id": "candy-cane",
@@ -6717,7 +9850,12 @@
       },
       "isLimited": true,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Candy_Cane",
-      "areaIds": []
+      "areaIds": [],
+      "locations": [
+        "North Pole"
+      ],
+      "valuePerKg": 65000,
+      "description": "A tasty candy cane."
     },
     {
       "id": "diopside",
@@ -6731,7 +9869,14 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Diopside",
       "areaIds": [
         "swamp-marsh"
-      ]
+      ],
+      "locations": [
+        "Rotwood Swamp",
+        "Fungal Marsh",
+        "Timelocked Sanctuary"
+      ],
+      "valuePerKg": 99000,
+      "description": "A dull green gem."
     },
     {
       "id": "glacial-quartz",
@@ -6745,7 +9890,15 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Glacial_Quartz",
       "areaIds": [
         "snowy-mountains"
-      ]
+      ],
+      "locations": [
+        "Frostbite River",
+        "Frostbite Waterfall",
+        "Frozen Peak",
+        "North Pole"
+      ],
+      "valuePerKg": 100000,
+      "description": "An icicle-shaped variant of quartz that forms in extreme cold."
     },
     {
       "id": "gloomberry",
@@ -6759,7 +9912,12 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Gloomberry",
       "areaIds": [
         "overgrown-caves"
-      ]
+      ],
+      "locations": [
+        "Abyssal Depth"
+      ],
+      "valuePerKg": 80000,
+      "description": "A poisonous berry that grows deep underground."
     },
     {
       "id": "jade",
@@ -6775,7 +9933,20 @@
         "fortune-river",
         "snowy-mountains",
         "meteor-valley"
-      ]
+      ],
+      "locations": [
+        "Fortune River",
+        "Fortune River Delta",
+        "Frostbite River",
+        "Frostbite Waterfall",
+        "Frozen Peak",
+        "North Pole",
+        "Meteor Falls",
+        "Starfall River",
+        "Astral Caverns"
+      ],
+      "valuePerKg": 40000,
+      "description": "A piece of green jade."
     },
     {
       "id": "lapis-lazuli",
@@ -6793,7 +9964,22 @@
         "snowy-mountains",
         "meteor-valley",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Rubble Creek Sands",
+        "Rubble Creek Deposits",
+        "Fortune River",
+        "Frostbite River",
+        "Frostbite Waterfall",
+        "Frozen Peak",
+        "Haunted Creek",
+        "Meteor Falls",
+        "Starfall River",
+        "Astral Caverns",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 40000,
+      "description": "A vibrant and intense stone of lapis lazuli."
     },
     {
       "id": "meteoric-iron",
@@ -6810,7 +9996,18 @@
         "fortune-river",
         "caldera-park",
         "meteor-valley"
-      ]
+      ],
+      "locations": [
+        "Rubble Creek Sands",
+        "Rubble Creek Deposits",
+        "Fortune River",
+        "Volcanic Sands",
+        "Windswept Beach",
+        "Volcanic Springs",
+        "Astral Caverns"
+      ],
+      "valuePerKg": 80000,
+      "description": "A piece of iron infused with energy from exposure to the meteors."
     },
     {
       "id": "natron-salt",
@@ -6824,7 +10021,12 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Natron_Salt",
       "areaIds": [
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 50000,
+      "description": "A crust of natron salt. Used by embalmers to preserve the dead."
     },
     {
       "id": "onyx",
@@ -6843,7 +10045,27 @@
         "magma-furnace",
         "swamp-marsh",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Sunset Beach",
+        "Fortune River Delta",
+        "Crystal Cavern River",
+        "Azuralite Oasis",
+        "Volcanic Sands",
+        "Windswept Beach",
+        "Magma Furnace",
+        "Infernal Heart",
+        "Rotwood Swamp",
+        "Fungal Marsh",
+        "Timelocked Sanctuary",
+        "Volcanic Springs",
+        "Seashell Beach",
+        "Mystic Floodplains",
+        "Lifespring Oasis",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 75000,
+      "description": "A jet black onyx gem."
     },
     {
       "id": "peridot",
@@ -6859,7 +10081,20 @@
         "caldera-park",
         "magma-furnace",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Volcanic Sands",
+        "Windswept Beach",
+        "Magma Furnace",
+        "Infernal Heart",
+        "Volcanic Springs",
+        "Sandstone Stream",
+        "Mystic Floodplains",
+        "Lifespring Oasis",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 60000,
+      "description": "An olive-green gemstone that commonly appears in volcanic rock."
     },
     {
       "id": "pyrelith",
@@ -6873,7 +10108,13 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Pyrelith",
       "areaIds": [
         "magma-furnace"
-      ]
+      ],
+      "locations": [
+        "Magma Furnace",
+        "Infernal Heart"
+      ],
+      "valuePerKg": 150000,
+      "description": "An energetic crystal formed in the heart of a volcano."
     },
     {
       "id": "ruby",
@@ -6889,7 +10130,18 @@
         "rubble-creek",
         "fortune-river",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Rubble Creek Sands",
+        "Rubble Creek Deposits",
+        "Fortune River",
+        "Sandstone Stream",
+        "Mystic Floodplains",
+        "Lifespring Oasis",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 30000,
+      "description": "A bright red ruby gemstone."
     },
     {
       "id": "sandsteel",
@@ -6903,7 +10155,15 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Sandsteel",
       "areaIds": [
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Sandstone Stream",
+        "Mystic Floodplains",
+        "Lifespring Oasis",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 27000,
+      "description": "An uncharacteristically coarse metal found in deserts and dunes."
     },
     {
       "id": "silver-clamshell",
@@ -6918,7 +10178,15 @@
       "areaIds": [
         "fortune-river",
         "caldera-park"
-      ]
+      ],
+      "locations": [
+        "Sunset Beach",
+        "Fortune River Delta",
+        "Windswept Beach",
+        "Seashell Beach"
+      ],
+      "valuePerKg": 50000,
+      "description": "The shell of a rare silver clam."
     },
     {
       "id": "ammonite-fossil",
@@ -6932,7 +10200,13 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Ammonite_Fossil",
       "areaIds": [
         "caldera-park"
-      ]
+      ],
+      "locations": [
+        "Windswept Beach",
+        "Seashell Beach"
+      ],
+      "valuePerKg": 200000,
+      "description": "The remains of an ancient mollusk."
     },
     {
       "id": "ashvein",
@@ -6947,7 +10221,15 @@
       "areaIds": [
         "fortune-river",
         "crystal-caverns"
-      ]
+      ],
+      "locations": [
+        "Sunset Beach",
+        "Crystal Cavern River",
+        "Azuralite Oasis",
+        "Seashell Beach"
+      ],
+      "valuePerKg": 222000,
+      "description": "An obsidian-like crystal streaked with red."
     },
     {
       "id": "aurorite",
@@ -6963,7 +10245,21 @@
         "rubble-creek",
         "fortune-river",
         "overgrown-caves"
-      ]
+      ],
+      "locations": [
+        "Rubble Creek Sands",
+        "Rubble Creek Deposits",
+        "Fortune River",
+        "Fortune River Delta",
+        "Overgrown Grotto",
+        "Deeproot Spring",
+        "Abyssal Depth",
+        "Haunted Creek",
+        "North Pole",
+        "Enchanted Ruins"
+      ],
+      "valuePerKg": 444444,
+      "description": "A mysterious crystal filled with magical power. Perhaps I could use this for something..."
     },
     {
       "id": "blue-faience",
@@ -6977,7 +10273,12 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Blue_Faience",
       "areaIds": [
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 300000,
+      "description": "A fragment of a beaded collar, glazed a bright blue."
     },
     {
       "id": "bone",
@@ -6992,7 +10293,15 @@
       "areaIds": [
         "swamp-marsh",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Haunted Creek",
+        "Rotwood Swamp",
+        "Fungal Marsh",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 200000,
+      "description": "...I should't have dug here."
     },
     {
       "id": "borealite",
@@ -7007,7 +10316,17 @@
       "areaIds": [
         "crystal-caverns",
         "snowy-mountains"
-      ]
+      ],
+      "locations": [
+        "Crystal Cavern River",
+        "Azuralite Oasis",
+        "Frostbite River",
+        "Frostbite Waterfall",
+        "Frozen Peak",
+        "North Pole"
+      ],
+      "valuePerKg": 280000,
+      "description": "A cold gemstone."
     },
     {
       "id": "cobalt",
@@ -7024,7 +10343,24 @@
         "overgrown-caves",
         "swamp-marsh",
         "meteor-valley"
-      ]
+      ],
+      "locations": [
+        "Overgrown Grotto",
+        "Deeproot Spring",
+        "Frostbite River",
+        "Frostbite Waterfall",
+        "Frozen Peak",
+        "Abyssal Depth",
+        "Haunted Creek",
+        "Rotwood Swamp",
+        "Fungal Marsh",
+        "North Pole",
+        "Timelocked Sanctuary",
+        "Enchanted Ruins",
+        "Meteor Falls"
+      ],
+      "valuePerKg": 250000,
+      "description": "A strikingly blue piece of cobalt. Used in advanced electronics."
     },
     {
       "id": "emerald",
@@ -7044,7 +10380,26 @@
         "overgrown-caves",
         "swamp-marsh",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Rubble Creek Sands",
+        "Rubble Creek Deposits",
+        "Fortune River",
+        "Crystal Cavern River",
+        "Azuralite Oasis",
+        "Frostbite River",
+        "Overgrown Grotto",
+        "Deeproot Spring",
+        "Abyssal Depth",
+        "Haunted Creek",
+        "Rotwood Swamp",
+        "Fungal Marsh",
+        "Timelocked Sanctuary",
+        "Enchanted Ruins",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 250000,
+      "description": "A rare emerald with a vibrant green hue."
     },
     {
       "id": "glowmoss",
@@ -7059,7 +10414,15 @@
       "areaIds": [
         "overgrown-caves",
         "swamp-marsh"
-      ]
+      ],
+      "locations": [
+        "Overgrown Grotto",
+        "Deeproot Spring",
+        "Timelocked Sanctuary",
+        "Enchanted Ruins"
+      ],
+      "valuePerKg": 175000,
+      "description": "A rare species of moss that emits a bright light."
     },
     {
       "id": "golden-pearl",
@@ -7073,7 +10436,14 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Golden_Pearl",
       "areaIds": [
         "fortune-river"
-      ]
+      ],
+      "locations": [
+        "Sunset Beach",
+        "Fortune River Delta",
+        "Seashell Beach"
+      ],
+      "valuePerKg": 250000,
+      "description": "An incredibly rare pearl variant with a distinct gold color."
     },
     {
       "id": "iridium",
@@ -7090,7 +10460,22 @@
         "fortune-river",
         "snowy-mountains",
         "meteor-valley"
-      ]
+      ],
+      "locations": [
+        "Rubble Creek Sands",
+        "Rubble Creek Deposits",
+        "Fortune River",
+        "Fortune River Delta",
+        "Frostbite River",
+        "Frostbite Waterfall",
+        "Frozen Peak",
+        "North Pole",
+        "Meteor Falls",
+        "Starfall River",
+        "Astral Caverns"
+      ],
+      "valuePerKg": 155000,
+      "description": "A rare celestial metal brought to the earth by the meteors."
     },
     {
       "id": "lightshard",
@@ -7105,7 +10490,17 @@
       "areaIds": [
         "overgrown-caves",
         "swamp-marsh"
-      ]
+      ],
+      "locations": [
+        "Overgrown Grotto",
+        "Deeproot Spring",
+        "Abyssal Depth",
+        "Haunted Creek",
+        "Timelocked Sanctuary",
+        "Enchanted Ruins"
+      ],
+      "valuePerKg": 300000,
+      "description": "A light-infused glass-like crystal."
     },
     {
       "id": "mercury",
@@ -7121,7 +10516,19 @@
         "swamp-marsh",
         "meteor-valley",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Rotwood Swamp",
+        "Fungal Marsh",
+        "Timelocked Sanctuary",
+        "Meteor Falls",
+        "Sandstone Stream",
+        "Mystic Floodplains",
+        "Lifespring Oasis",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 450000,
+      "description": "A drop of toxic mercury, held together by an unknown force."
     },
     {
       "id": "meteoric-gold",
@@ -7136,7 +10543,17 @@
       "areaIds": [
         "meteor-valley",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Starfall River",
+        "Astral Caverns",
+        "Sandstone Stream",
+        "Mystic Floodplains",
+        "Lifespring Oasis",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 240000,
+      "description": "A nugget of gold from outer space."
     },
     {
       "id": "moonstone",
@@ -7151,7 +10568,17 @@
       "areaIds": [
         "fortune-river",
         "meteor-valley"
-      ]
+      ],
+      "locations": [
+        "Sunset Beach",
+        "Fortune River Delta",
+        "Meteor Falls",
+        "Starfall River",
+        "Astral Caverns",
+        "Seashell Beach"
+      ],
+      "valuePerKg": 200000,
+      "description": "A piece of stone from the moon itself."
     },
     {
       "id": "opal",
@@ -7169,7 +10596,24 @@
         "caldera-park",
         "magma-furnace",
         "meteor-valley"
-      ]
+      ],
+      "locations": [
+        "Rubble Creek Sands",
+        "Rubble Creek Deposits",
+        "Fortune River",
+        "Sunset Beach",
+        "Volcanic Sands",
+        "Windswept Beach",
+        "Magma Furnace",
+        "Infernal Heart",
+        "Volcanic Springs",
+        "Meteor Falls",
+        "Starfall River",
+        "Astral Caverns",
+        "Seashell Beach"
+      ],
+      "valuePerKg": 325000,
+      "description": "An iridescent opal."
     },
     {
       "id": "osmium",
@@ -7189,7 +10633,25 @@
         "magma-furnace",
         "swamp-marsh",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Rubble Creek Deposits",
+        "Fortune River",
+        "Crystal Cavern River",
+        "Azuralite Oasis",
+        "Volcanic Sands",
+        "Windswept Beach",
+        "Magma Furnace",
+        "Infernal Heart",
+        "Rotwood Swamp",
+        "Fungal Marsh",
+        "Timelocked Sanctuary",
+        "Volcanic Springs",
+        "Sandstone Stream",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 300000,
+      "description": "A dense and highly toxic metal prized for its rarity."
     },
     {
       "id": "pyronium",
@@ -7204,7 +10666,15 @@
       "areaIds": [
         "caldera-park",
         "magma-furnace"
-      ]
+      ],
+      "locations": [
+        "Volcanic Sands",
+        "Magma Furnace",
+        "Infernal Heart",
+        "Volcanic Springs"
+      ],
+      "valuePerKg": 226000,
+      "description": "A volcanic metal that constantly emits heat."
     },
     {
       "id": "scarab-amber",
@@ -7218,7 +10688,12 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Scarab_Amber",
       "areaIds": [
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 500000,
+      "description": "A piece of amber with a scarab beetle trapped inside."
     },
     {
       "id": "selenite",
@@ -7232,7 +10707,14 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Selenite",
       "areaIds": [
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Mystic Floodplains",
+        "Lifespring Oasis",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 135000,
+      "description": "A soft pearly crystal."
     },
     {
       "id": "aetherite",
@@ -7251,7 +10733,28 @@
         "snowy-mountains",
         "overgrown-caves",
         "swamp-marsh"
-      ]
+      ],
+      "locations": [
+        "Rubble Creek Sands",
+        "Rubble Creek Deposits",
+        "Fortune River",
+        "Sunset Beach",
+        "Fortune River Delta",
+        "Crystal Cavern River",
+        "Azuralite Oasis",
+        "Frostbite Waterfall",
+        "Frozen Peak",
+        "Overgrown Grotto",
+        "Deeproot Spring",
+        "Abyssal Depth",
+        "Haunted Creek",
+        "North Pole",
+        "Timelocked Sanctuary",
+        "Enchanted Ruins",
+        "Seashell Beach"
+      ],
+      "valuePerKg": 4444444,
+      "description": "A purified variant of aurorite used in enchanting rituals."
     },
     {
       "id": "aquamarine",
@@ -7266,7 +10769,17 @@
       "areaIds": [
         "snowy-mountains",
         "meteor-valley"
-      ]
+      ],
+      "locations": [
+        "Frostbite River",
+        "Frostbite Waterfall",
+        "Frozen Peak",
+        "North Pole",
+        "Starfall River",
+        "Astral Caverns"
+      ],
+      "valuePerKg": 4000000,
+      "description": "A pale blue-green crystal."
     },
     {
       "id": "bismuth",
@@ -7280,7 +10793,14 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Bismuth",
       "areaIds": [
         "swamp-marsh"
-      ]
+      ],
+      "locations": [
+        "Rotwood Swamp",
+        "Fungal Marsh",
+        "Timelocked Sanctuary"
+      ],
+      "valuePerKg": 2600000,
+      "description": "A chunk of bismuth, known for being one of the densest non-radioactive metals."
     },
     {
       "id": "canopic-gold",
@@ -7294,7 +10814,12 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Canopic_Gold",
       "areaIds": [
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 3000000,
+      "description": "An ingot of burial gold stamped with a jackal."
     },
     {
       "id": "catseye",
@@ -7312,7 +10837,20 @@
         "caldera-park",
         "magma-furnace",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Rubble Creek Deposits",
+        "Fortune River",
+        "Volcanic Sands",
+        "Windswept Beach",
+        "Magma Furnace",
+        "Volcanic Springs",
+        "Mystic Floodplains",
+        "Lifespring Oasis",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 2222222,
+      "description": "A golden catseye. Commonly believed to hold a deadly curse within."
     },
     {
       "id": "cinnabar",
@@ -7328,7 +10866,16 @@
         "caldera-park",
         "magma-furnace",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Volcanic Sands",
+        "Magma Furnace",
+        "Infernal Heart",
+        "Volcanic Springs",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 900000,
+      "description": "A vermillion chunk of cinnabar. Commonly used for extracting mercury."
     },
     {
       "id": "depleted-shard",
@@ -7343,7 +10890,15 @@
       "areaIds": [
         "meteor-valley",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Meteor Falls",
+        "Starfall River",
+        "Astral Caverns",
+        "Lifespring Oasis"
+      ],
+      "valuePerKg": 4500000,
+      "description": "The burnt-out remains of a once-powerful celestial fragment."
     },
     {
       "id": "diamond",
@@ -7361,7 +10916,25 @@
         "snowy-mountains",
         "swamp-marsh",
         "meteor-valley"
-      ]
+      ],
+      "locations": [
+        "Rubble Creek Sands",
+        "Rubble Creek Deposits",
+        "Fortune River",
+        "Sunset Beach",
+        "Fortune River Delta",
+        "Frostbite River",
+        "Frostbite Waterfall",
+        "Frozen Peak",
+        "Haunted Creek",
+        "Rotwood Swamp",
+        "Fungal Marsh",
+        "North Pole",
+        "Timelocked Sanctuary",
+        "Meteor Falls"
+      ],
+      "valuePerKg": 1000000,
+      "description": "A rare diamond gem. Incredibly hard and reflective."
     },
     {
       "id": "dragon-bone",
@@ -7376,7 +10949,14 @@
       "areaIds": [
         "caldera-park",
         "magma-furnace"
-      ]
+      ],
+      "locations": [
+        "Magma Furnace",
+        "Infernal Heart",
+        "Windswept Beach"
+      ],
+      "valuePerKg": 2000000,
+      "description": "The bone of an ancient dragon."
     },
     {
       "id": "fire-opal",
@@ -7392,7 +10972,17 @@
         "caldera-park",
         "magma-furnace",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Volcanic Sands",
+        "Magma Furnace",
+        "Infernal Heart",
+        "Volcanic Springs",
+        "Sandstone Stream",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 1600000,
+      "description": "A type of opal with a brilliant orange shine."
     },
     {
       "id": "firefly-stone",
@@ -7407,7 +10997,15 @@
       "areaIds": [
         "overgrown-caves",
         "swamp-marsh"
-      ]
+      ],
+      "locations": [
+        "Overgrown Grotto",
+        "Deeproot Spring",
+        "Timelocked Sanctuary",
+        "Enchanted Ruins"
+      ],
+      "valuePerKg": 1500000,
+      "description": "A glowing stone left behind by dying fireflies."
     },
     {
       "id": "gloomcap",
@@ -7421,7 +11019,12 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Gloomcap",
       "areaIds": [
         "swamp-marsh"
-      ]
+      ],
+      "locations": [
+        "Fungal Marsh"
+      ],
+      "valuePerKg": 2340000,
+      "description": "An extraterrestrial lifeform that warps nearby matter."
     },
     {
       "id": "jasper",
@@ -7435,7 +11038,15 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Jasper",
       "areaIds": [
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Sandstone Stream",
+        "Mystic Floodplains",
+        "Lifespring Oasis",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 380000,
+      "description": "A red stone with a smooth surface."
     },
     {
       "id": "lost-soul",
@@ -7447,7 +11058,12 @@
       },
       "isLimited": true,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Lost_Soul",
-      "areaIds": []
+      "areaIds": [],
+      "locations": [
+        "Haunted Creek"
+      ],
+      "valuePerKg": 6666666,
+      "description": "A lost soul doomed to wander aimlessly for eternity."
     },
     {
       "id": "luminum",
@@ -7463,7 +11079,18 @@
         "fortune-river",
         "crystal-caverns",
         "overgrown-caves"
-      ]
+      ],
+      "locations": [
+        "Sunset Beach",
+        "Crystal Cavern River",
+        "Azuralite Oasis",
+        "Overgrown Grotto",
+        "Deeproot Spring",
+        "Enchanted Ruins",
+        "Seashell Beach"
+      ],
+      "valuePerKg": 1500000,
+      "description": "A strange metal that constantly emits a bright yellow light."
     },
     {
       "id": "nautilus-shell",
@@ -7475,7 +11102,12 @@
       },
       "isLimited": true,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Nautilus_Shell",
-      "areaIds": []
+      "areaIds": [],
+      "locations": [
+        "Seashell Beach"
+      ],
+      "valuePerKg": 2100000,
+      "description": "The shell of a nautilus."
     },
     {
       "id": "palladium",
@@ -7492,7 +11124,18 @@
         "crystal-caverns",
         "snowy-mountains",
         "meteor-valley"
-      ]
+      ],
+      "locations": [
+        "Fortune River",
+        "Fortune River Delta",
+        "Crystal Cavern River",
+        "Azuralite Oasis",
+        "Frostbite River",
+        "Starfall River",
+        "Astral Caverns"
+      ],
+      "valuePerKg": 500000,
+      "description": "A lustrous piece of palladium known for its unique properties."
     },
     {
       "id": "peppermint-prism",
@@ -7504,7 +11147,12 @@
       },
       "isLimited": true,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Peppermint_Prism",
-      "areaIds": []
+      "areaIds": [],
+      "locations": [
+        "North Pole"
+      ],
+      "valuePerKg": 2800000,
+      "description": "A colorful crystal only found at the North Pole."
     },
     {
       "id": "rose-gold",
@@ -7523,7 +11171,21 @@
         "magma-furnace",
         "overgrown-caves",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Rubble Creek Sands",
+        "Rubble Creek Deposits",
+        "Fortune River",
+        "Volcanic Sands",
+        "Windswept Beach",
+        "Magma Furnace",
+        "Infernal Heart",
+        "Volcanic Springs",
+        "Enchanted Ruins",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 500000,
+      "description": "An extremely rare form of a gold with a distinct rose color."
     },
     {
       "id": "specterite",
@@ -7538,7 +11200,17 @@
       "areaIds": [
         "overgrown-caves",
         "swamp-marsh"
-      ]
+      ],
+      "locations": [
+        "Overgrown Grotto",
+        "Deeproot Spring",
+        "Abyssal Depth",
+        "Haunted Creek",
+        "Rotwood Swamp",
+        "Enchanted Ruins"
+      ],
+      "valuePerKg": 2800000,
+      "description": "An extremely light and ghostly crystal."
     },
     {
       "id": "starshine",
@@ -7556,7 +11228,22 @@
         "overgrown-caves",
         "swamp-marsh",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Crystal Cavern River",
+        "Azuralite Oasis",
+        "Overgrown Grotto",
+        "Deeproot Spring",
+        "Abyssal Depth",
+        "Timelocked Sanctuary",
+        "Enchanted Ruins",
+        "Sandstone Stream",
+        "Mystic Floodplains",
+        "Lifespring Oasis",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 2500000,
+      "description": "An astral fragment rarely found in the core of large meteors."
     },
     {
       "id": "tourmaline",
@@ -7570,7 +11257,14 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Tourmaline",
       "areaIds": [
         "snowy-mountains"
-      ]
+      ],
+      "locations": [
+        "Frostbite River",
+        "Frostbite Waterfall",
+        "Frozen Peak"
+      ],
+      "valuePerKg": 2888000,
+      "description": "A yellow tourmaline crystal."
     },
     {
       "id": "uranium",
@@ -7586,7 +11280,15 @@
         "fortune-river",
         "crystal-caverns",
         "magma-furnace"
-      ]
+      ],
+      "locations": [
+        "Fortune River",
+        "Fortune River Delta",
+        "Azuralite Oasis",
+        "Infernal Heart"
+      ],
+      "valuePerKg": 1500000,
+      "description": "A radioactive chunk of uranium."
     },
     {
       "id": "volcanic-key",
@@ -7600,7 +11302,13 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Volcanic_Key",
       "areaIds": [
         "magma-furnace"
-      ]
+      ],
+      "locations": [
+        "Magma Furnace",
+        "Infernal Heart"
+      ],
+      "valuePerKg": 1500000,
+      "description": "A mysterious key. Could sell for a lot, but maybe it has some other use?"
     },
     {
       "id": "radium",
@@ -7616,7 +11324,15 @@
         "caldera-park",
         "meteor-valley",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Volcanic Springs",
+        "Meteor Falls",
+        "Sandstone Stream",
+        "Mystic Floodplains"
+      ],
+      "valuePerKg": 1500000,
+      "description": "A radioactive and dangerous metal."
     },
     {
       "id": "aetherium",
@@ -7631,7 +11347,18 @@
       "areaIds": [
         "meteor-valley",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Meteor Falls",
+        "Starfall River",
+        "Astral Caverns",
+        "Sandstone Stream",
+        "Mystic Floodplains",
+        "Lifespring Oasis",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 4444444,
+      "description": "An unnatural amalgamation of Aetherite and Iridium. Its unique properties make it a necessary ingredient in high-tier enchanting rituals."
     },
     {
       "id": "agate",
@@ -7645,7 +11372,15 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Agate",
       "areaIds": [
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Sandstone Stream",
+        "Mystic Floodplains",
+        "Lifespring Oasis",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 3500000,
+      "description": "A geode-like stone filled with bands of color."
     },
     {
       "id": "chrysoberyl",
@@ -7660,7 +11395,14 @@
       "areaIds": [
         "overgrown-caves",
         "swamp-marsh"
-      ]
+      ],
+      "locations": [
+        "Overgrown Grotto",
+        "Deeproot Spring",
+        "Rotwood Swamp"
+      ],
+      "valuePerKg": 21000000,
+      "description": "..."
     },
     {
       "id": "flarebloom",
@@ -7676,7 +11418,15 @@
       "areaIds": [
         "caldera-park",
         "magma-furnace"
-      ]
+      ],
+      "locations": [
+        "Volcanic Sands",
+        "Magma Furnace",
+        "Infernal Heart",
+        "Volcanic Springs"
+      ],
+      "valuePerKg": 30000000,
+      "description": "A mythical flower that only grows in the extreme heat of the center of a volcano."
     },
     {
       "id": "frostshard",
@@ -7690,7 +11440,14 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Frostshard",
       "areaIds": [
         "snowy-mountains"
-      ]
+      ],
+      "locations": [
+        "Frostbite Waterfall",
+        "Frozen Peak",
+        "North Pole"
+      ],
+      "valuePerKg": 50000000,
+      "description": "A jagged crystal formed in the mountains that constantly freezes the area around it."
     },
     {
       "id": "inferlume",
@@ -7708,7 +11465,23 @@
         "caldera-park",
         "magma-furnace",
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Infernal Heart",
+        "Windswept Beach",
+        "Sunset Beach",
+        "Volcanic Sands",
+        "Azuralite Oasis",
+        "Crystal Cavern River",
+        "Volcanic Springs",
+        "Seashell Beach",
+        "Sandstone Stream",
+        "Mystic Floodplains",
+        "Lifespring Oasis",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 14000000,
+      "description": "A luminescent crystal with flame-like properties."
     },
     {
       "id": "mythril",
@@ -7724,7 +11497,17 @@
         "snowy-mountains",
         "overgrown-caves",
         "swamp-marsh"
-      ]
+      ],
+      "locations": [
+        "Frostbite River",
+        "Frostbite Waterfall",
+        "Frozen Peak",
+        "Rotwood Swamp",
+        "Fungal Marsh",
+        "Enchanted Ruins"
+      ],
+      "valuePerKg": 20000000,
+      "description": "A nugget of the mythical metal mythril."
     },
     {
       "id": "painite",
@@ -7741,7 +11524,19 @@
         "caldera-park",
         "magma-furnace",
         "overgrown-caves"
-      ]
+      ],
+      "locations": [
+        "Fortune River",
+        "Sunset Beach",
+        "Fortune River Delta",
+        "Infernal Heart",
+        "Abyssal Depth",
+        "Haunted Creek",
+        "Volcanic Springs",
+        "Seashell Beach"
+      ],
+      "valuePerKg": 10000000,
+      "description": "An extremely rare gemstone with a vibrant red color."
     },
     {
       "id": "pink-diamond",
@@ -7757,7 +11552,17 @@
         "rubble-creek",
         "fortune-river",
         "caldera-park"
-      ]
+      ],
+      "locations": [
+        "Rubble Creek Sands",
+        "Rubble Creek Deposits",
+        "Fortune River",
+        "Fortune River Delta",
+        "Volcanic Sands",
+        "North Pole"
+      ],
+      "valuePerKg": 6000000,
+      "description": "A variant of diamond with a unique pink tint."
     },
     {
       "id": "prismara",
@@ -7775,7 +11580,14 @@
       "areaIds": [
         "crystal-caverns",
         "overgrown-caves"
-      ]
+      ],
+      "locations": [
+        "Azuralite Oasis",
+        "Overgrown Grotto",
+        "Enchanted Ruins"
+      ],
+      "valuePerKg": 25000000,
+      "description": "Formed by the world itself."
     },
     {
       "id": "radiant-gold",
@@ -7790,7 +11602,16 @@
       "areaIds": [
         "overgrown-caves",
         "swamp-marsh"
-      ]
+      ],
+      "locations": [
+        "Deeproot Spring",
+        "Abyssal Depth",
+        "Haunted Creek",
+        "Timelocked Sanctuary",
+        "Enchanted Ruins"
+      ],
+      "valuePerKg": 40000000,
+      "description": "A nugget of gold exposed to powerful energy for millions of years."
     },
     {
       "id": "red-beryl",
@@ -7805,7 +11626,15 @@
       "areaIds": [
         "swamp-marsh",
         "meteor-valley"
-      ]
+      ],
+      "locations": [
+        "Fungal Marsh",
+        "Timelocked Sanctuary",
+        "Astral Caverns",
+        "Seashell Beach"
+      ],
+      "valuePerKg": 28000000,
+      "description": "An extremely rare form of beryl. Distinguished by its hexagonal crystals and distinctive red color."
     },
     {
       "id": "sky-iron",
@@ -7820,7 +11649,12 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Sky_Iron",
       "areaIds": [
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 40000000,
+      "description": "A shard of iron that fell from the sky. Valued above gold by the pharaohs."
     },
     {
       "id": "star-garnet",
@@ -7835,7 +11669,16 @@
       "areaIds": [
         "swamp-marsh",
         "meteor-valley"
-      ]
+      ],
+      "locations": [
+        "Rotwood Swamp",
+        "Fungal Marsh",
+        "Timelocked Sanctuary",
+        "Meteor Falls",
+        "Starfall River"
+      ],
+      "valuePerKg": 44000000,
+      "description": "A garnet with a star reflected within."
     },
     {
       "id": "sunstone",
@@ -7849,7 +11692,14 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Sunstone",
       "areaIds": [
         "meteor-valley"
-      ]
+      ],
+      "locations": [
+        "Meteor Falls",
+        "Starfall River",
+        "Astral Caverns"
+      ],
+      "valuePerKg": 28000000,
+      "description": "A stone that pulses with solar energy."
     },
     {
       "id": "ushabti",
@@ -7863,7 +11713,12 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Ushabti",
       "areaIds": [
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 25000000,
+      "description": "A small figurine buried with the dead to serve them in the afterlife."
     },
     {
       "id": "volcanic-core",
@@ -7878,7 +11733,13 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Volcanic_Core",
       "areaIds": [
         "magma-furnace"
-      ]
+      ],
+      "locations": [
+        "Magma Furnace",
+        "Infernal Heart"
+      ],
+      "valuePerKg": 40000000,
+      "description": "The unstable core of a volcano. Contains the potential to cause immense destruction."
     },
     {
       "id": "vortessence",
@@ -7896,7 +11757,21 @@
         "caldera-park",
         "snowy-mountains",
         "meteor-valley"
-      ]
+      ],
+      "locations": [
+        "Fortune River Delta",
+        "Crystal Cavern River",
+        "Azuralite Oasis",
+        "Windswept Beach",
+        "Frostbite River",
+        "Frostbite Waterfall",
+        "Haunted Creek",
+        "Meteor Falls",
+        "Starfall River",
+        "Astral Caverns"
+      ],
+      "valuePerKg": 20000000,
+      "description": "A celestial stone with distinct rings. Believed to be formed by the collapse of a star."
     },
     {
       "id": "adamantine",
@@ -7910,7 +11785,12 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Adamantine",
       "areaIds": [
         "overgrown-caves"
-      ]
+      ],
+      "locations": [
+        "Enchanted Ruins"
+      ],
+      "valuePerKg": 250000000,
+      "description": "The indestructible metal of many fables told and untold, Adamantine."
     },
     {
       "id": "astral-spore",
@@ -7924,7 +11804,13 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Astral_Spore",
       "areaIds": [
         "swamp-marsh"
-      ]
+      ],
+      "locations": [
+        "Fungal Marsh",
+        "Timelocked Sanctuary"
+      ],
+      "valuePerKg": 400000000,
+      "description": "An extraterrestial lifeform that warps nearby matter."
     },
     {
       "id": "bloodstone",
@@ -7938,7 +11824,13 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Bloodstone",
       "areaIds": [
         "swamp-marsh"
-      ]
+      ],
+      "locations": [
+        "Rotwood Swamp",
+        "Timelocked Sanctuary"
+      ],
+      "valuePerKg": 250000000,
+      "description": "A tainted stone believed to siphon the life of those who hold it."
     },
     {
       "id": "celestium",
@@ -7953,7 +11845,12 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Celestium",
       "areaIds": [
         "meteor-valley"
-      ]
+      ],
+      "locations": [
+        "Astral Caverns"
+      ],
+      "valuePerKg": 800000000,
+      "description": "A celestial metal formed in the center of galaxies."
     },
     {
       "id": "cryonic-artifact",
@@ -7970,7 +11867,12 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Cryonic_Artifact",
       "areaIds": [
         "snowy-mountains"
-      ]
+      ],
+      "locations": [
+        "Frozen Peak"
+      ],
+      "valuePerKg": 100000000,
+      "description": "A mysterious artifact. What is its purpose?"
     },
     {
       "id": "dinosaur-skull",
@@ -7985,7 +11887,12 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Dinosaur_Skull",
       "areaIds": [
         "magma-furnace"
-      ]
+      ],
+      "locations": [
+        "Infernal Heart"
+      ],
+      "valuePerKg": 50000000,
+      "description": "A skull of a dinosaur. What's this doing here!"
     },
     {
       "id": "eternal-lotus",
@@ -8000,7 +11907,12 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Eternal_Lotus",
       "areaIds": [
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 600000000,
+      "description": "A lotus sealed in crystal. It has not wilted in thousands of years."
     },
     {
       "id": "eternium",
@@ -8016,7 +11928,12 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Eternium",
       "areaIds": [
         "swamp-marsh"
-      ]
+      ],
+      "locations": [
+        "Timelocked Sanctuary"
+      ],
+      "valuePerKg": 555555555,
+      "description": "An everlasting crystal that preserves its surroundings from the passage of time."
     },
     {
       "id": "eye-of-the-sands",
@@ -8030,7 +11947,13 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Eye_of_the_Sands",
       "areaIds": [
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Mystic Floodplains",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 350000000,
+      "description": "A relic left behind by an ancient civilization."
     },
     {
       "id": "feather-of-maat",
@@ -8052,7 +11975,12 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Feather_of_Ma'at",
       "areaIds": [
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 20000000000,
+      "description": "The feather of truth, weighed against the hearts of the dead."
     },
     {
       "id": "forgotten-totem",
@@ -8064,7 +11992,12 @@
       },
       "isLimited": true,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Forgotten_Totem",
-      "areaIds": []
+      "areaIds": [],
+      "locations": [
+        "Seashell Beach"
+      ],
+      "valuePerKg": 42500000,
+      "description": "An mysterious, weathered totem. Its purpose remains unknown."
     },
     {
       "id": "key-of-life",
@@ -8078,7 +12011,13 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Key_of_Life",
       "areaIds": [
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Lifespring Oasis",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 1000000000,
+      "description": "A magical artifact created to protect life from the harsh conditions of the desert."
     },
     {
       "id": "moonspire",
@@ -8092,7 +12031,12 @@
       },
       "isLimited": true,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Moonspire",
-      "areaIds": []
+      "areaIds": [],
+      "locations": [
+        "Haunted Creek"
+      ],
+      "valuePerKg": 45000000,
+      "description": "A spire of crystallised moonlight that only forms beneath Haunted Creek."
     },
     {
       "id": "north-star",
@@ -8107,7 +12051,12 @@
       },
       "isLimited": true,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/North_Star",
-      "areaIds": []
+      "areaIds": [],
+      "locations": [
+        "North Pole"
+      ],
+      "valuePerKg": 42500000,
+      "description": "-"
     },
     {
       "id": "pumpkin-soul",
@@ -8119,7 +12068,12 @@
       },
       "isLimited": true,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Pumpkin_Soul",
-      "areaIds": []
+      "areaIds": [],
+      "locations": [
+        "Haunted Creek"
+      ],
+      "valuePerKg": 40000000,
+      "description": "The soul of a cruel tyrant."
     },
     {
       "id": "singularium",
@@ -8134,7 +12088,12 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Singularium",
       "areaIds": [
         "meteor-valley"
-      ]
+      ],
+      "locations": [
+        "Starfall River"
+      ],
+      "valuePerKg": 250000000,
+      "description": "An exotic substance that emits a gravitational pull."
     },
     {
       "id": "solarium",
@@ -8148,7 +12107,13 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Solarium",
       "areaIds": [
         "sunscorched-desert"
-      ]
+      ],
+      "locations": [
+        "Sandstone Stream",
+        "Pharaoh's Tomb"
+      ],
+      "valuePerKg": 350000000,
+      "description": "A shining crystal, once believed by ancient civilizations to be a fragment of the sun."
     },
     {
       "id": "starpiercer",
@@ -8163,7 +12128,12 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Starpiercer",
       "areaIds": [
         "meteor-valley"
-      ]
+      ],
+      "locations": [
+        "Meteor Falls"
+      ],
+      "valuePerKg": 450000000,
+      "description": "A mysterious alien artifact."
     },
     {
       "id": "umbrite",
@@ -8178,7 +12148,12 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Umbrite",
       "areaIds": [
         "overgrown-caves"
-      ]
+      ],
+      "locations": [
+        "Abyssal Depth"
+      ],
+      "valuePerKg": 180000000,
+      "description": "A crystal formed in complete darkness."
     },
     {
       "id": "vineheart",
@@ -8192,7 +12167,12 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Vineheart",
       "areaIds": [
         "overgrown-caves"
-      ]
+      ],
+      "locations": [
+        "Deeproot Spring"
+      ],
+      "valuePerKg": 125000000,
+      "description": "The heart of the caverns, believed to be formed by the spirits themselves."
     },
     {
       "id": "voidstone",
@@ -8207,7 +12187,12 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Voidstone",
       "areaIds": [
         "the-void"
-      ]
+      ],
+      "locations": [
+        "The Void"
+      ],
+      "valuePerKg": 111111111,
+      "description": "A crystal formed from the void."
     }
   ],
   "museumModifiers": [
@@ -8225,7 +12210,8 @@
       "isLimited": false,
       "isSpecialSource": false,
       "sellMultiplier": 24,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: 0.003736% (~1 in 26764)"
     },
     {
       "id": "treasured",
@@ -8239,7 +12225,8 @@
       "isLimited": false,
       "isSpecialSource": true,
       "sellMultiplier": 15,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: 0% from panning, 100% from Treasure chests"
     },
     {
       "id": "entombed",
@@ -8249,10 +12236,11 @@
         "luck"
       ],
       "riderStrength": 2,
-      "chanceText": "?",
+      "chanceText": "Pharaoh's Tomb Veins only, chances unknown",
       "isLimited": false,
       "isSpecialSource": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: Pharaoh's Tomb Veins only, chances unknown · Location: Pharaoh's Tomb only"
     },
     {
       "id": "lunar",
@@ -8268,7 +12256,8 @@
       "isLimited": false,
       "isSpecialSource": false,
       "sellMultiplier": 14,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: 0.009341% (~1 in 10705) at night, 0% otherwise"
     },
     {
       "id": "voidtorn",
@@ -8283,7 +12272,8 @@
       "isLimited": false,
       "isSpecialSource": true,
       "sellMultiplier": 11,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: 0 (with exceptions noted above) · Tools: Galactic Pan or Shovel; any other shovel with Voidtouched enchant · Location: The Void"
     },
     {
       "id": "mutated",
@@ -8299,7 +12289,8 @@
       "isLimited": false,
       "isSpecialSource": false,
       "sellMultiplier": 9,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: 0.03736% (~1 in 2676)"
     },
     {
       "id": "cosmic",
@@ -8314,7 +12305,8 @@
       "isLimited": false,
       "isSpecialSource": false,
       "sellMultiplier": 6,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: 0.1868% (~1 in 535)"
     },
     {
       "id": "electrified",
@@ -8328,7 +12320,8 @@
       "chanceText": "0",
       "isLimited": true,
       "isSpecialSource": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: 0 (Panning during Thunderstorm Admin-exclusive event only) · Event: Thunderstorm"
     },
     {
       "id": "iridescent",
@@ -8342,7 +12335,8 @@
       "isLimited": false,
       "isSpecialSource": false,
       "sellMultiplier": 3.5,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: 0.7473% (~1 in 134)"
     },
     {
       "id": "crystalline",
@@ -8356,7 +12350,8 @@
       "isLimited": false,
       "isSpecialSource": true,
       "sellMultiplier": 4,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: 0% from regular panning, 10% with Crystal Touch shovel, 100% from geodes · Tools: Crystal Touch (or, indirectly, Geothermal) enchanted shovel"
     },
     {
       "id": "irradiated",
@@ -8370,7 +12365,8 @@
       "isLimited": false,
       "isSpecialSource": false,
       "sellMultiplier": 2.5,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: 3.736% (~1 in 27)"
     },
     {
       "id": "scorching",
@@ -8384,7 +12380,8 @@
       "isLimited": false,
       "isSpecialSource": false,
       "sellMultiplier": 2,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: 9.341% (~1 in 11) · Location: Volcanic areas may naturally increase odds. · Event: Solar Flare"
     },
     {
       "id": "glowing",
@@ -8398,7 +12395,8 @@
       "isLimited": false,
       "isSpecialSource": false,
       "sellMultiplier": 1.6,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: 18.68% (~1 in 5)"
     },
     {
       "id": "pure",
@@ -8412,7 +12410,8 @@
       "isLimited": false,
       "isSpecialSource": false,
       "sellMultiplier": 1.35,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: 29.89% (~1 in 3)"
     },
     {
       "id": "shiny",
@@ -8426,7 +12425,8 @@
       "isLimited": false,
       "isSpecialSource": false,
       "sellMultiplier": 1.2,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: 37.36% (~1 in 3)"
     },
     {
       "id": "purified",
@@ -8437,7 +12437,8 @@
       "chanceText": "0",
       "isLimited": false,
       "isSpecialSource": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: 100% with Purity rune, 0% without · Equipment: Purity Rune"
     },
     {
       "id": "ghostly",
@@ -8448,7 +12449,8 @@
       "chanceText": "0",
       "isLimited": true,
       "isSpecialSource": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: (only during Halloween event) · Location: Haunted Creek · Event: (Halloween event)"
     },
     {
       "id": "spooky",
@@ -8459,7 +12461,8 @@
       "chanceText": "0",
       "isLimited": true,
       "isSpecialSource": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: (only during Halloween event) · Location: Haunted Creek · Event: Hallows' Eve"
     },
     {
       "id": "jolly",
@@ -8470,7 +12473,8 @@
       "chanceText": "0",
       "isLimited": true,
       "isSpecialSource": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: (only during Christmas event) · Location: North Pole · Event: (during Christmas event)"
     },
     {
       "id": "charming",
@@ -8481,7 +12485,8 @@
       "chanceText": "0",
       "isLimited": true,
       "isSpecialSource": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: (only during Valentine's event) · Event: Rose Rain"
     },
     {
       "id": "rosy",
@@ -8492,7 +12497,8 @@
       "chanceText": "0",
       "isLimited": true,
       "isSpecialSource": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: (only during Valentine's event) · Event: Rose Rain"
     },
     {
       "id": "summer",
@@ -8503,7 +12509,8 @@
       "chanceText": "0",
       "isLimited": true,
       "isSpecialSource": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: (only during Summer event)"
     },
     {
       "id": "tidal",
@@ -8514,7 +12521,8 @@
       "chanceText": "0",
       "isLimited": true,
       "isSpecialSource": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: only obtainable by panning at a beach that has Shifting Tides circles (Summer event) · Location: Beaches · Event: Shifting Tides"
     },
     {
       "id": "hearthflame",
@@ -8525,7 +12533,8 @@
       "chanceText": "0",
       "isLimited": true,
       "isSpecialSource": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Modifiers",
+      "obtainmentGuide": "Chance: only obtainable during the Night of the Bonfire Event (Summer event) · Event: Night of the Bonfire"
     }
   ],
   "museumRarityRiders": {
@@ -8569,13 +12578,15 @@
   "runes": [
     {
       "id": "abyssal",
-      "name": "| Abyssal",
+      "name": "Abyssal",
       "color": "#6A5ACD",
       "description": "Gain 20% more luck during the night. Darkness increases 50% slower.",
       "location": "In the Abyssal Depth Maze, just after crossing the obby, head left, then right.",
-      "boosts": {},
+      "boosts": {
+        "luck": 0.2
+      },
       "flatStats": {},
-      "condition": "utility",
+      "condition": "night",
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
       "areaIds": [
         "overgrown-caves"
@@ -8583,7 +12594,7 @@
     },
     {
       "id": "annihilation-i",
-      "name": "| Annihilation I",
+      "name": "Annihilation I",
       "color": "#FF4040",
       "description": "Automatically destroy common and uncommon ores when panning.",
       "location": "In the tunnel from Deeproot Spring to Enchanted Ruins.",
@@ -8597,7 +12608,7 @@
     },
     {
       "id": "annihilation-ii",
-      "name": "| Annihilation II",
+      "name": "Annihilation II",
       "color": "#FF4040",
       "description": "Automatically destroy rare and epic ores when panning.",
       "location": "Located at the far back right of Fungal Marsh, surrounded by red crystals.",
@@ -8611,7 +12622,7 @@
     },
     {
       "id": "annihilation-iii",
-      "name": "| Annihilation III",
+      "name": "Annihilation III",
       "color": "#FF4040",
       "description": "Automatically destroy legendary ores when panning.",
       "location": "Located behind a tree at Starfall River, surrounded by red crystals.",
@@ -8625,13 +12636,14 @@
     },
     {
       "id": "bunny",
-      "name": "| Bunny",
+      "name": "Bunny",
       "color": "#8CFB93",
       "description": "Gain +5% modifier boost for every +1 bonus jump power.",
       "location": "Found on a cliff in Starfall River near the Meteor Golem NPC.",
       "boosts": {},
       "flatStats": {},
-      "condition": "utility",
+      "condition": "always",
+      "jumpToModBoostPct": 5,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
       "areaIds": [
         "meteor-valley"
@@ -8639,13 +12651,14 @@
     },
     {
       "id": "critical-i",
-      "name": "| Critical I",
+      "name": "Critical I",
       "color": "#FFFF00",
       "description": "Digging has a 20% chance to have 2x strength.",
       "location": "Inside the Merchant hut in Sunset Beach.",
       "boosts": {},
       "flatStats": {},
-      "condition": "utility",
+      "condition": "always",
+      "digCritAvgMult": 1.2,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
       "areaIds": [
         "fortune-river"
@@ -8653,13 +12666,14 @@
     },
     {
       "id": "critical-ii",
-      "name": "| Critical II",
+      "name": "Critical II",
       "color": "#FFFF00",
       "description": "Digging has a 20% chance to have 2x strength.",
       "location": "Inside one of the huts near the Ranger on Caldera Island.",
       "boosts": {},
       "flatStats": {},
-      "condition": "utility",
+      "condition": "always",
+      "digCritAvgMult": 1.2,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
       "areaIds": [
         "caldera-park"
@@ -8667,7 +12681,7 @@
     },
     {
       "id": "discovery",
-      "name": "| Discovery",
+      "name": "Discovery",
       "color": "#FFFF00",
       "description": "Chance of obtaining undiscovered ores is increased by 50%.",
       "location": "Inside the Maze under the Windswept Beach Lighthouse, just at the entrance past the podium/pedestal.",
@@ -8695,13 +12709,14 @@
     },
     {
       "id": "equalizer",
-      "name": "| Equalizer",
+      "name": "Equalizer",
       "color": "#FFC0CB",
       "description": "Your dig speed and shake speed are equalized to their average.",
       "location": "Inside the hut behind Old Prospector in Fortune River Delta.",
       "boosts": {},
       "flatStats": {},
-      "condition": "utility",
+      "condition": "always",
+      "equalizesSpeed": true,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
       "areaIds": [
         "fortune-river"
@@ -8709,7 +12724,7 @@
     },
     {
       "id": "explorer",
-      "name": "| Explorer",
+      "name": "Explorer",
       "color": "#F5DEB3",
       "description": "When collecting geodes, gain a 20% chance to collect another geode.",
       "location": "On top of the Stone Mountain in Fortune River Delta.",
@@ -8723,13 +12738,15 @@
     },
     {
       "id": "mountain-climber",
-      "name": "| Mountain Climber",
+      "name": "Mountain Climber",
       "color": "#ADD8E6",
       "description": "Gain 3 walkspeed.",
       "location": "Find the Freezing Prospector at Frostbitten Path and go towards where he's looking. You'll find the rune down below.",
       "boosts": {},
-      "flatStats": {},
-      "condition": "utility",
+      "flatStats": {
+        "walkspeed": 3
+      },
+      "condition": "always",
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
       "areaIds": [
         "snowy-mountains"
@@ -8737,13 +12754,16 @@
     },
     {
       "id": "purity",
-      "name": "| Purity",
+      "name": "Purity",
       "color": "#ADD8E6",
       "description": "+1x Luck multiplier, BUT MODIFIERS CAN NO LONGER BE OBTAINED.",
       "location": "Received upon completing the Botanist quest. (Rejoining might be required.)",
-      "boosts": {},
+      "boosts": {
+        "luck": 1
+      },
       "flatStats": {},
-      "condition": "utility",
+      "condition": "always",
+      "disablesModifiers": true,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
       "areaIds": [
         "crystal-caverns"
@@ -8751,7 +12771,7 @@
     },
     {
       "id": "seekers-mark",
-      "name": "| Seeker's Mark",
+      "name": "Seeker's Mark",
       "color": "#d8c21c",
       "description": "Items needed for your active quests are 10% easier to obtain.",
       "location": "At the top of the pyramid in the Sunscorched Desert.",
@@ -8765,7 +12785,7 @@
     },
     {
       "id": "singularity-i",
-      "name": "| Singularity I",
+      "name": "Singularity I",
       "color": "#A25EF2",
       "description": "Status effect timers tick 10% slower. Does not apply if your status timer speed is already 0.5x lower before runes.",
       "location": "Found on top of the big meteor at Excavation Site E in Fungal Marsh.",
@@ -8779,7 +12799,7 @@
     },
     {
       "id": "singularity-ii",
-      "name": "| Singularity II",
+      "name": "Singularity II",
       "color": "#6F4ACE",
       "description": "Status effect timers tick 10% slower. Does not apply if your status timer speed is already 0.5x lower before runes.",
       "location": "Found at the back of The Void (opposite side from the entrance).",
@@ -8793,13 +12813,15 @@
     },
     {
       "id": "solitude",
-      "name": "| Solitude",
+      "name": "Solitude",
       "color": "#D8BFD8",
       "description": "+20% Luck, but lose 10% Luck for every other player within 50 studs.",
       "location": "Below the rocks near the Lighthouse in Windswept Beach.",
-      "boosts": {},
+      "boosts": {
+        "luck": 0.2
+      },
       "flatStats": {},
-      "condition": "utility",
+      "condition": "alone",
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
       "areaIds": [
         "caldera-park"
@@ -8807,13 +12829,15 @@
     },
     {
       "id": "speed-i",
-      "name": "| Speed I",
+      "name": "Speed I",
       "color": "#FFFFFF",
       "description": "Gain 2 walkspeed.",
       "location": "In Rubble Creek, behind the rock (behind the statue).",
       "boosts": {},
-      "flatStats": {},
-      "condition": "utility",
+      "flatStats": {
+        "walkspeed": 2
+      },
+      "condition": "always",
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
       "areaIds": [
         "rubble-creek"
@@ -8821,13 +12845,14 @@
     },
     {
       "id": "summit-seeker",
-      "name": "| Summit Seeker",
+      "name": "Summit Seeker",
       "color": "#ADD8E6",
       "description": "Gain 5% dig and shake speed for every +1 bonus walkspeed.",
       "location": "In front of the entrance in Frozen Peak.",
       "boosts": {},
       "flatStats": {},
-      "condition": "utility",
+      "condition": "always",
+      "walkspeedToSpeedPct": 5,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
       "areaIds": [
         "snowy-mountains"
@@ -8835,13 +12860,15 @@
     },
     {
       "id": "sunblessed",
-      "name": "| Sunblessed",
+      "name": "Sunblessed",
       "color": "#FFFF00",
       "description": "Gain 20% more luck in the sunlight.",
       "location": "Inside the area behind the waterfall/locked door in Crystal Caverns.",
-      "boosts": {},
+      "boosts": {
+        "luck": 0.2
+      },
       "flatStats": {},
-      "condition": "utility",
+      "condition": "sunlight",
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
       "areaIds": [
         "crystal-caverns"
@@ -8849,13 +12876,15 @@
     },
     {
       "id": "veteran",
-      "name": "| Veteran",
+      "name": "Veteran",
       "color": "#e2a745",
       "description": "Gain 25% more luck in regions you've fully mastered.",
       "location": "Next to the right-hand Sphinx guarding the Lifespring Oasis.",
-      "boosts": {},
+      "boosts": {
+        "luck": 0.25
+      },
       "flatStats": {},
-      "condition": "utility",
+      "condition": "mastered_region",
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
       "areaIds": [
         "sunscorched-desert"
@@ -8863,7 +12892,7 @@
     },
     {
       "id": "volcanic",
-      "name": "| Volcanic",
+      "name": "Volcanic",
       "color": "#FF4500",
       "description": "Ores with the scorched modifier gain 25% size.",
       "location": "On top of the Volcano. (You need to spam jump, or complete the Flame Priest quest, as lava deals damage)",

@@ -32,6 +32,7 @@ const PAGES_TO_FETCH = [
   "Shard Merchant",
   "Minerals",
   "Blueprint",
+  "Modifiers",
 ];
 
 const AREA_STAGE_ORDER = [
@@ -111,50 +112,119 @@ function extractAreasFromText(text) {
   return AREA_STAGE_ORDER.filter((id) => found.has(id));
 }
 
-function parseMineralAreas(wiki) {
+function parseMineralDetails(wiki) {
   const map = new Map();
   if (!wiki) return map;
   const blocks = wiki.split("{{Mineral row slim").slice(1);
   for (const b of blocks) {
     const end = b.indexOf("\n}}");
-    const chunk = end > 0 ? b.slice(0, end) : b.slice(0, 700);
+    const chunk = end > 0 ? b.slice(0, end) : b.slice(0, 750);
     const nameM = chunk.match(/\|\s*name\s*=\s*([^\n]+)/);
     const locM = chunk.match(/\|\s*locations\s*=\s*([^\n]+)/);
+    const valM = chunk.match(/\|\s*value\s*=\s*([^\n]+)/);
+    const descM = chunk.match(/\|\s*description\s*=\s*([^\n]+)/);
     if (!nameM) continue;
-    const name = cleanWikiText(nameM[1]).toLowerCase();
+    const displayName = cleanWikiText(nameM[1]);
+    const nameKey = displayName.toLowerCase();
     const areas = new Set();
+    const rawLocations = [];
     if (locM) {
       // Match both {{Location}} templates and [[Location]] wikilinks
       for (const m of locM[1].matchAll(/(?:\{\{|\[{2})([^}|[\]]+)(?:\}\}|\]{2})/g)) {
+        const locLabel = cleanWikiText(m[1]);
+        if (locLabel && !rawLocations.includes(locLabel)) {
+          rawLocations.push(locLabel);
+        }
         for (const a of extractAreasFromText(m[1])) {
           areas.add(a);
         }
       }
     }
-    map.set(
-      name,
-      AREA_STAGE_ORDER.filter((id) => areas.has(id))
-    );
+    map.set(nameKey, {
+      name: displayName,
+      areas: AREA_STAGE_ORDER.filter((id) => areas.has(id)),
+      locations: rawLocations,
+      valuePerKg: valM ? parseNumber(valM[1], 0) : undefined,
+      description: descM ? cleanWikiText(descM[1]) : undefined,
+    });
   }
   return map;
 }
 
-function parseBlueprintAreas(wiki) {
+function parseBlueprintDetails(wiki) {
   const map = new Map();
   if (!wiki) return map;
-  const tabs = wiki.split(/\|-\|\s*/);
+  const tabberStart = wiki.indexOf("<tabber>");
+  const body = tabberStart !== -1 ? wiki.slice(tabberStart + 8) : wiki;
+  const tabs = body.split(/\|-\|\s*/);
   for (const t of tabs) {
-    const m = t.match(/^([^=\n]+?)\s+Blueprint\s*=/i);
+    const trimmed = t.trim();
+    const m = trimmed.match(/^([^=\n]+?)\s+Blueprint\s*=/i);
     if (!m) continue;
     const equipId = slugify(m[1].trim());
-    const head = t.slice(0, 500);
-    // Skip seasonal event shops (Haunted Creek, Easter, Seashell Isle)
-    if (/haunted creek|easter event|seashell isle|north pole/i.test(head)) {
+    const head = trimmed.slice(0, 750);
+    const isEventShop = /haunted creek|easter event|seashell isle|north pole/i.test(head);
+    const areas = isEventShop ? [] : extractAreasFromText(head);
+
+    // Build concise human-readable obtainment summary from Miraheze Blueprint tab
+    const lines = head
+      .split("\n")
+      .map((l) => l.trim())
+      .filter(
+        (l) =>
+          l &&
+          !l.startsWith("=") &&
+          !l.startsWith("[[File:") &&
+          !l.startsWith("{{Quest") &&
+          !l.startsWith("|") &&
+          !l.startsWith("}}") &&
+          !/Blueprint\s*=/i.test(l)
+      )
+      .map((l) => cleanWikiText(l.replace(/^\*\s*/, "")))
+      .filter((l) => l.length > 3 && !/^blueprint$/i.test(l));
+
+    const guide = lines.slice(0, 3).join(" · ");
+    map.set(equipId, {
+      areaId: areas[0],
+      guide: guide || undefined,
+    });
+  }
+  return map;
+}
+
+function parseModifierGuides(wiki) {
+  const map = new Map();
+  if (!wiki) return map;
+  const sections = wiki.split(/\n==\s*([^=\n]+?)\s*==\s*\n/);
+  for (let i = 1; i < sections.length; i += 2) {
+    const name = cleanWikiText(sections[i]);
+    const body = sections[i + 1] || "";
+    if (!name || /modifier|limited/i.test(name.toLowerCase()) && !body.includes("Sell Price")) {
       continue;
     }
-    const areas = extractAreasFromText(head);
-    if (areas.length > 0) {
-      map.set(equipId, areas[0]);
+    const grab = (label) => {
+      const re = new RegExp(`\\*\\s*'''${label}:'''\\s*([^\\n]+)`, "i");
+      const m = body.match(re);
+      return m ? cleanWikiText(m[1]) : "";
+    };
+    const tools = grab("Tools");
+    const equip = grab("Equipment");
+    const locBoost = grab("Location Boosts");
+    const evtBoost = grab("Event Boosts");
+    const chance = grab("Chance");
+
+    const parts = [];
+    if (chance) parts.push(`Chance: ${chance}`);
+    if (tools && !/^none$/i.test(tools)) parts.push(`Tools: ${tools}`);
+    if (equip && !/^none$/i.test(equip)) parts.push(`Equipment: ${equip}`);
+    if (locBoost && !/^none$/i.test(locBoost)) parts.push(`Location: ${locBoost}`);
+    if (evtBoost && !/^none$/i.test(evtBoost)) parts.push(`Event: ${evtBoost}`);
+
+    if (parts.length > 0) {
+      map.set(slugify(name), {
+        chanceText: chance || undefined,
+        guide: parts.join(" · "),
+      });
     }
   }
   return map;
@@ -165,14 +235,17 @@ function enrichProgressionAreas({
   shovels,
   equipment,
   museumOres,
+  museumModifiers,
+  equipmentMutations,
   runes,
   trinkets,
   permanentBuffs,
-  mineralAreas,
-  blueprintAreas,
+  mineralDetails,
+  blueprintDetails,
+  modifierGuides,
 }) {
   const stageIdx = (a) => AREA_STAGE_ORDER.indexOf(a);
-  const mineralNamesDesc = [...mineralAreas.keys()].sort(
+  const mineralNamesDesc = [...mineralDetails.keys()].sort(
     (a, b) => b.length - a.length
   );
 
@@ -201,11 +274,40 @@ function enrichProgressionAreas({
   }
 
   for (const o of museumOres) {
-    const areas = mineralAreas.get(o.name.toLowerCase()) || [];
+    const info = mineralDetails.get(o.name.toLowerCase());
+    const areas = info?.areas || [];
     o.areaIds = areas;
+    if (info?.locations?.length) o.locations = info.locations;
+    if (info?.valuePerKg) o.valuePerKg = info.valuePerKg;
+    if (info?.description) o.description = info.description;
     // Ores that only spawn in seasonal event areas (Seashell Beach, Haunted Creek, North Pole)
     if (areas.length === 0) {
       o.isLimited = true;
+    }
+  }
+
+  for (const mod of museumModifiers) {
+    const g = modifierGuides.get(mod.id);
+    if (g?.guide) mod.obtainmentGuide = g.guide;
+    if (g?.chanceText && (!mod.chanceText || mod.chanceText === "?")) {
+      mod.chanceText = g.chanceText;
+    }
+  }
+
+  const MUTATION_GUIDES = {
+    none: "Default unmutated crafted equipment from Blacksmith Crafting Anvil.",
+    silver: "Randomly rolls on craft or reroll at the Mutation Forge (Frozen Peak) using the item's Catalyst (14%–32% odds).",
+    gold: "Randomly rolls on craft or reroll at the Mutation Forge (Frozen Peak) using the item's Catalyst (5.6%–26% odds).",
+    diamond: "Randomly rolls at the Mutation Forge (Frozen Peak) (2.5%–20% odds) or guaranteed via a Diamond Catalyst.",
+    granite: "Randomly rolls at the Mutation Forge (Frozen Peak) using the item's Catalyst (1.2%–13% odds).",
+    overclocked: "Randomly rolls at the Mutation Forge (Frozen Peak) using the item's Catalyst (1.3%–16% odds).",
+    prismatic: "Rare roll at the Mutation Forge (Frozen Peak) (0.56%–8% with 1–15 catalysts) or guaranteed via a Prismatic Catalyst.",
+    festive: "Limited Christmas mutation — rolls during Candy Canes event or guaranteed via a Festive Catalyst at Mutation Forge.",
+    sunforged: "ONLY obtainable by applying a Scarab Catalyst at the Mutation Forge (Frozen Peak); Scarab Catalysts drop from Sunscorched Desert / Pharaoh's Tomb.",
+  };
+  for (const mut of equipmentMutations) {
+    if (MUTATION_GUIDES[mut.id]) {
+      mut.obtainmentGuide = MUTATION_GUIDES[mut.id];
     }
   }
 
@@ -230,27 +332,42 @@ function enrichProgressionAreas({
   }
 
   for (const eq of equipment) {
-    const bpArea = blueprintAreas.get(eq.id);
-    if (bpArea) {
-      eq.blueprintAreaId = bpArea;
+    const bpInfo = blueprintDetails.get(eq.id);
+    if (bpInfo?.areaId) {
+      eq.blueprintAreaId = bpInfo.areaId;
+    }
+    if (bpInfo?.guide) {
+      eq.blueprintGuide = bpInfo.guide;
     }
 
     let rem = `${eq.recipeText || ""} ${eq.catalyst || ""}`.toLowerCase();
     const requiredIngredientAreas = [];
+    const ingredientSources = [];
     for (const mn of mineralNamesDesc) {
       const escaped = mn.replace(/[.*+?^$|()[\]{}\\]/g, "\\$&");
       const re = new RegExp(`(^|[^a-z])${escaped}($|[^a-z])`, "g");
       if (re.test(rem)) {
-        const areas = mineralAreas.get(mn) || [];
+        const info = mineralDetails.get(mn);
+        const areas = info?.areas || [];
         if (areas.length > 0) {
           requiredIngredientAreas.push(areas);
+        }
+        if (info) {
+          ingredientSources.push({
+            name: info.name,
+            locations: info.locations || [],
+          });
         }
         rem = rem.replace(re, " ");
       }
     }
     eq.requiredIngredientAreas = requiredIngredientAreas;
+    if (ingredientSources.length > 0) {
+      eq.ingredientSources = ingredientSources;
+    }
 
     // Derive earliest linear progression area for clean UI badges
+    const bpArea = bpInfo?.areaId;
     let minStage = bpArea && bpArea !== "the-void" ? stageIdx(bpArea) : 0;
     let needsVoid = bpArea === "the-void";
     for (const opts of requiredIngredientAreas) {
@@ -722,7 +839,7 @@ function parseEnchants(wiki) {
         .map((c) => c.replace(/^\|/, "").trim())
         .filter(Boolean);
       if (cells.length < 2) continue;
-      const name = cleanWikiText(cells[0]);
+      const name = cleanWikiText(cells[0]).replace(/^\|\s*/, "").trim();
       if (!name || name.startsWith("!")) continue;
       const rawEffects = cells[1].replace(/^[^|]*\|\s*/, "");
       const effectsClean = cleanWikiText(rawEffects);
@@ -793,11 +910,17 @@ function parseEnchants(wiki) {
         .map((c) => c.replace(/^\|/, "").trim())
         .filter(Boolean);
       if (cells.length < 2) continue;
-      const name = cleanWikiText(cells[0]);
+      const name = cleanWikiText(cells[0]).replace(/^\|\s*/, "").trim();
       if (!name || name.startsWith("!")) continue;
       const effectsClean = cleanWikiText(cells[1]);
-      const aet = cleanWikiText((cells[2] || "").replace(/^[^|]*\|\s*/, ""));
-      const aem = cleanWikiText((cells[3] || "").replace(/^[^|]*\|\s*/, ""));
+      const aet = cleanWikiText((cells[2] || "").replace(/^[^|]*\|\s*/, "")).replace(
+        /(\d+(?:\.\d+)?%)[\d.]+$/,
+        "$1"
+      );
+      const aem = cleanWikiText((cells[3] || "").replace(/^[^|]*\|\s*/, "")).replace(
+        /(\d+(?:\.\d+)?%)[\d.]+$/,
+        "$1"
+      );
       const locked = /locked/i.test(cleanWikiText(cells[4] || "")) && !/not locked/i.test(cleanWikiText(cells[4] || ""));
 
       const entry = {
@@ -901,7 +1024,7 @@ function parseMuseum(wiki) {
         .map((c) => c.replace(/^\|/, "").trim())
         .filter(Boolean);
       if (cells.length < 4) continue;
-      const name = cleanWikiText(cells[0]);
+      const name = cleanWikiText(cells[0]).replace(/^\|\s*/, "").trim();
       if (!name || name.startsWith("!")) continue;
       const minWeightKg = parseNumber(cleanWikiText(cells[1]), 20);
       const bonusRaw = cells[2];
@@ -962,7 +1085,7 @@ function parseMuseum(wiki) {
         .map((c) => c.replace(/^\|/, "").trim())
         .filter(Boolean);
       if (cells.length < 2) continue;
-      const name = cleanWikiText(cells[0]);
+      const name = cleanWikiText(cells[0]).replace(/^\|\s*/, "").trim();
       if (!name || name.startsWith("!")) continue;
       const bonusRaw = cells[1];
       const chanceRaw = cleanWikiText(cells[2] || "");
@@ -1051,7 +1174,7 @@ function parseRunes(wiki) {
       .map((c) => c.replace(/^\|/, "").trim())
       .filter(Boolean);
     if (cells.length < 3) continue;
-    const name = cleanWikiText(cells[0]);
+    const name = cleanWikiText(cells[0]).replace(/^\|\s*/, "").trim();
     if (!name || name.startsWith("!")) continue;
     const colorMatch = cells[0].match(/color:\s*(#[0-9a-fA-F]{3,8})/);
     const desc = cleanWikiText(cells[2]);
@@ -1137,7 +1260,7 @@ function parseTrinkets(wiki) {
       .map((c) => c.replace(/^\|/, "").trim())
       .filter(Boolean);
     if (cells.length < 3) continue;
-    const name = cleanWikiText(cells[0]);
+    const name = cleanWikiText(cells[0]).replace(/^\|\s*/, "").trim();
     if (!name || name.startsWith("!")) continue;
     const colorMatch = cells[0].match(/color:\s*(#[0-9a-fA-F]{3,8})/);
     const altMatch = cells[1].match(/alt=([^|\]]+)/i);
@@ -1192,7 +1315,7 @@ function parsePotions(wiki) {
         .map((c) => c.replace(/^\|/, "").trim())
         .filter(Boolean);
       if (cells.length < 3) continue;
-      const name = cleanWikiText(cells[0]);
+      const name = cleanWikiText(cells[0]).replace(/^\|\s*/, "").trim();
       if (!name || name.startsWith("!")) continue;
       const costRaw = cells[1];
       const costText = cleanWikiText(costRaw);
@@ -1392,19 +1515,23 @@ async function main() {
   const trinkets = parseTrinkets(pages["Trinkets"] || "");
   const potions = parsePotions(pages["Potions"] || "");
   const { totems, permanentBuffs } = buildTotemsAndPermanentBuffs();
-  const mineralAreas = parseMineralAreas(pages["Minerals"] || "");
-  const blueprintAreas = parseBlueprintAreas(pages["Blueprint"] || "");
+  const mineralDetails = parseMineralDetails(pages["Minerals"] || "");
+  const blueprintDetails = parseBlueprintDetails(pages["Blueprint"] || "");
+  const modifierGuides = parseModifierGuides(pages["Modifiers"] || "");
 
   enrichProgressionAreas({
     pans,
     shovels,
     equipment,
     museumOres: museum.ores,
+    museumModifiers: museum.modifiers,
+    equipmentMutations,
     runes,
     trinkets,
     permanentBuffs,
-    mineralAreas,
-    blueprintAreas,
+    mineralDetails,
+    blueprintDetails,
+    modifierGuides,
   });
 
   const dataset = {
