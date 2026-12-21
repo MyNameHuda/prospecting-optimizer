@@ -18,7 +18,6 @@ import {
   MapPin,
   PackageCheck,
   Play,
-  Sliders,
   SlidersHorizontal,
   Target,
 } from "lucide-react";
@@ -42,7 +41,7 @@ export function GuideContent({ summary }: { summary: DatasetSummary }) {
 
   const sections = [
     { id: "quickstart", label: isId ? "Alur 3 Langkah" : "3-Step Quick Start" },
-    { id: "modes", label: isId ? "4 Mode Optimasi" : "4 Optimizer Modes" },
+    { id: "modes", label: isId ? "3 Mode Optimasi" : "3 Optimizer Modes" },
     { id: "rules", label: isId ? "Aturan Gear & Ring" : "Gear & Ring Rules" },
     { id: "buffs", label: isId ? "Profil Buff & Filter" : "Buffs & Filters" },
     { id: "workspace", label: isId ? "Top 5, Pin & Museum" : "Top 5, Pin & Museum" },
@@ -53,36 +52,23 @@ export function GuideContent({ summary }: { summary: DatasetSummary }) {
   const modeCards = [
     {
       badge: "MODE 01",
-      title: isId ? "Max 1 Stat (Single Stat Max)" : "Single Stat Max",
+      title: isId ? "Stat Max (1 atau Multi-Stat)" : "Stat Max (Single or Multi-Stat)",
       desc: isId
-        ? "Memaksimalkan satu stat murni sampai batas tertingginya. Cocok untuk mencari build Luck murni saat berburu Exotic, atau build Sell Boost murni saat hendak menjual mineral."
-        : "Pushes one stat to its absolute theoretical ceiling. Ideal for pure Luck hunting or swapping into a pure Sell Boost loadout right before selling ores.",
+        ? "Pilih 1 stat untuk mendorongnya ke batas murni tertinggi, atau klik beberapa stat sekaligus untuk memaksimalkan semuanya secara seimbang tanpa perlu mengatur persentase."
+        : "Select 1 stat to push it to its pure ceiling, or tap multiple stats at once to maximize all of them equally with zero percentage sliders.",
       example: isId
-        ? "Contoh: Pilih Luck → langsung dapat kombinasi Pan, Enchant, 8 Ring, Mutation, dan 18 Museum dengan Luck maksimal."
-        : "Example: Pick Luck → instantly get the exact Pan, Enchant, 8 Rings, Mutations, and 18 Museum setup with maximum Luck.",
-      href: "/?mode=single&stat=luck",
-      cta: isId ? "Coba Max Luck" : "Try Max Luck",
+        ? "Contoh: Klik Luck saja untuk pure Luck, atau klik Luck + Capacity + Dig Strength sekaligus untuk build berburu Exotic yang seimbang."
+        : "Example: Pick Luck alone for pure Luck, or toggle Luck + Capacity + Dig Strength together for a balanced Exotic hunting loadout.",
+      href: "/?mode=single&stats=luck,capacity,dig_strength",
+      cta: isId ? "Coba Stat Max" : "Try Stat Max",
       icon: Target,
     },
     {
       badge: "MODE 02",
-      title: isId ? "Hybrid Multi-Stat" : "Multi-Stat Hybrid",
-      desc: isId
-        ? "Menggabungkan beberapa stat sekaligus menggunakan slider bobot (0–100%) atau 5 Preset Cepat (Exotic Hunter, Fast Grinder, Cash Swap, Modifier Farm, All-Rounder)."
-        : "Balances multiple stats at once using priority sliders (0–100%) or 5 built-in farming presets (Exotic Hunter, Fast Grinder, Cash Swap, Modifier Farm, All-Rounder).",
-      example: isId
-        ? "Contoh: 70% Luck + 20% Capacity + 10% Dig Strength agar hasil tambang tinggi tapi tetap cepat saat menggali."
-        : "Example: 70% Luck + 20% Capacity + 10% Dig Strength for high rarity drops without sluggish digging.",
-      href: "/?mode=hybrid",
-      cta: isId ? "Coba Hybrid" : "Try Hybrid Mode",
-      icon: Sliders,
-    },
-    {
-      badge: "MODE 03",
       title: isId ? "Target Ambang Batas (Threshold)" : "Threshold Goal",
       desc: isId
-        ? "Memaksimalkan stat utama sambil memaksa satu atau lebih stat lain mencapai angka minimal tertentu. Tanda centang hijau berarti seluruh syarat terpenuhi."
-        : "Maximizes your primary stat while enforcing hard minimum floors on other stats. A green checkmark confirms every requirement is satisfied.",
+        ? "Memaksimalkan satu atau beberapa stat pilihan sambil memaksa stat lain mencapai angka minimal tertentu. Tanda centang hijau berarti seluruh syarat terpenuhi."
+        : "Maximizes your chosen target stat(s) while enforcing hard minimum floors on other stats. A green checkmark confirms every requirement is satisfied.",
       example: isId
         ? "Contoh: Maksimalkan Luck, tetapi wajib punya Size Boost ≥ 500% dan Toughness ≥ 7."
         : "Example: Maximize Luck while guaranteeing Size Boost ≥ 500% and Toughness ≥ 7.",
@@ -91,7 +77,7 @@ export function GuideContent({ summary }: { summary: DatasetSummary }) {
       icon: SlidersHorizontal,
     },
     {
-      badge: "MODE 04",
+      badge: "MODE 03",
       title: isId ? "Kunci & Auto-Fill (Lock & Auto-Fill)" : "Lock & Auto-Fill",
       desc: isId
         ? "Kunci (Pin) item favorit atau item yang sudah kamu miliki di bagian Visual Loadout, lalu mesin akan otomatis melengkapi semua slot kosong sisanya dengan kombinasi terbaik."
@@ -218,8 +204,8 @@ export function GuideContent({ summary }: { summary: DatasetSummary }) {
               num: "01",
               title: isId ? "Tentukan Target & Mode" : "Pick Your Target & Mode",
               desc: isId
-                ? "Pilih stat incaran (misal Luck atau Sell Boost), atau masuk ke Hybrid Multi-Stat jika ingin campuran beberapa stat sekaligus."
-                : "Pick a target stat (like Luck or Sell Boost), or choose Multi-Stat Hybrid to balance multiple stats at once.",
+                ? "Di mode Stat Max, klik 1 stat (misal Luck) atau langsung klik beberapa stat sekaligus (misal Luck + Capacity + Dig Strength) tanpa perlu mengatur persentase."
+                : "In Stat Max, tap 1 stat (like Luck) or toggle multiple stats at once (like Luck + Capacity + Dig Strength) without configuring percentages.",
             },
             {
               num: "02",
@@ -251,12 +237,12 @@ export function GuideContent({ summary }: { summary: DatasetSummary }) {
         </div>
       </section>
 
-      {/* SECTION 2: 4 OPTIMIZATION MODES */}
+      {/* SECTION 2: 3 OPTIMIZATION MODES */}
       <section id="modes" className="scroll-mt-20 space-y-3">
         <h2 className="font-display text-base font-bold text-[#f4f6fa] sm:text-lg">
-          {isId ? "2. Mengenal 4 Mode Optimasi" : "2. Understanding the 4 Optimization Modes"}
+          {isId ? "2. Mengenal 3 Mode Optimasi" : "2. Understanding the 3 Optimization Modes"}
         </h2>
-        <div className="grid gap-3 md:grid-cols-2">
+        <div className="grid gap-3 md:grid-cols-3">
           {modeCards.map((m) => {
             const Icon = m.icon;
             return (

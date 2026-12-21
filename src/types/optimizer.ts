@@ -366,7 +366,7 @@ export interface PinnedSlots {
   runeIds?: string[];
 }
 
-export type OptimizerMode = "single" | "hybrid" | "threshold" | "autofill";
+export type OptimizerMode = "single" | "threshold" | "autofill";
 
 export interface StatThreshold {
   stat: CoreStatKey | "toughness" | "inventory_size";
@@ -376,8 +376,8 @@ export interface StatThreshold {
 export interface OptimizerRequest {
   mode: OptimizerMode;
   primaryStat: CoreStatKey;
-  /** Hybrid weights (0..100 per stat) used in hybrid mode */
-  weights: Partial<Record<CoreStatKey, number>>;
+  /** Target stats to maximize equally (1 or more, no percentages). Falls back to [primaryStat]. */
+  targetStats?: CoreStatKey[];
   /** Threshold constraints (e.g. Size Boost >= 500, Toughness >= 10) */
   thresholds: StatThreshold[];
   ringSlots: number; // 1..8

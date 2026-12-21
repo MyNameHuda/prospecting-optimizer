@@ -18,14 +18,11 @@
     "heroDesc": "Otomatis meracik kombinasi Pan, Shovel, Enchant, hingga 8 Ring, Necklace, Charm, Equipment Mutation, 18 Pedestal Museum, 5 Rune, Trinket, dan Buff — akurat 1:1 mengikuti panel Settings → Stats di dalam game.",
     "modeLabel": "Mode Optimasi",
     "modes": {
-      "single": "Max 1 Stat",
-      "hybrid": "Hybrid Multi-Stat",
+      "single": "Stat Max",
       "threshold": "Target Ambang Batas",
       "autofill": "Kunci & Auto-Fill"
     },
-    "targetStat": "Stat Utama yang Diincar",
-    "hybridPresets": "Preset Cepat Farming",
-    "hybridWeights": "Bobot Prioritas Stat Kustom",
+    "targetStat": "Target Stat (Pilih 1 atau lebih)",
     "thresholdsTitle": "Syarat Ambang Batas Minimal",
     "addThreshold": "Tambah Syarat",
     "constraintsTitle": "Aturan Gear & Batasan",

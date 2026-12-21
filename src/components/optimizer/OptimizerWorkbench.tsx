@@ -55,7 +55,7 @@ import {
   DEFAULT_BUFF_CONFIG,
   evaluateLoadout,
 } from "@/lib/stat-engine";
-import { generateTop5Builds, HYBRID_PRESETS } from "@/lib/optimizer-engine";
+import { generateTop5Builds } from "@/lib/optimizer-engine";
 import { StatBreakdownPanel } from "./StatBreakdownPanel";
 import { EquipmentLoadoutView, MuseumLoadoutView } from "./VisualLoadoutGrid";
 import {
@@ -108,6 +108,35 @@ const BUDGET_OPTIONS: { label: string; value: number | null }[] = [
   { label: "$100T (Ultra)", value: 100_000_000_000_000 },
 ];
 
+function parseInitialMode(raw: string | null): OptimizerMode {
+  if (raw === "threshold" || raw === "autofill") return raw;
+  return "single";
+}
+
+function parseInitialTargetStats(
+  searchParams: ReturnType<typeof useSearchParams>
+): CoreStatKey[] {
+  const validSet = new Set<string>(ALL_CORE_STATS);
+  const rawList = searchParams.get("stats");
+  if (rawList) {
+    const parsed = rawList
+      .split(",")
+      .map((s) => s.trim())
+      .filter((s): s is CoreStatKey => validSet.has(s));
+    const dedup = Array.from(new Set(parsed));
+    if (dedup.length > 0) return dedup;
+  }
+  const rawSingle = searchParams.get("stat");
+  if (rawSingle && validSet.has(rawSingle)) {
+    return [rawSingle as CoreStatKey];
+  }
+  // Legacy ?mode=hybrid URL support maps seamlessly to balanced Stat Max selection
+  if (searchParams.get("mode") === "hybrid") {
+    return ["luck", "capacity", "dig_strength"];
+  }
+  return ["luck"];
+}
+
 function useDebouncedValue<T>(value: T, delayMs: number): T {
   const [debounced, setDebounced] = useState<T>(value);
   useEffect(() => {
@@ -127,20 +156,26 @@ export function OptimizerWorkbench({
   const searchParams = useSearchParams();
 
   // --- OPTIMIZER REQUEST STATE ---
-  const [mode, setMode] = useState<OptimizerMode>(
-    (searchParams.get("mode") as OptimizerMode) || "single"
+  const [mode, setMode] = useState<OptimizerMode>(() =>
+    parseInitialMode(searchParams.get("mode"))
   );
-  const [primaryStat, setPrimaryStat] = useState<CoreStatKey>(
-    (searchParams.get("stat") as CoreStatKey) || "luck"
+  const [selectedStats, setSelectedStats] = useState<CoreStatKey[]>(() =>
+    parseInitialTargetStats(searchParams)
   );
-  const [weights, setWeights] = useState<Partial<Record<CoreStatKey, number>>>({
-    luck: 70,
-    capacity: 20,
-    dig_strength: 10,
-  });
+  const primaryStat: CoreStatKey = selectedStats[0] ?? "luck";
   const [thresholds, setThresholds] = useState<StatThreshold[]>([
     { stat: "size_boost", minValue: 500 },
   ]);
+
+  const toggleTargetStat = useCallback((stat: CoreStatKey) => {
+    setSelectedStats((prev) => {
+      if (prev.includes(stat)) {
+        if (prev.length <= 1) return prev;
+        return prev.filter((s) => s !== stat);
+      }
+      return [...prev, stat];
+    });
+  }, []);
 
   const [ringSlots, setRingSlots] = useState<number>(8);
   const [allowDuplicateRings, setAllowDuplicateRings] = useState<boolean>(true);
@@ -299,8 +334,7 @@ export function OptimizerWorkbench({
     }
   };
 
-  // Debounce continuous slider inputs (85ms) so dragging stays locked at 60 FPS with 0 stutter!
-  const debouncedWeights = useDebouncedValue(weights, 85);
+  // Debounce continuous slider/numeric inputs (85ms) so dragging stays locked at 60 FPS
   const debouncedMinToughness = useDebouncedValue(minToughness, 85);
   const debouncedThresholds = useDebouncedValue(thresholds, 85);
 
@@ -308,7 +342,7 @@ export function OptimizerWorkbench({
     () => ({
       mode,
       primaryStat,
-      weights: debouncedWeights,
+      targetStats: selectedStats,
       thresholds: mode === "threshold" ? debouncedThresholds : [],
       ringSlots,
       allowDuplicateRings,
@@ -328,7 +362,7 @@ export function OptimizerWorkbench({
     [
       mode,
       primaryStat,
-      debouncedWeights,
+      selectedStats,
       debouncedThresholds,
       ringSlots,
       allowDuplicateRings,
@@ -384,20 +418,16 @@ export function OptimizerWorkbench({
   }, [top5Builds, selectedRankIdx, manualLoadout, buffs, dataset, unlockedAreas]);
 
   const highlightedStats: CoreStatKey[] = useMemo(() => {
-    if (mode === "hybrid") {
-      return ALL_CORE_STATS.filter((s) => (debouncedWeights[s] ?? 0) > 0);
-    }
+    const set = new Set<CoreStatKey>(selectedStats);
     if (mode === "threshold") {
-      const set = new Set<CoreStatKey>([primaryStat]);
       for (const th of debouncedThresholds) {
         if (th.stat !== "toughness" && th.stat !== "inventory_size") {
           set.add(th.stat);
         }
       }
-      return Array.from(set);
     }
-    return [primaryStat];
-  }, [mode, primaryStat, debouncedWeights, debouncedThresholds]);
+    return Array.from(set);
+  }, [mode, selectedStats, debouncedThresholds]);
 
   const handleTogglePin = useCallback(
     (
@@ -465,7 +495,13 @@ export function OptimizerWorkbench({
   const copyShareLink = useCallback(async () => {
     const url = new URL(window.location.href);
     url.searchParams.set("mode", mode);
-    url.searchParams.set("stat", primaryStat);
+    if (selectedStats.length > 1) {
+      url.searchParams.set("stats", selectedStats.join(","));
+      url.searchParams.delete("stat");
+    } else {
+      url.searchParams.set("stat", primaryStat);
+      url.searchParams.delete("stats");
+    }
     url.searchParams.set("pinType", "pan");
     url.searchParams.set("pinId", activeBuild.loadout.panId);
     if (isAreaFilteringActive(unlockedAreas)) {
@@ -485,7 +521,7 @@ export function OptimizerWorkbench({
     } catch {
       // ignore
     }
-  }, [mode, primaryStat, activeBuild.loadout.panId, unlockedAreas]);
+  }, [mode, primaryStat, selectedStats, activeBuild.loadout.panId, unlockedAreas]);
 
   const copyDiscordSummary = useCallback(async () => {
     const l = activeBuild.loadout;
@@ -617,24 +653,35 @@ export function OptimizerWorkbench({
           className="space-y-3"
         >
           <div className="flex flex-col gap-2.5 lg:flex-row lg:items-center lg:justify-between">
-          {/* Segmented Mode Control (2x2 grid on mobile, inline on sm+) */}
-          <div className="grid w-full grid-cols-2 gap-1 rounded-lg border border-[#242938] bg-[#0b0d12] p-1 sm:inline-flex sm:w-auto sm:gap-0">
-            {(["single", "hybrid", "threshold", "autofill"] as OptimizerMode[]).map(
-              (m) => (
-                <button
-                  key={m}
-                  type="button"
-                  onClick={() => setMode(m)}
-                  className={cn(
-                    "min-h-[38px] rounded-md px-2.5 py-1.5 text-center text-xs font-semibold transition sm:min-h-0 sm:px-3",
-                    mode === m
-                      ? "bg-[#e5a93b] text-[#0b0d12]"
-                      : "text-[#9ca3b8] hover:text-[#f4f6fa]"
-                  )}
-                >
-                  {t(`modes.${m}`)}
-                </button>
-              )
+          {/* Segmented Mode Control (3 modes: single clean row on mobile & desktop) */}
+          <div className="grid w-full grid-cols-3 gap-1 rounded-lg border border-[#242938] bg-[#0b0d12] p-1 sm:inline-flex sm:w-auto sm:gap-0">
+            {(["single", "threshold", "autofill"] as OptimizerMode[]).map(
+              (m) => {
+                const mobileShort =
+                  m === "single"
+                    ? "Stat Max"
+                    : m === "threshold"
+                      ? locale === "id"
+                        ? "Ambang Batas"
+                        : "Threshold"
+                      : "Auto-Fill";
+                return (
+                  <button
+                    key={m}
+                    type="button"
+                    onClick={() => setMode(m)}
+                    className={cn(
+                      "min-h-[38px] truncate rounded-md px-2 py-1.5 text-center text-[11px] font-semibold transition sm:min-h-0 sm:px-3 sm:text-xs",
+                      mode === m
+                        ? "bg-[#e5a93b] text-[#0b0d12]"
+                        : "text-[#9ca3b8] hover:text-[#f4f6fa]"
+                    )}
+                  >
+                    <span className="sm:hidden">{mobileShort}</span>
+                    <span className="hidden sm:inline">{t(`modes.${m}`)}</span>
+                  </button>
+                );
+              }
             )}
           </div>
 
@@ -680,17 +727,45 @@ export function OptimizerWorkbench({
           </div>
         </div>
 
-        {/* TARGET STAT SELECTOR (Clean 3x3 Grid on Mobile, Flex Pills on sm+) */}
-        {(mode === "single" || mode === "threshold" || mode === "autofill") && (
+        {/* MULTI-SELECT TARGET STAT PICKER (1 or more stats, equal priority, no percentages) */}
+        <div className="space-y-2">
+          <div className="flex flex-wrap items-center justify-between gap-2 text-[11px]">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="font-semibold text-[#c5cbdc]">
+                {t("targetStat")}
+              </span>
+              <span className="rounded bg-[#1f2433] px-1.5 py-0.5 font-mono text-[10px] font-semibold text-[#e5a93b]">
+                {selectedStats.length === 1
+                  ? locale === "id"
+                    ? "1 stat aktif"
+                    : "1 stat active"
+                  : locale === "id"
+                    ? `${selectedStats.length} stat seimbang`
+                    : `${selectedStats.length} stats balanced`}
+              </span>
+            </div>
+            {selectedStats.length > 1 && (
+              <button
+                type="button"
+                onClick={() => setSelectedStats([primaryStat])}
+                className="inline-flex items-center gap-1 rounded-md border border-[#2a3042] bg-[#181c27] px-2 py-0.5 text-[11px] font-medium text-[#c5cbdc] transition hover:border-[#e5a93b] hover:text-[#e5a93b]"
+              >
+                <RotateCcw className="h-3 w-3" />
+                {locale === "id" ? "Reset ke 1 Stat" : "Single Stat"}
+              </button>
+            )}
+          </div>
+
           <div className="grid grid-cols-3 gap-1.5 sm:flex sm:flex-wrap sm:items-center">
             {ALL_CORE_STATS.map((stat) => {
               const meta = STAT_META[stat];
-              const active = primaryStat === stat;
+              const active = selectedStats.includes(stat);
               return (
                 <button
                   key={stat}
                   type="button"
-                  onClick={() => setPrimaryStat(stat)}
+                  aria-pressed={active}
+                  onClick={() => toggleTargetStat(stat)}
                   className={cn(
                     "inline-flex min-h-[38px] min-w-0 items-center justify-center gap-1.5 rounded-lg border px-2 py-1.5 text-[11px] font-semibold leading-tight transition sm:min-h-0 sm:justify-start sm:gap-2 sm:px-3 sm:text-xs",
                     active
@@ -708,81 +783,14 @@ export function OptimizerWorkbench({
                   <span className="hidden truncate sm:inline">
                     {meta.label[locale]}
                   </span>
+                  {active && (
+                    <Check className="h-3 w-3 shrink-0 text-[#e5a93b]" />
+                  )}
                 </button>
               );
             })}
           </div>
-        )}
-
-        {/* HYBRID MODE PRESETS & WEIGHT SLIDERS */}
-        {mode === "hybrid" && (
-          <div className="space-y-3 border-t border-[#1e2330] pt-3">
-            <div className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0">
-              {HYBRID_PRESETS.map((preset) => (
-                <button
-                  key={preset.id}
-                  type="button"
-                  onClick={() => setWeights(preset.weights)}
-                  className="min-w-[172px] shrink-0 rounded-lg border border-[#2a3042] bg-[#181c27] px-3 py-2 text-left transition hover:border-[#e5a93b] active:border-[#e5a93b] sm:min-w-0 sm:py-1.5"
-                >
-                  <p className="text-xs font-semibold text-[#f4f6fa]">
-                    {preset.label[locale]}
-                  </p>
-                  <p className="text-[11px] text-[#8b93a8]">
-                    {preset.desc[locale]}
-                  </p>
-                </button>
-              ))}
-            </div>
-
-            <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-2.5 lg:grid-cols-5">
-              {ALL_CORE_STATS.map((stat) => {
-                const val = weights[stat] ?? 0;
-                const meta = STAT_META[stat];
-                return (
-                  <label
-                    key={stat}
-                    className="rounded-lg border border-[#242938] bg-[#181c27] px-2.5 py-2.5 text-xs sm:px-3 sm:py-2"
-                  >
-                    <div className="flex items-center justify-between gap-1">
-                      <span className="inline-flex min-w-0 items-center gap-1.5 font-medium text-[#d1d5e2]">
-                        <span
-                          className={cn(
-                            "h-1.5 w-1.5 shrink-0 rounded-full",
-                            meta.dotColor
-                          )}
-                        />
-                        <span className="truncate text-[11px] sm:hidden">
-                          {meta.mobileLabel}
-                        </span>
-                        <span className="hidden truncate sm:inline sm:text-xs">
-                          {meta.label[locale]}
-                        </span>
-                      </span>
-                      <span className="shrink-0 font-mono text-[11px] font-bold text-[#f4f6fa] tabular-nums sm:text-xs">
-                        {val}%
-                      </span>
-                    </div>
-                    <input
-                      type="range"
-                      min={0}
-                      max={100}
-                      step={5}
-                      value={val}
-                      onChange={(e) =>
-                        setWeights((prev) => ({
-                          ...prev,
-                          [stat]: Number(e.target.value),
-                        }))
-                      }
-                      className="mt-2.5 w-full accent-[#e5a93b] sm:mt-1.5"
-                    />
-                  </label>
-                );
-              })}
-            </div>
-          </div>
-        )}
+        </div>
 
         {/* THRESHOLD MODE CONSTRAINTS */}
         {mode === "threshold" && (
@@ -1371,7 +1379,8 @@ export function OptimizerWorkbench({
               dataset.panEnchants.find(
                 (e) => e.id === build.loadout.panEnchantId
               )?.name ?? "None";
-            const focusStat = highlightedStats[0] ?? primaryStat;
+            const focusStat = selectedStats[0] ?? primaryStat;
+            const extraTargetStats = selectedStats.slice(1);
             const meta = STAT_META[focusStat];
 
             return (
@@ -1414,9 +1423,49 @@ export function OptimizerWorkbench({
                     />
                     {meta.label[locale]}
                   </div>
-                  <p className="mt-0.5 font-mono text-2xl font-bold tracking-tight text-[#f4f6fa] tabular-nums">
+                  <p
+                    className={cn(
+                      "mt-0.5 font-mono font-bold tracking-tight text-[#f4f6fa] tabular-nums",
+                      extraTargetStats.length > 0 ? "text-xl" : "text-2xl"
+                    )}
+                  >
                     {formatStatNumber(focusStat, build.stats[focusStat].total)}
                   </p>
+
+                  {extraTargetStats.length > 0 && (
+                    <div className="mt-1.5 space-y-1 border-t border-[#242938]/70 pt-1.5">
+                      {extraTargetStats.slice(0, 3).map((stKey) => {
+                        const sMeta = STAT_META[stKey];
+                        return (
+                          <div
+                            key={stKey}
+                            className="flex items-center justify-between gap-2 text-[11px]"
+                          >
+                            <span className="inline-flex min-w-0 items-center gap-1.5 text-[#8b93a8]">
+                              <span
+                                className={cn(
+                                  "h-1.5 w-1.5 shrink-0 rounded-full",
+                                  sMeta.dotColor
+                                )}
+                              />
+                              <span className="truncate">
+                                {sMeta.mobileLabel}
+                              </span>
+                            </span>
+                            <span className="shrink-0 font-mono font-semibold text-[#e5a93b] tabular-nums">
+                              {formatStatNumber(stKey, build.stats[stKey].total)}
+                            </span>
+                          </div>
+                        );
+                      })}
+                      {extraTargetStats.length > 3 && (
+                        <p className="font-mono text-[10px] text-[#7c849b]">
+                          +{extraTargetStats.length - 3}{" "}
+                          {locale === "id" ? "stat lainnya" : "more stats"}
+                        </p>
+                      )}
+                    </div>
+                  )}
 
                   <p className="mt-2 truncate text-xs font-medium text-[#d1d5e2]">
                     {panName}{" "}
@@ -1438,9 +1487,10 @@ export function OptimizerWorkbench({
       {/* MOBILE LIVE STAT SUMMARY STRIP (< lg ONLY — ZERO SCROLL TO SEE STATS)*/}
       {/* =================================================================== */}
       {(() => {
-        const focusStat = highlightedStats[0] ?? primaryStat;
+        const focusStat = selectedStats[0] ?? primaryStat;
         const focusMeta = STAT_META[focusStat];
         const focusLine = activeBuild.stats[focusStat];
+        const isMultiSelected = selectedStats.length > 1;
         const isViewingStats = workspaceTab === "stats";
 
         return (
@@ -1457,17 +1507,45 @@ export function OptimizerWorkbench({
                   )}
                 />
                 <span className="truncate font-medium">
-                  {activeBuild.label} · {focusMeta.label[locale]}
+                  {isMultiSelected
+                    ? `${activeBuild.label} · ${selectedStats.length} ${locale === "id" ? "Target Stat" : "Target Stats"}`
+                    : `${activeBuild.label} · ${focusMeta.label[locale]}`}
                 </span>
               </div>
-              <div className="mt-0.5 flex flex-wrap items-baseline gap-x-2 font-mono tabular-nums">
-                <span className="text-lg font-bold text-[#e5a93b]">
-                  {formatStatNumber(focusStat, focusLine.total)}
-                </span>
-                <span className="text-xs text-[#7c849b]">
-                  ({formatStatNumber(focusStat, focusLine.base)})
-                </span>
-              </div>
+              {isMultiSelected ? (
+                <div className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-0.5 font-mono text-xs tabular-nums">
+                  {selectedStats.slice(0, 3).map((stKey) => {
+                    const sMeta = STAT_META[stKey];
+                    return (
+                      <span
+                        key={stKey}
+                        className="inline-flex items-center gap-1"
+                      >
+                        <span className="text-[10px] text-[#8b93a8]">
+                          {sMeta.mobileLabel}
+                        </span>
+                        <span className="font-bold text-[#e5a93b]">
+                          {formatStatNumber(stKey, activeBuild.stats[stKey].total)}
+                        </span>
+                      </span>
+                    );
+                  })}
+                  {selectedStats.length > 3 && (
+                    <span className="text-[10px] text-[#7c849b]">
+                      +{selectedStats.length - 3}
+                    </span>
+                  )}
+                </div>
+              ) : (
+                <div className="mt-0.5 flex flex-wrap items-baseline gap-x-2 font-mono tabular-nums">
+                  <span className="text-lg font-bold text-[#e5a93b]">
+                    {formatStatNumber(focusStat, focusLine.total)}
+                  </span>
+                  <span className="text-xs text-[#7c849b]">
+                    ({formatStatNumber(focusStat, focusLine.base)})
+                  </span>
+                </div>
+              )}
               <p className="mt-0.5 font-mono text-[11px] text-[#7c849b] tabular-nums">
                 {activeBuild.derived.digsPerPan} digs · ×
                 {activeBuild.derived.sellMultiplier} sell ·{" "}

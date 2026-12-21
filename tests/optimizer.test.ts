@@ -68,7 +68,7 @@ test("Top-5 Optimizer for Max Luck respects unique-only rings (max 1 Ring of the
   const req: OptimizerRequest = {
     mode: "single",
     primaryStat: "luck",
-    weights: {},
+    targetStats: ["luck"],
     thresholds: [],
     ringSlots: 8,
     allowDuplicateRings: true,
@@ -123,7 +123,7 @@ test("Threshold & Auto-Fill modes enforce pinned Pan and minimum Toughness / Siz
   const req: OptimizerRequest = {
     mode: "threshold",
     primaryStat: "luck",
-    weights: {},
+    targetStats: ["luck"],
     thresholds: [{ stat: "size_boost", minValue: 500 }],
     ringSlots: 6,
     allowDuplicateRings: false,
@@ -154,7 +154,7 @@ test("Max Sell Boost optimizer selects Sell-specialized loadout & mutations", ()
   const req: OptimizerRequest = {
     mode: "single",
     primaryStat: "sell_boost",
-    weights: {},
+    targetStats: ["sell_boost"],
     thresholds: [],
     ringSlots: 8,
     allowDuplicateRings: true,
@@ -177,11 +177,11 @@ test("Max Sell Boost optimizer selects Sell-specialized loadout & mutations", ()
   assert.ok(top5[0].stats.sell_boost.total > 1500);
 });
 
-test("Hybrid Multi-Stat Top-5 solves in under 50ms for lag-free slider interaction", () => {
-  const req: OptimizerRequest = {
-    mode: "hybrid",
+test("Stat Max multi-select (multiple stats without percentages) solves in under 50ms and optimizes all selected stats", () => {
+  const pureLuckReq: OptimizerRequest = {
+    mode: "single",
     primaryStat: "luck",
-    weights: { size_boost: 45, luck: 35, modifier_boost: 20 },
+    targetStats: ["luck"],
     thresholds: [],
     ringSlots: 8,
     allowDuplicateRings: true,
@@ -197,28 +197,41 @@ test("Hybrid Multi-Stat Top-5 solves in under 50ms for lag-free slider interacti
     buffs: DEFAULT_BUFF_CONFIG,
   };
 
-  // Warmup JIT
-  generateTop5Builds(req, dataset);
+  const multiReq: OptimizerRequest = {
+    ...pureLuckReq,
+    primaryStat: "size_boost",
+    targetStats: ["size_boost", "luck", "modifier_boost"],
+  };
 
   // Warmup JIT once for deterministic timing
-  generateTop5Builds(req, dataset);
+  const pureLuckBest = generateTop5Builds(pureLuckReq, dataset)[0];
+  generateTop5Builds(multiReq, dataset);
 
   const t0 = performance.now();
-  const top5 = generateTop5Builds(req, dataset);
+  const top5 = generateTop5Builds(multiReq, dataset);
   const ms = performance.now() - t0;
 
   console.log(
-    `[Bench] Top-5 Hybrid Multi-Stat solved in ${ms.toFixed(2)}ms | #1 Pan: ${top5[0].loadout.panId} + ${top5[0].loadout.panEnchantId}`
+    `[Bench] Top-5 Stat Max (3 stats) solved in ${ms.toFixed(2)}ms | #1 Pan: ${top5[0].loadout.panId} | Size: ${top5[0].stats.size_boost.total.toFixed(0)}%, Luck: ${top5[0].stats.luck.total.toFixed(0)}, Mod: ${top5[0].stats.modifier_boost.total.toFixed(0)}%`
   );
   assert.equal(top5.length, 5);
-  assert.ok(ms < 50, `Expected Hybrid solve <50ms, got ${ms.toFixed(2)}ms`);
+  assert.ok(ms < 50, `Expected Multi-Stat Max solve <50ms, got ${ms.toFixed(2)}ms`);
+  // Selecting Size Boost + Luck + Modifier Boost must meaningfully lift Size & Mod over pure Luck
+  assert.ok(
+    top5[0].stats.size_boost.total > pureLuckBest.stats.size_boost.total,
+    "Expected multi-stat build to raise Size Boost above pure-Luck build"
+  );
+  assert.ok(
+    top5[0].stats.modifier_boost.total > pureLuckBest.stats.modifier_boost.total,
+    "Expected multi-stat build to raise Modifier Boost above pure-Luck build"
+  );
 });
 
 test("Area Progression: Stage 1 (Rubble Creek) recommends starter-only gear and enforces locked systems", () => {
   const req: OptimizerRequest = {
     mode: "single",
     primaryStat: "luck",
-    weights: {},
+    targetStats: ["luck"],
     thresholds: [],
     ringSlots: 4,
     allowDuplicateRings: true,
@@ -270,7 +283,7 @@ test("Area Progression: Stage 4 (Caldera Park) unlocks enchants & mid-game gear,
   const base: Omit<OptimizerRequest, "unlockedAreas"> = {
     mode: "single",
     primaryStat: "luck",
-    weights: {},
+    targetStats: ["luck"],
     thresholds: [],
     ringSlots: 6,
     allowDuplicateRings: true,

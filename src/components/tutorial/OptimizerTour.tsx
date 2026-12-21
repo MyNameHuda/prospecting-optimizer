@@ -33,12 +33,12 @@ const TOUR_STEPS: TourStepDef[] = [
       id: "1. Pilih Mode, Profil Buff & Stat Target",
     },
     body: {
-      en: "Choose how you want to optimize: Single Stat Max, Multi-Stat Hybrid (weighted sliders), Threshold Goal (minimum requirements), or Lock & Auto-Fill. Then choose Gear Only, Standard (+Museum), or Full Buffed.",
-      id: "Pilih 1 dari 4 mode: Max 1 Stat, Hybrid Multi-Stat (slider bobot), Target Ambang Batas (syarat minimal), atau Kunci & Auto-Fill. Lalu pilih profil Gear Saja, Standar (+Museum), atau Full Buffed.",
+      en: "Choose from 3 modes: Stat Max (click 1 or multiple stats to maximize them equally — no percentages needed), Threshold Goal (minimum requirements), or Lock & Auto-Fill. Then choose Gear Only, Standard (+Museum), or Full Buffed.",
+      id: "Pilih 1 dari 3 mode: Stat Max (klik 1 atau beberapa stat sekaligus tanpa perlu mengatur persentase), Target Ambang Batas (syarat minimal), atau Kunci & Auto-Fill. Lalu pilih profil Gear Saja, Standar (+Museum), atau Full Buffed.",
     },
     tip: {
-      en: "Use Multi-Stat Hybrid with Quick Presets (like Exotic Hunter) for balanced real gameplay builds.",
-      id: "Gunakan Hybrid Multi-Stat dengan Preset Cepat (seperti Exotic Hunter) untuk build farming harian yang seimbang.",
+      en: "In Stat Max, simply tap multiple stats (e.g. Luck + Capacity + Dig Strength) to build balanced farming loadouts instantly.",
+      id: "Di Stat Max, cukup klik beberapa stat sekaligus (misal Luck + Capacity + Dig Strength) untuk langsung meracik build farming seimbang.",
     },
   },
   {

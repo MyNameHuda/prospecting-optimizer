@@ -18,14 +18,11 @@
     "heroDesc": "Auto-solve optimal combinations of Pans, Shovels, Enchants, up to 8 Rings, Necklace, Charm, Equipment Mutations, 18 Museum Pedestals, 5 Runes, Trinkets, and Buffs — matching in-game Settings → Stats line for line.",
     "modeLabel": "Optimization Mode",
     "modes": {
-      "single": "Single Stat Max",
-      "hybrid": "Multi-Stat Hybrid",
+      "single": "Stat Max",
       "threshold": "Threshold Goal",
       "autofill": "Lock & Auto-Fill"
     },
-    "targetStat": "Target Stat to Maximize",
-    "hybridPresets": "Quick Farming Presets",
-    "hybridWeights": "Custom Stat Priority Weights",
+    "targetStat": "Target Stats (Select 1 or more)",
     "thresholdsTitle": "Minimum Stat Constraints",
     "addThreshold": "Add Constraint",
     "constraintsTitle": "Gear Rules & Constraints",

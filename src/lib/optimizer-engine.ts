@@ -41,7 +41,7 @@ import {
  * Pre-computes compact numeric Float64Arrays for Pan+Enchant, Shovel+Enchant,
  * Equipment+Mutation, and Static Buff Pools so every candidate evaluation is
  * pure O(1) arithmetic (~0.0005ms) with ZERO object allocations per trial.
- * Full Top-5 solves complete in < 15ms across Single, Hybrid, Threshold & Auto-Fill!
+ * Full Top-5 solves complete in < 15ms across Stat Max (1 or multi-stat), Threshold & Auto-Fill!
  */
 
 const STAT_REFERENCE_SCALE = new Float64Array([
@@ -66,21 +66,29 @@ const RARITY_LIST: RarityTier[] = [
   "exotic",
 ];
 
-function getNormalizedWeightsVec(req: OptimizerRequest): Float64Array {
-  const vec = new Float64Array(9);
-  if (req.mode === "hybrid") {
-    let sum = 0;
-    for (let i = 0; i < 9; i++) {
-      const w = Math.max(0, req.weights[ALL_CORE_STATS[i]] ?? 0);
-      vec[i] = w;
-      sum += w;
-    }
-    if (sum > 0) {
-      for (let i = 0; i < 9; i++) vec[i] /= sum;
-      return vec;
+export function getActiveTargetStats(req: OptimizerRequest): CoreStatKey[] {
+  const raw =
+    req.targetStats && req.targetStats.length > 0
+      ? req.targetStats
+      : [req.primaryStat];
+  const seen = new Set<CoreStatKey>();
+  const out: CoreStatKey[] = [];
+  for (const s of raw) {
+    if (s in CORE_STAT_INDEX && !seen.has(s)) {
+      seen.add(s);
+      out.push(s);
     }
   }
-  vec[CORE_STAT_INDEX[req.primaryStat]] = 1;
+  return out.length > 0 ? out : [req.primaryStat];
+}
+
+function getNormalizedWeightsVec(req: OptimizerRequest): Float64Array {
+  const vec = new Float64Array(9);
+  const active = getActiveTargetStats(req);
+  const equalWeight = 1 / active.length;
+  for (let i = 0; i < active.length; i++) {
+    vec[CORE_STAT_INDEX[active[i]]] = equalWeight;
+  }
   return vec;
 }
 
@@ -340,6 +348,8 @@ function solveFastCombination(
       : baseReq.buffs,
   };
 
+  const activeTargetStats = getActiveTargetStats(req);
+  const isMultiStat = activeTargetStats.length > 1;
   const weightsVec = getNormalizedWeightsVec(req);
   if (opts.balancedBonus) {
     for (let i = 0; i < 9; i++) weightsVec[i] *= 0.72;
@@ -373,23 +383,29 @@ function solveFastCombination(
       : [...usablePans]
           .sort((a, b) => {
             const rel = (p: PanData) => {
-              const pIdx = CORE_STAT_INDEX[req.primaryStat];
-              const direct =
-                pIdx === 0
-                  ? p.luck
-                  : pIdx === 1
-                    ? p.capacity
-                    : pIdx === 4
-                      ? p.shake_strength
-                      : pIdx === 5
-                        ? p.shake_speed
-                        : 0;
-              return (
-                direct +
-                (p.passiveStats[req.primaryStat] ?? 0) * 50 +
-                (p.passiveBoosts[req.primaryStat] ?? 0) * 5000 +
-                p.luck * 0.01
-              );
+              let score = p.luck * 0.0001;
+              for (let k = 0; k < activeTargetStats.length; k++) {
+                const statKey = activeTargetStats[k];
+                const pIdx = CORE_STAT_INDEX[statKey];
+                const direct =
+                  pIdx === 0
+                    ? p.luck
+                    : pIdx === 1
+                      ? p.capacity
+                      : pIdx === 4
+                        ? p.shake_strength
+                        : pIdx === 5
+                          ? p.shake_speed
+                          : 0;
+                const passiveStat = p.passiveStats[statKey] ?? 0;
+                const passiveBoost = p.passiveBoosts[statKey] ?? 0;
+                score +=
+                  (direct / STAT_REFERENCE_SCALE[pIdx] +
+                    (passiveStat * 50) / STAT_REFERENCE_SCALE[pIdx] +
+                    passiveBoost * 2.5) *
+                  1000;
+              }
+              return score;
             };
             return rel(b) - rel(a);
           })
@@ -530,7 +546,7 @@ function solveFastCombination(
           bestV = v;
         }
       }
-      if (req.thresholds.length > 0 || req.mode === "hybrid") {
+      if (req.thresholds.length > 0 || isMultiStat) {
         // Keep best + up to 2 distinct mutations
         if (bestV) variants.push(bestV);
         for (const v of itemVariants) {
@@ -554,6 +570,13 @@ function solveFastCombination(
     };
     const sorted = [...variants].sort((a, b) => scoreV(b) - scoreV(a));
     for (const v of sorted.slice(0, topLimit)) keepIds.add(v.item.id);
+    if (isMultiStat) {
+      for (const sKey of activeTargetStats) {
+        const sIdx = CORE_STAT_INDEX[sKey];
+        const byStat = [...variants].sort((a, b) => b.stats[sIdx] - a.stats[sIdx]);
+        for (const v of byStat.slice(0, 3)) keepIds.add(v.item.id);
+      }
+    }
     for (const th of req.thresholds) {
       if (th.stat === "toughness") continue;
       const thStat = th.stat;
@@ -712,8 +735,7 @@ function solveFastCombination(
   // O(1) ZERO-ALLOCATION SCORING FUNCTION (runs in ~500 nanoseconds!)
   // =========================================================================
   const totalsBuf = new Float64Array(9);
-  const primaryIdx = CORE_STAT_INDEX[req.primaryStat];
-  const isHybrid = req.mode === "hybrid";
+  const primaryIdx = CORE_STAT_INDEX[activeTargetStats[0]];
   const hasThresholds = req.thresholds.length > 0;
   const maxBudget = req.maxBudgetCash;
   const minTough = req.minToughness;
@@ -793,7 +815,7 @@ function solveFastCombination(
     }
 
     let score = 0;
-    if (isHybrid || opts.balancedBonus) {
+    if (isMultiStat || opts.balancedBonus) {
       for (let i = 0; i < 9; i++) {
         if (weightsVec[i] > 0) {
           score += weightsVec[i] * (totalsBuf[i] / STAT_REFERENCE_SCALE[i]) * 1000;
@@ -883,7 +905,7 @@ function solveFastCombination(
 
   let bestScore = scoreState(curPan, curShv, curTrinket, curNeck, curCharm, curRings);
 
-  const passes = hasThresholds ? 2 : 1;
+  const passes = hasThresholds || isMultiStat ? 2 : 1;
   for (let pass = 0; pass < passes; pass++) {
     // Pan + Pan Enchant
     for (let i = 0; i < panPairs.length; i++) {
@@ -1166,61 +1188,3 @@ export function generateTop5Builds(
 
   return results.slice(0, 5);
 }
-
-export const HYBRID_PRESETS: {
-  id: string;
-  label: { en: string; id: string };
-  desc: { en: string; id: string };
-  weights: Partial<Record<CoreStatKey, number>>;
-}[] = [
-  {
-    id: "exotic-hunt",
-    label: { en: "Exotic Hunting", id: "Berburu Exotic" },
-    desc: {
-      en: "70% Luck · 20% Capacity · 10% Dig Strength",
-      id: "70% Luck · 20% Capacity · 10% Dig Strength",
-    },
-    weights: { luck: 70, capacity: 20, dig_strength: 10 },
-  },
-  {
-    id: "museum-trophy",
-    label: { en: "Museum Trophy & Weight", id: "Trophy & Berat Museum" },
-    desc: {
-      en: "45% Size Boost · 35% Luck · 20% Modifier Boost",
-      id: "45% Size Boost · 35% Luck · 20% Modifier Boost",
-    },
-    weights: { size_boost: 45, luck: 35, modifier_boost: 20 },
-  },
-  {
-    id: "cash-sell",
-    label: { en: "Max Sell Swap Build", id: "Build Jual Maksimal" },
-    desc: {
-      en: "100% Sell Boost (swap before selling!)",
-      id: "100% Sell Boost (pakai saat menjual!)",
-    },
-    weights: { sell_boost: 100 },
-  },
-  {
-    id: "modifier-hunter",
-    label: { en: "Perfect / Mythic Mod Hunter", id: "Pemburu Modifier Perfect" },
-    desc: {
-      en: "55% Modifier Boost · 30% Luck · 15% Size Boost",
-      id: "55% Modifier Boost · 30% Luck · 15% Size Boost",
-    },
-    weights: { modifier_boost: 55, luck: 30, size_boost: 15 },
-  },
-  {
-    id: "speed-panning",
-    label: { en: "Turbo Dig & Pan", id: "Turbo Gali & Dulang" },
-    desc: {
-      en: "35% Dig Strength · 35% Shake Strength · 15% Dig Speed · 15% Shake Speed",
-      id: "35% Dig Str · 35% Shake Str · 15% Dig Spd · 15% Shake Spd",
-    },
-    weights: {
-      dig_strength: 35,
-      shake_strength: 35,
-      dig_speed: 15,
-      shake_speed: 15,
-    },
-  },
-];
