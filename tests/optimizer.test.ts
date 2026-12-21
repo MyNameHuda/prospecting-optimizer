@@ -8,6 +8,7 @@ import {
   evaluateLoadout,
 } from "../src/lib/stat-engine.ts";
 import { generateTop5Builds } from "../src/lib/optimizer-engine.ts";
+import { getAreasUpToStage } from "../src/lib/areas.ts";
 import type { MirahezeDataset, OptimizerRequest } from "../src/types/optimizer.ts";
 
 const dataset: MirahezeDataset = JSON.parse(
@@ -82,6 +83,9 @@ test("Top-5 Optimizer for Max Luck respects unique-only rings (max 1 Ring of the
     pinned: {},
     buffs: DEFAULT_BUFF_CONFIG,
   };
+
+  // Warmup JIT once for deterministic timing
+  generateTop5Builds(req, dataset);
 
   const t0 = performance.now();
   const top5 = generateTop5Builds(req, dataset);
@@ -196,6 +200,9 @@ test("Hybrid Multi-Stat Top-5 solves in under 50ms for lag-free slider interacti
   // Warmup JIT
   generateTop5Builds(req, dataset);
 
+  // Warmup JIT once for deterministic timing
+  generateTop5Builds(req, dataset);
+
   const t0 = performance.now();
   const top5 = generateTop5Builds(req, dataset);
   const ms = performance.now() - t0;
@@ -205,4 +212,101 @@ test("Hybrid Multi-Stat Top-5 solves in under 50ms for lag-free slider interacti
   );
   assert.equal(top5.length, 5);
   assert.ok(ms < 50, `Expected Hybrid solve <50ms, got ${ms.toFixed(2)}ms`);
+});
+
+test("Area Progression: Stage 1 (Rubble Creek) recommends starter-only gear and enforces locked systems", () => {
+  const req: OptimizerRequest = {
+    mode: "single",
+    primaryStat: "luck",
+    weights: {},
+    thresholds: [],
+    ringSlots: 4,
+    allowDuplicateRings: true,
+    qualityTier: "max6",
+    includeMutations: true,
+    allowedMutationIds: [],
+    includeLimited: false,
+    maxBudgetCash: null,
+    minToughness: 1,
+    ownedOnlyMode: false,
+    ownedItemIds: [],
+    unlockedAreas: getAreasUpToStage(1),
+    enforceAreaSystems: true,
+    pinned: {},
+    buffs: DEFAULT_BUFF_CONFIG,
+  };
+
+  const top5 = generateTop5Builds(req, dataset);
+  assert.ok(top5.length >= 3, `Expected multiple starter options, got ${top5.length}`);
+
+  const best = top5[0];
+  const allowedPans = new Set(["rusty-pan", "plastic-pan", "metal-pan", "silver-pan"]);
+  const allowedShovels = new Set([
+    "rusty-shovel",
+    "iron-shovel",
+    "steel-shovel",
+    "silver-shovel",
+    "reinforced-shovel",
+  ]);
+  assert.ok(
+    allowedPans.has(best.loadout.panId),
+    `Expected Rubble Creek Pan, got ${best.loadout.panId}`
+  );
+  assert.ok(
+    allowedShovels.has(best.loadout.shovelId),
+    `Expected Rubble Creek Shovel, got ${best.loadout.shovelId}`
+  );
+  assert.equal(best.loadout.panEnchantId, null, "Pan enchants should be locked before Fortune River");
+  assert.equal(best.loadout.shovelEnchantId, null, "Shovel enchants should be locked before Crystal Caverns");
+  assert.equal(best.loadout.qualityTier, "max5", "6★ Forge should cap to 5★ before Magma Furnace");
+  for (const r of best.loadout.rings) {
+    assert.equal(r.mutationId, "none", "Mutations should be locked before Frozen Peak");
+  }
+  // Verify tie-breaker picks Reinforced Shovel (T3) rather than Rusty Shovel (T1)
+  assert.equal(best.loadout.shovelId, "reinforced-shovel");
+});
+
+test("Area Progression: Stage 4 (Caldera Park) unlocks enchants & mid-game gear, Stage 6 (Frozen Peak) unlocks 6★ & mutations", () => {
+  const base: Omit<OptimizerRequest, "unlockedAreas"> = {
+    mode: "single",
+    primaryStat: "luck",
+    weights: {},
+    thresholds: [],
+    ringSlots: 6,
+    allowDuplicateRings: true,
+    qualityTier: "max6",
+    includeMutations: true,
+    allowedMutationIds: [],
+    includeLimited: false,
+    maxBudgetCash: null,
+    minToughness: 1,
+    ownedOnlyMode: false,
+    ownedItemIds: [],
+    enforceAreaSystems: true,
+    pinned: {},
+    buffs: DEFAULT_BUFF_CONFIG,
+  };
+
+  const stage4 = generateTop5Builds(
+    { ...base, unlockedAreas: getAreasUpToStage(4) },
+    dataset
+  )[0];
+  assert.ok(stage4.loadout.panEnchantId !== null, "Stage 4 should unlock Pan Enchants");
+  assert.equal(stage4.loadout.qualityTier, "max5", "Stage 4 should still cap 6★ to 5★");
+  assert.equal(stage4.loadout.rings[0]?.mutationId, "none", "Stage 4 should not have Frozen Peak mutations");
+
+  const stage6 = generateTop5Builds(
+    { ...base, unlockedAreas: getAreasUpToStage(6) },
+    dataset
+  )[0];
+  assert.equal(stage6.loadout.qualityTier, "max6", "Stage 6 should unlock 6★ Magma Forge");
+  assert.notEqual(
+    stage6.loadout.rings[0]?.mutationId,
+    "none",
+    "Stage 6 (Frozen Peak) should unlock Equipment Mutations"
+  );
+  assert.ok(
+    stage6.stats.luck.total > stage4.stats.luck.total * 2,
+    "Stage 6 with 6★ + Mutations should significantly outscale Stage 4"
+  );
 });

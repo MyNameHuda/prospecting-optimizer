@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-20T13:20:07.556Z",
+  "syncedAt": "2026-12-21T07:01:49.318Z",
   "sourceUrl": "https://prospecting.miraheze.org",
-  "pagesCount": 12,
+  "pagesCount": 14,
   "pans": [
     {
       "id": "rusty-pan",
@@ -19,7 +19,8 @@
       "passiveBoosts": {},
       "location": "Given to the player upon joining.",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Rusty_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Rusty_Pan",
+      "areaIds": []
     },
     {
       "id": "plastic-pan",
@@ -37,7 +38,10 @@
       "passiveBoosts": {},
       "location": "Rubble Creek",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Plastic_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Plastic_Pan",
+      "areaIds": [
+        "rubble-creek"
+      ]
     },
     {
       "id": "metal-pan",
@@ -55,7 +59,10 @@
       "passiveBoosts": {},
       "location": "Rubble Creek",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Metal_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Metal_Pan",
+      "areaIds": [
+        "rubble-creek"
+      ]
     },
     {
       "id": "silver-pan",
@@ -73,7 +80,10 @@
       "passiveBoosts": {},
       "location": "Rubble Creek",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Silver_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Silver_Pan",
+      "areaIds": [
+        "rubble-creek"
+      ]
     },
     {
       "id": "golden-pan",
@@ -91,7 +101,10 @@
       "passiveBoosts": {},
       "location": "Fortune River",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Golden_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Golden_Pan",
+      "areaIds": [
+        "fortune-river"
+      ]
     },
     {
       "id": "magnetic-pan",
@@ -111,7 +124,10 @@
       "passiveBoosts": {},
       "location": "Fortune River",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Magnetic_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Magnetic_Pan",
+      "areaIds": [
+        "fortune-river"
+      ]
     },
     {
       "id": "meteoric-pan",
@@ -131,7 +147,10 @@
       "passiveBoosts": {},
       "location": "Fortune River",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Meteoric_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Meteoric_Pan",
+      "areaIds": [
+        "fortune-river"
+      ]
     },
     {
       "id": "diamond-pan",
@@ -152,7 +171,10 @@
       "passiveBoosts": {},
       "location": "Fortune River",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Diamond_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Diamond_Pan",
+      "areaIds": [
+        "fortune-river"
+      ]
     },
     {
       "id": "aurora-pan",
@@ -172,7 +194,10 @@
       "passiveBoosts": {},
       "location": "Crystal Cavern River",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Aurora_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Aurora_Pan",
+      "areaIds": [
+        "crystal-caverns"
+      ]
     },
     {
       "id": "obsidian-pan",
@@ -192,7 +217,10 @@
       "passiveBoosts": {},
       "location": "Caldera Park",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Obsidian_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Obsidian_Pan",
+      "areaIds": [
+        "caldera-park"
+      ]
     },
     {
       "id": "worldshaker",
@@ -212,7 +240,10 @@
       "passiveBoosts": {},
       "location": "Waterfall Temple",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Worldshaker"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Worldshaker",
+      "areaIds": [
+        "caldera-park"
+      ]
     },
     {
       "id": "dragonflame-pan",
@@ -232,7 +263,10 @@
       "passiveBoosts": {},
       "location": "The Magma Furnace",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Dragonflame_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Dragonflame_Pan",
+      "areaIds": [
+        "magma-furnace"
+      ]
     },
     {
       "id": "fossilized-pan",
@@ -252,7 +286,10 @@
       "passiveBoosts": {},
       "location": "Ancient Ruins",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Fossilized_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Fossilized_Pan",
+      "areaIds": [
+        "caldera-park"
+      ]
     },
     {
       "id": "frostbite-pan",
@@ -272,7 +309,10 @@
       "passiveBoosts": {},
       "location": "Frozen Peak",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Frostbite_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Frostbite_Pan",
+      "areaIds": [
+        "snowy-mountains"
+      ]
     },
     {
       "id": "lifetouched-pan",
@@ -292,7 +332,10 @@
       "passiveBoosts": {},
       "location": "Deeproot Spring",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Lifetouched_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Lifetouched_Pan",
+      "areaIds": [
+        "overgrown-caves"
+      ]
     },
     {
       "id": "abyssal-pan",
@@ -312,7 +355,10 @@
       "passiveBoosts": {},
       "location": "Abyssal Depth",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Abyssal_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Abyssal_Pan",
+      "areaIds": [
+        "overgrown-caves"
+      ]
     },
     {
       "id": "blightflow-pan",
@@ -332,7 +378,10 @@
       "passiveBoosts": {},
       "location": "Fungal Marsh",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Blightflow_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Blightflow_Pan",
+      "areaIds": [
+        "swamp-marsh"
+      ]
     },
     {
       "id": "nebula-pan",
@@ -356,7 +405,10 @@
       "totemResonancePct": 25,
       "location": "Starfall River",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Nebula_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Nebula_Pan",
+      "areaIds": [
+        "meteor-valley"
+      ]
     },
     {
       "id": "pharaohs-pan",
@@ -378,7 +430,10 @@
       "passiveBoosts": {},
       "location": "Lifespring Oasis",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Pharaoh's_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Pharaoh's_Pan",
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "galactic-pan",
@@ -398,7 +453,10 @@
       "passiveBoosts": {},
       "location": "The Void",
       "isLimited": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Galactic_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Galactic_Pan",
+      "areaIds": [
+        "the-void"
+      ]
     },
     {
       "id": "pumpkin-pan",
@@ -416,7 +474,8 @@
       "passiveBoosts": {},
       "location": "Haunted Creek",
       "isLimited": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Pumpkin_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Pumpkin_Pan",
+      "areaIds": []
     },
     {
       "id": "gingerbread-pan",
@@ -434,7 +493,8 @@
       "passiveBoosts": {},
       "location": "North Pole",
       "isLimited": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Gingerbread_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Gingerbread_Pan",
+      "areaIds": []
     },
     {
       "id": "rose-pan",
@@ -452,7 +512,8 @@
       "passiveBoosts": {},
       "location": "Fortune River",
       "isLimited": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Rose_Pan"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Rose_Pan",
+      "areaIds": []
     }
   ],
   "shovels": [
@@ -469,7 +530,8 @@
       "passiveBoosts": {},
       "location": "Given to the player upon joining.",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Rusty_Shovel"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Rusty_Shovel",
+      "areaIds": []
     },
     {
       "id": "iron-shovel",
@@ -484,7 +546,10 @@
       "passiveBoosts": {},
       "location": "Rubble Creek Sands",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Iron_Shovel"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Iron_Shovel",
+      "areaIds": [
+        "rubble-creek"
+      ]
     },
     {
       "id": "steel-shovel",
@@ -499,7 +564,10 @@
       "passiveBoosts": {},
       "location": "Rubble Creek Sands",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Steel_Shovel"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Steel_Shovel",
+      "areaIds": [
+        "rubble-creek"
+      ]
     },
     {
       "id": "silver-shovel",
@@ -514,7 +582,10 @@
       "passiveBoosts": {},
       "location": "Rubble Creek Sands",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Silver_Shovel"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Silver_Shovel",
+      "areaIds": [
+        "rubble-creek"
+      ]
     },
     {
       "id": "reinforced-shovel",
@@ -529,7 +600,10 @@
       "passiveBoosts": {},
       "location": "Rubble Creek Sands",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Reinforced_Shovel"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Reinforced_Shovel",
+      "areaIds": [
+        "rubble-creek"
+      ]
     },
     {
       "id": "the-excavator",
@@ -544,7 +618,10 @@
       "passiveBoosts": {},
       "location": "Fortune River",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/The_Excavator"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/The_Excavator",
+      "areaIds": [
+        "fortune-river"
+      ]
     },
     {
       "id": "golden-shovel",
@@ -559,7 +636,10 @@
       "passiveBoosts": {},
       "location": "Fortune River",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Golden_Shovel"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Golden_Shovel",
+      "areaIds": [
+        "fortune-river"
+      ]
     },
     {
       "id": "meteoric-shovel",
@@ -574,7 +654,10 @@
       "passiveBoosts": {},
       "location": "Fortune River",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Meteoric_Shovel"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Meteoric_Shovel",
+      "areaIds": [
+        "fortune-river"
+      ]
     },
     {
       "id": "diamond-shovel",
@@ -589,7 +672,10 @@
       "passiveBoosts": {},
       "location": "Fortune River",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Diamond_Shovel"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Diamond_Shovel",
+      "areaIds": [
+        "fortune-river"
+      ]
     },
     {
       "id": "divine-shovel",
@@ -604,7 +690,10 @@
       "passiveBoosts": {},
       "location": "Crystal Cavern River",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Divine_Shovel"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Divine_Shovel",
+      "areaIds": [
+        "crystal-caverns"
+      ]
     },
     {
       "id": "obsidian-shovel",
@@ -619,7 +708,10 @@
       "passiveBoosts": {},
       "location": "Caldera Park",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Obsidian_Shovel"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Obsidian_Shovel",
+      "areaIds": [
+        "caldera-park"
+      ]
     },
     {
       "id": "earthbreaker",
@@ -634,7 +726,10 @@
       "passiveBoosts": {},
       "location": "Waterfall Temple",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Earthbreaker"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Earthbreaker",
+      "areaIds": [
+        "caldera-park"
+      ]
     },
     {
       "id": "dragonflame-shovel",
@@ -649,7 +744,10 @@
       "passiveBoosts": {},
       "location": "Magma Furnace",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Dragonflame_Shovel"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Dragonflame_Shovel",
+      "areaIds": [
+        "magma-furnace"
+      ]
     },
     {
       "id": "fossilized-shovel",
@@ -664,7 +762,10 @@
       "passiveBoosts": {},
       "location": "Ancient Ruins",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Fossilized_Shovel"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Fossilized_Shovel",
+      "areaIds": [
+        "caldera-park"
+      ]
     },
     {
       "id": "icebreaker",
@@ -679,7 +780,10 @@
       "passiveBoosts": {},
       "location": "Frozen Peak",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Icebreaker"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Icebreaker",
+      "areaIds": [
+        "snowy-mountains"
+      ]
     },
     {
       "id": "lifetouched-shovel",
@@ -694,7 +798,10 @@
       "passiveBoosts": {},
       "location": "Deeproot Spring",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Lifetouched_Shovel"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Lifetouched_Shovel",
+      "areaIds": [
+        "overgrown-caves"
+      ]
     },
     {
       "id": "abyssal-shovel",
@@ -709,7 +816,10 @@
       "passiveBoosts": {},
       "location": "Abyssal Depth",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Abyssal_Shovel"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Abyssal_Shovel",
+      "areaIds": [
+        "overgrown-caves"
+      ]
     },
     {
       "id": "venomspade-shovel",
@@ -724,7 +834,10 @@
       "passiveBoosts": {},
       "location": "Fungal Marsh",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Venomspade_Shovel"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Venomspade_Shovel",
+      "areaIds": [
+        "swamp-marsh"
+      ]
     },
     {
       "id": "starcrusher",
@@ -742,7 +855,10 @@
       "totemResonancePct": 25,
       "location": "Starfall River",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Starcrusher"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Starcrusher",
+      "areaIds": [
+        "meteor-valley"
+      ]
     },
     {
       "id": "pharaohs-shovel",
@@ -757,7 +873,10 @@
       "passiveBoosts": {},
       "location": "Lifespring Oasis",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Pharaoh's_Shovel"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Pharaoh's_Shovel",
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "galactic-shovel",
@@ -772,7 +891,10 @@
       "passiveBoosts": {},
       "location": "The Void",
       "isLimited": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Galactic_Shovel"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Galactic_Shovel",
+      "areaIds": [
+        "the-void"
+      ]
     },
     {
       "id": "pumpkin-shovel",
@@ -787,7 +909,8 @@
       "passiveBoosts": {},
       "location": "Haunted Creek",
       "isLimited": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Pumpkin_Shovel"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Pumpkin_Shovel",
+      "areaIds": []
     },
     {
       "id": "candy-cane-shovel",
@@ -802,7 +925,8 @@
       "passiveBoosts": {},
       "location": "North Pole",
       "isLimited": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Candy_Cane_Shovel"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Candy_Cane_Shovel",
+      "areaIds": []
     },
     {
       "id": "cupids-arrow",
@@ -817,7 +941,8 @@
       "passiveBoosts": {},
       "location": "Fortune River",
       "isLimited": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Cupid's_Arrow"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Cupid's_Arrow",
+      "areaIds": []
     }
   ],
   "equipment": [
@@ -844,7 +969,21 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "rubble-creek",
+          "fortune-river",
+          "crystal-caverns",
+          "caldera-park",
+          "magma-furnace",
+          "overgrown-caves",
+          "swamp-marsh",
+          "meteor-valley",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "rubble-creek"
     },
     {
       "id": "garden-glove",
@@ -883,7 +1022,31 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "rubble-creek",
+          "fortune-river",
+          "snowy-mountains",
+          "swamp-marsh"
+        ],
+        [
+          "rubble-creek",
+          "meteor-valley"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "crystal-caverns",
+          "caldera-park",
+          "magma-furnace",
+          "overgrown-caves",
+          "swamp-marsh",
+          "meteor-valley",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "rubble-creek"
     },
     {
       "id": "amethyst-pendant",
@@ -915,7 +1078,20 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "rubble-creek",
+          "crystal-caverns",
+          "sunscorched-desert"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "rubble-creek"
     },
     {
       "id": "titanium-ring",
@@ -940,7 +1116,16 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "rubble-creek",
+          "fortune-river",
+          "snowy-mountains",
+          "swamp-marsh"
+        ]
+      ],
+      "minAreaId": "rubble-creek"
     },
     {
       "id": "smoke-ring",
@@ -972,7 +1157,17 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "fortune-river",
+          "crystal-caverns",
+          "overgrown-caves",
+          "swamp-marsh",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "fortune-river"
     },
     {
       "id": "pearl-necklace",
@@ -1004,7 +1199,14 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "fortune-river",
+          "caldera-park"
+        ]
+      ],
+      "minAreaId": "fortune-river"
     },
     {
       "id": "jade-armband",
@@ -1043,7 +1245,15 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "fortune-river",
+          "snowy-mountains",
+          "meteor-valley"
+        ]
+      ],
+      "minAreaId": "fortune-river"
     },
     {
       "id": "topaz-necklace",
@@ -1082,7 +1292,24 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "rubble-creek",
+          "fortune-river",
+          "snowy-mountains",
+          "swamp-marsh"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "caldera-park",
+          "magma-furnace",
+          "swamp-marsh",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "rubble-creek"
     },
     {
       "id": "ruby-ring",
@@ -1114,7 +1341,20 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "rubble-creek",
+          "fortune-river",
+          "sunscorched-desert"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "rubble-creek"
     },
     {
       "id": "lapis-armband",
@@ -1160,7 +1400,28 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "rubble-creek",
+          "fortune-river",
+          "snowy-mountains",
+          "meteor-valley",
+          "sunscorched-desert"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "crystal-caverns",
+          "caldera-park",
+          "magma-furnace",
+          "overgrown-caves",
+          "swamp-marsh",
+          "meteor-valley",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "rubble-creek"
     },
     {
       "id": "speed-coil",
@@ -1192,7 +1453,27 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "rubble-creek",
+          "fortune-river",
+          "caldera-park",
+          "meteor-valley"
+        ],
+        [
+          "fortune-river",
+          "crystal-caverns",
+          "overgrown-caves"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "snowy-mountains",
+          "swamp-marsh"
+        ]
+      ],
+      "minAreaId": "fortune-river"
     },
     {
       "id": "meteor-ring",
@@ -1231,7 +1512,16 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "rubble-creek",
+          "fortune-river",
+          "caldera-park",
+          "meteor-valley"
+        ]
+      ],
+      "minAreaId": "rubble-creek"
     },
     {
       "id": "opal-amulet",
@@ -1270,7 +1560,22 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "fortune-river",
+          "snowy-mountains",
+          "meteor-valley"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "caldera-park",
+          "magma-furnace",
+          "meteor-valley"
+        ]
+      ],
+      "minAreaId": "fortune-river"
     },
     {
       "id": "moon-ring",
@@ -1309,7 +1614,20 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "fortune-river",
+          "meteor-valley"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "snowy-mountains",
+          "meteor-valley"
+        ]
+      ],
+      "minAreaId": "fortune-river"
     },
     {
       "id": "gravity-coil",
@@ -1341,7 +1659,28 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "fortune-river",
+          "meteor-valley"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "overgrown-caves"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "crystal-caverns",
+          "caldera-park",
+          "magma-furnace",
+          "swamp-marsh",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "fortune-river"
     },
     {
       "id": "heart-of-the-ocean",
@@ -1380,7 +1719,25 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "fortune-river",
+          "caldera-park"
+        ],
+        [
+          "fortune-river"
+        ],
+        [
+          "fortune-river",
+          "caldera-park"
+        ],
+        [
+          "fortune-river",
+          "caldera-park"
+        ]
+      ],
+      "minAreaId": "fortune-river"
     },
     {
       "id": "lava-lantern",
@@ -1412,7 +1769,27 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "caldera-park",
+          "magma-furnace"
+        ],
+        [
+          "caldera-park",
+          "magma-furnace",
+          "sunscorched-desert"
+        ],
+        [
+          "fortune-river",
+          "crystal-caverns",
+          "caldera-park",
+          "magma-furnace",
+          "swamp-marsh",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "caldera-park"
     },
     {
       "id": "guiding-light",
@@ -1458,7 +1835,20 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "fortune-river"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "caldera-park",
+          "magma-furnace",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "fortune-river"
     },
     {
       "id": "lightkeepers-ring",
@@ -1504,7 +1894,22 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "fortune-river",
+          "crystal-caverns",
+          "overgrown-caves"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "caldera-park",
+          "magma-furnace",
+          "meteor-valley"
+        ]
+      ],
+      "minAreaId": "fortune-river"
     },
     {
       "id": "mass-accumulator",
@@ -1543,7 +1948,29 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "rubble-creek",
+          "fortune-river",
+          "overgrown-caves"
+        ],
+        [
+          "fortune-river",
+          "crystal-caverns",
+          "magma-furnace"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "crystal-caverns",
+          "caldera-park",
+          "magma-furnace",
+          "swamp-marsh",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "fortune-river"
     },
     {
       "id": "eye-of-fire",
@@ -1582,7 +2009,23 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "caldera-park",
+          "magma-furnace",
+          "sunscorched-desert"
+        ],
+        [
+          "magma-furnace"
+        ],
+        [
+          "caldera-park",
+          "magma-furnace",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "magma-furnace"
     },
     {
       "id": "crown",
@@ -1621,7 +2064,48 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "rubble-creek",
+          "fortune-river",
+          "snowy-mountains",
+          "meteor-valley"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "crystal-caverns",
+          "snowy-mountains",
+          "overgrown-caves",
+          "swamp-marsh",
+          "sunscorched-desert"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "snowy-mountains",
+          "swamp-marsh",
+          "meteor-valley"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "crystal-caverns",
+          "caldera-park",
+          "magma-furnace",
+          "overgrown-caves",
+          "swamp-marsh",
+          "meteor-valley",
+          "sunscorched-desert"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "rubble-creek"
     },
     {
       "id": "dragon-claw",
@@ -1660,7 +2144,21 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "caldera-park"
+        ],
+        [
+          "caldera-park",
+          "magma-furnace"
+        ],
+        [
+          "swamp-marsh",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "swamp-marsh"
     },
     {
       "id": "helm-of-the-round",
@@ -1706,7 +2204,39 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "overgrown-caves",
+      "requiredIngredientAreas": [
+        [
+          "overgrown-caves",
+          "swamp-marsh"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "caldera-park",
+          "magma-furnace",
+          "overgrown-caves",
+          "sunscorched-desert"
+        ],
+        [
+          "snowy-mountains",
+          "overgrown-caves",
+          "swamp-marsh"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "crystal-caverns",
+          "caldera-park",
+          "magma-furnace",
+          "overgrown-caves",
+          "swamp-marsh",
+          "meteor-valley",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "overgrown-caves"
     },
     {
       "id": "royal-federation-crown",
@@ -1745,7 +2275,33 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "fortune-river"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "caldera-park"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "caldera-park",
+          "magma-furnace",
+          "overgrown-caves",
+          "sunscorched-desert"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "snowy-mountains",
+          "swamp-marsh",
+          "meteor-valley"
+        ]
+      ],
+      "minAreaId": "fortune-river"
     },
     {
       "id": "phoenix-heart",
@@ -1784,7 +2340,28 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "crystal-caverns",
+          "overgrown-caves",
+          "swamp-marsh",
+          "sunscorched-desert"
+        ],
+        [
+          "fortune-river",
+          "crystal-caverns",
+          "caldera-park",
+          "magma-furnace",
+          "sunscorched-desert"
+        ],
+        [
+          "fortune-river",
+          "crystal-caverns",
+          "magma-furnace"
+        ]
+      ],
+      "minAreaId": "crystal-caverns"
     },
     {
       "id": "celestial-rings",
@@ -1830,7 +2407,34 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "rubble-creek",
+          "fortune-river",
+          "caldera-park",
+          "meteor-valley"
+        ],
+        [
+          "fortune-river",
+          "crystal-caverns",
+          "caldera-park",
+          "snowy-mountains",
+          "meteor-valley"
+        ],
+        [
+          "fortune-river",
+          "meteor-valley"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "caldera-park",
+          "magma-furnace",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "fortune-river"
     },
     {
       "id": "apocalypse-bringer",
@@ -1876,7 +2480,31 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "fortune-river",
+          "crystal-caverns",
+          "snowy-mountains",
+          "meteor-valley"
+        ],
+        [
+          "fortune-river",
+          "crystal-caverns"
+        ],
+        [
+          "fortune-river",
+          "caldera-park",
+          "magma-furnace",
+          "overgrown-caves"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "fortune-river"
     },
     {
       "id": "mythril-ring",
@@ -1922,7 +2550,30 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "snowy-mountains",
+      "requiredIngredientAreas": [
+        [
+          "snowy-mountains"
+        ],
+        [
+          "crystal-caverns",
+          "overgrown-caves",
+          "swamp-marsh",
+          "sunscorched-desert"
+        ],
+        [
+          "caldera-park",
+          "magma-furnace",
+          "sunscorched-desert"
+        ],
+        [
+          "snowy-mountains",
+          "overgrown-caves",
+          "swamp-marsh"
+        ]
+      ],
+      "minAreaId": "snowy-mountains"
     },
     {
       "id": "phoenix-wings",
@@ -1961,7 +2612,24 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "caldera-park",
+          "magma-furnace"
+        ],
+        [
+          "caldera-park",
+          "magma-furnace",
+          "sunscorched-desert"
+        ],
+        [
+          "caldera-park",
+          "magma-furnace",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "caldera-park"
     },
     {
       "id": "prismatic-star",
@@ -2042,7 +2710,41 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "rubble-creek",
+          "fortune-river",
+          "caldera-park"
+        ],
+        [
+          "crystal-caverns",
+          "snowy-mountains"
+        ],
+        [
+          "crystal-caverns",
+          "overgrown-caves",
+          "swamp-marsh",
+          "sunscorched-desert"
+        ],
+        [
+          "crystal-caverns",
+          "overgrown-caves"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "snowy-mountains",
+          "swamp-marsh",
+          "meteor-valley"
+        ],
+        [
+          "fortune-river",
+          "crystal-caverns",
+          "overgrown-caves"
+        ]
+      ],
+      "minAreaId": "crystal-caverns"
     },
     {
       "id": "cryogenic-preserver",
@@ -2088,7 +2790,31 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "snowy-mountains",
+      "requiredIngredientAreas": [
+        [
+          "snowy-mountains"
+        ],
+        [
+          "crystal-caverns",
+          "snowy-mountains"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "crystal-caverns",
+          "snowy-mountains",
+          "overgrown-caves",
+          "swamp-marsh"
+        ],
+        [
+          "snowy-mountains",
+          "overgrown-caves",
+          "swamp-marsh"
+        ]
+      ],
+      "minAreaId": "snowy-mountains"
     },
     {
       "id": "ring-of-thorns",
@@ -2141,7 +2867,33 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "overgrown-caves",
+      "requiredIngredientAreas": [
+        [
+          "overgrown-caves",
+          "swamp-marsh"
+        ],
+        [
+          "overgrown-caves",
+          "swamp-marsh"
+        ],
+        [
+          "overgrown-caves",
+          "swamp-marsh"
+        ],
+        [
+          "overgrown-caves",
+          "swamp-marsh"
+        ],
+        [
+          "fortune-river",
+          "caldera-park",
+          "magma-furnace",
+          "overgrown-caves"
+        ]
+      ],
+      "minAreaId": "overgrown-caves"
     },
     {
       "id": "purifying-ring",
@@ -2194,7 +2946,33 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "swamp-marsh",
+      "requiredIngredientAreas": [
+        [
+          "overgrown-caves",
+          "swamp-marsh"
+        ],
+        [
+          "swamp-marsh"
+        ],
+        [
+          "swamp-marsh",
+          "meteor-valley",
+          "sunscorched-desert"
+        ],
+        [
+          "swamp-marsh"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "snowy-mountains",
+          "swamp-marsh",
+          "meteor-valley"
+        ]
+      ],
+      "minAreaId": "swamp-marsh"
     },
     {
       "id": "solar-ring",
@@ -2254,7 +3032,29 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "magma-furnace"
+        ],
+        [
+          "fortune-river",
+          "crystal-caverns",
+          "caldera-park",
+          "snowy-mountains",
+          "meteor-valley"
+        ],
+        [
+          "caldera-park",
+          "magma-furnace",
+          "sunscorched-desert"
+        ],
+        [
+          "caldera-park",
+          "magma-furnace"
+        ]
+      ],
+      "minAreaId": "magma-furnace"
     },
     {
       "id": "amulet-of-life",
@@ -2286,7 +3086,23 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "overgrown-caves",
+      "requiredIngredientAreas": [
+        [
+          "overgrown-caves",
+          "swamp-marsh"
+        ],
+        [
+          "overgrown-caves",
+          "swamp-marsh"
+        ],
+        [
+          "crystal-caverns",
+          "overgrown-caves"
+        ]
+      ],
+      "minAreaId": "overgrown-caves"
     },
     {
       "id": "fossilized-crown",
@@ -2339,7 +3155,25 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "magma-furnace"
+        ],
+        [
+          "magma-furnace"
+        ],
+        [
+          "caldera-park",
+          "magma-furnace"
+        ],
+        [
+          "caldera-park",
+          "magma-furnace",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "magma-furnace"
     },
     {
       "id": "frostthorn-pendant",
@@ -2392,7 +3226,30 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "snowy-mountains",
+      "requiredIngredientAreas": [
+        [
+          "snowy-mountains"
+        ],
+        [
+          "snowy-mountains",
+          "meteor-valley"
+        ],
+        [
+          "snowy-mountains"
+        ],
+        [
+          "snowy-mountains"
+        ],
+        [
+          "snowy-mountains",
+          "overgrown-caves",
+          "swamp-marsh",
+          "meteor-valley"
+        ]
+      ],
+      "minAreaId": "snowy-mountains"
     },
     {
       "id": "antlers-of-life",
@@ -2438,7 +3295,26 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "overgrown-caves",
+      "requiredIngredientAreas": [
+        [
+          "overgrown-caves",
+          "swamp-marsh"
+        ],
+        [
+          "overgrown-caves",
+          "swamp-marsh"
+        ],
+        [
+          "overgrown-caves",
+          "swamp-marsh"
+        ],
+        [
+          "overgrown-caves"
+        ]
+      ],
+      "minAreaId": "overgrown-caves"
     },
     {
       "id": "vortex-ring",
@@ -2484,7 +3360,25 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "the-void",
+      "requiredIngredientAreas": [
+        [
+          "fortune-river",
+          "crystal-caverns",
+          "caldera-park",
+          "snowy-mountains",
+          "meteor-valley"
+        ],
+        [
+          "the-void"
+        ],
+        [
+          "crystal-caverns",
+          "overgrown-caves"
+        ]
+      ],
+      "minAreaId": "the-void"
     },
     {
       "id": "umbrite-ring",
@@ -2537,7 +3431,31 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "overgrown-caves",
+      "requiredIngredientAreas": [
+        [
+          "magma-furnace"
+        ],
+        [
+          "overgrown-caves",
+          "swamp-marsh"
+        ],
+        [
+          "overgrown-caves",
+          "swamp-marsh"
+        ],
+        [
+          "fortune-river",
+          "caldera-park",
+          "magma-furnace",
+          "overgrown-caves"
+        ],
+        [
+          "overgrown-caves"
+        ]
+      ],
+      "minAreaId": "overgrown-caves"
     },
     {
       "id": "otherworldly-ring",
@@ -2590,7 +3508,24 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "swamp-marsh",
+      "requiredIngredientAreas": [
+        [
+          "swamp-marsh"
+        ],
+        [
+          "swamp-marsh",
+          "meteor-valley"
+        ],
+        [
+          "overgrown-caves"
+        ],
+        [
+          "swamp-marsh"
+        ]
+      ],
+      "minAreaId": "swamp-marsh"
     },
     {
       "id": "venomshank",
@@ -2650,7 +3585,26 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "swamp-marsh",
+      "requiredIngredientAreas": [
+        [
+          "swamp-marsh",
+          "meteor-valley"
+        ],
+        [
+          "swamp-marsh"
+        ],
+        [
+          "swamp-marsh"
+        ],
+        [
+          "snowy-mountains",
+          "overgrown-caves",
+          "swamp-marsh"
+        ]
+      ],
+      "minAreaId": "swamp-marsh"
     },
     {
       "id": "excalibur",
@@ -2696,7 +3650,27 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "overgrown-caves",
+      "requiredIngredientAreas": [
+        [
+          "overgrown-caves",
+          "swamp-marsh"
+        ],
+        [
+          "overgrown-caves"
+        ],
+        [
+          "crystal-caverns",
+          "overgrown-caves"
+        ],
+        [
+          "snowy-mountains",
+          "overgrown-caves",
+          "swamp-marsh"
+        ]
+      ],
+      "minAreaId": "overgrown-caves"
     },
     {
       "id": "timelocked-soul",
@@ -2749,7 +3723,28 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "swamp-marsh",
+      "requiredIngredientAreas": [
+        [
+          "overgrown-caves",
+          "swamp-marsh"
+        ],
+        [
+          "swamp-marsh"
+        ],
+        [
+          "swamp-marsh",
+          "meteor-valley"
+        ],
+        [
+          "swamp-marsh"
+        ],
+        [
+          "overgrown-caves"
+        ]
+      ],
+      "minAreaId": "swamp-marsh"
     },
     {
       "id": "suns-gift",
@@ -2802,7 +3797,27 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "sunscorched-desert",
+      "requiredIngredientAreas": [
+        [
+          "meteor-valley"
+        ],
+        [
+          "fortune-river",
+          "crystal-caverns",
+          "caldera-park",
+          "magma-furnace",
+          "sunscorched-desert"
+        ],
+        [
+          "sunscorched-desert"
+        ],
+        [
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "sunscorched-desert"
     },
     {
       "id": "starlight-wings",
@@ -2855,7 +3870,29 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "meteor-valley",
+      "requiredIngredientAreas": [
+        [
+          "meteor-valley",
+          "sunscorched-desert"
+        ],
+        [
+          "swamp-marsh",
+          "meteor-valley"
+        ],
+        [
+          "fortune-river",
+          "crystal-caverns",
+          "caldera-park",
+          "snowy-mountains",
+          "meteor-valley"
+        ],
+        [
+          "meteor-valley"
+        ]
+      ],
+      "minAreaId": "meteor-valley"
     },
     {
       "id": "meteor-core",
@@ -2909,7 +3946,24 @@
         }
       },
       "statusTimerReductionPct": 30,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "meteor-valley",
+      "requiredIngredientAreas": [
+        [
+          "meteor-valley",
+          "sunscorched-desert"
+        ],
+        [
+          "swamp-marsh"
+        ],
+        [
+          "meteor-valley"
+        ],
+        [
+          "meteor-valley"
+        ]
+      ],
+      "minAreaId": "meteor-valley"
     },
     {
       "id": "dredge-masters-ring",
@@ -2962,7 +4016,29 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "fortune-river",
+      "requiredIngredientAreas": [
+        [
+          "overgrown-caves",
+          "swamp-marsh"
+        ],
+        [
+          "snowy-mountains",
+          "meteor-valley"
+        ],
+        [
+          "overgrown-caves"
+        ],
+        [
+          "crystal-caverns",
+          "overgrown-caves"
+        ],
+        [
+          "overgrown-caves"
+        ]
+      ],
+      "minAreaId": "overgrown-caves"
     },
     {
       "id": "embalmers-ring",
@@ -3015,7 +4091,20 @@
           "isEstimated6": true
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "sunscorched-desert",
+      "requiredIngredientAreas": [
+        [
+          "sunscorched-desert"
+        ],
+        [
+          "sunscorched-desert"
+        ],
+        [
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "sunscorched-desert"
     },
     {
       "id": "accretion-disk",
@@ -3075,7 +4164,24 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "meteor-valley"
+        ],
+        [
+          "meteor-valley"
+        ],
+        [
+          "swamp-marsh"
+        ],
+        [
+          "snowy-mountains",
+          "overgrown-caves",
+          "swamp-marsh"
+        ]
+      ],
+      "minAreaId": "meteor-valley"
     },
     {
       "id": "scarab-signet",
@@ -3114,7 +4220,20 @@
           "isEstimated6": true
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "sunscorched-desert",
+      "requiredIngredientAreas": [
+        [
+          "sunscorched-desert"
+        ],
+        [
+          "sunscorched-desert"
+        ],
+        [
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "sunscorched-desert"
     },
     {
       "id": "lunar-mask",
@@ -3181,7 +4300,24 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "sunscorched-desert",
+      "requiredIngredientAreas": [
+        [
+          "sunscorched-desert"
+        ],
+        [
+          "meteor-valley"
+        ],
+        [
+          "meteor-valley",
+          "sunscorched-desert"
+        ],
+        [
+          "overgrown-caves"
+        ]
+      ],
+      "minAreaId": "sunscorched-desert"
     },
     {
       "id": "guardian-pendant",
@@ -3206,7 +4342,28 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "sunscorched-desert",
+      "requiredIngredientAreas": [
+        [
+          "sunscorched-desert"
+        ],
+        [
+          "crystal-caverns",
+          "overgrown-caves"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "caldera-park",
+          "magma-furnace",
+          "sunscorched-desert"
+        ],
+        [
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "sunscorched-desert"
     },
     {
       "id": "heart-scarab",
@@ -3259,7 +4416,20 @@
           "isEstimated6": true
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "sunscorched-desert",
+      "requiredIngredientAreas": [
+        [
+          "sunscorched-desert"
+        ],
+        [
+          "sunscorched-desert"
+        ],
+        [
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "sunscorched-desert"
     },
     {
       "id": "nemes-of-the-pharaoh",
@@ -3305,7 +4475,20 @@
           "isEstimated6": true
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "sunscorched-desert",
+      "requiredIngredientAreas": [
+        [
+          "sunscorched-desert"
+        ],
+        [
+          "sunscorched-desert"
+        ],
+        [
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "sunscorched-desert"
     },
     {
       "id": "ring-of-champions",
@@ -3386,7 +4569,32 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "swamp-marsh",
+      "requiredIngredientAreas": [
+        [
+          "snowy-mountains"
+        ],
+        [
+          "magma-furnace"
+        ],
+        [
+          "swamp-marsh"
+        ],
+        [
+          "swamp-marsh"
+        ],
+        [
+          "overgrown-caves"
+        ],
+        [
+          "swamp-marsh"
+        ],
+        [
+          "overgrown-caves"
+        ]
+      ],
+      "minAreaId": "swamp-marsh"
     },
     {
       "id": "clockwork",
@@ -3446,7 +4654,31 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "meteor-valley",
+      "requiredIngredientAreas": [
+        [
+          "magma-furnace"
+        ],
+        [
+          "swamp-marsh"
+        ],
+        [
+          "meteor-valley"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "crystal-caverns",
+          "caldera-park",
+          "magma-furnace",
+          "overgrown-caves",
+          "swamp-marsh",
+          "meteor-valley",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "meteor-valley"
     },
     {
       "id": "ring-of-the-stars",
@@ -3513,7 +4745,20 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "meteor-valley",
+      "requiredIngredientAreas": [
+        [
+          "meteor-valley"
+        ],
+        [
+          "meteor-valley"
+        ],
+        [
+          "meteor-valley"
+        ]
+      ],
+      "minAreaId": "meteor-valley"
     },
     {
       "id": "ring-of-ra",
@@ -3559,7 +4804,29 @@
           "isEstimated6": true
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "blueprintAreaId": "sunscorched-desert",
+      "requiredIngredientAreas": [
+        [
+          "sunscorched-desert"
+        ],
+        [
+          "sunscorched-desert"
+        ],
+        [
+          "sunscorched-desert"
+        ],
+        [
+          "sunscorched-desert"
+        ],
+        [
+          "sunscorched-desert"
+        ],
+        [
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "sunscorched-desert"
     },
     {
       "id": "ring-of-harvest",
@@ -3605,7 +4872,21 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "rubble-creek",
+          "fortune-river",
+          "snowy-mountains",
+          "meteor-valley",
+          "sunscorched-desert"
+        ],
+        [
+          "swamp-marsh",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "swamp-marsh"
     },
     {
       "id": "spider-bowtie",
@@ -3651,7 +4932,37 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "rubble-creek",
+          "fortune-river",
+          "crystal-caverns",
+          "snowy-mountains",
+          "overgrown-caves",
+          "swamp-marsh",
+          "sunscorched-desert"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "caldera-park",
+          "magma-furnace",
+          "sunscorched-desert"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "snowy-mountains",
+          "swamp-marsh",
+          "meteor-valley"
+        ],
+        [
+          "swamp-marsh",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "swamp-marsh"
     },
     {
       "id": "5-gold-rings",
@@ -3697,7 +5008,21 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "rubble-creek",
+          "fortune-river",
+          "crystal-caverns",
+          "caldera-park",
+          "magma-furnace",
+          "overgrown-caves",
+          "swamp-marsh",
+          "meteor-valley",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "rubble-creek"
     },
     {
       "id": "amulet-of-spirits",
@@ -3743,7 +5068,27 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "fortune-river",
+          "crystal-caverns",
+          "caldera-park",
+          "snowy-mountains",
+          "meteor-valley"
+        ],
+        [
+          "fortune-river",
+          "caldera-park",
+          "magma-furnace",
+          "overgrown-caves"
+        ],
+        [
+          "swamp-marsh",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "swamp-marsh"
     },
     {
       "id": "candy-sack",
@@ -3789,7 +5134,22 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "fortune-river",
+          "crystal-caverns",
+          "caldera-park",
+          "snowy-mountains",
+          "meteor-valley"
+        ],
+        [
+          "caldera-park",
+          "magma-furnace",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "caldera-park"
     },
     {
       "id": "santa-hat",
@@ -3835,7 +5195,13 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "snowy-mountains"
+        ]
+      ],
+      "minAreaId": "snowy-mountains"
     },
     {
       "id": "bunny-ears",
@@ -3888,7 +5254,31 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "rubble-creek",
+          "fortune-river",
+          "caldera-park"
+        ],
+        [
+          "caldera-park",
+          "magma-furnace"
+        ],
+        [
+          "rubble-creek",
+          "fortune-river",
+          "caldera-park",
+          "magma-furnace",
+          "sunscorched-desert"
+        ],
+        [
+          "fortune-river",
+          "crystal-caverns",
+          "overgrown-caves"
+        ]
+      ],
+      "minAreaId": "caldera-park"
     },
     {
       "id": "shell-necklace",
@@ -3948,7 +5338,20 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "caldera-park"
+        ],
+        [
+          "fortune-river",
+          "crystal-caverns",
+          "caldera-park",
+          "magma-furnace",
+          "sunscorched-desert"
+        ]
+      ],
+      "minAreaId": "caldera-park"
     },
     {
       "id": "pumpkin-lord",
@@ -4001,7 +5404,17 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "overgrown-caves",
+          "swamp-marsh"
+        ],
+        [
+          "swamp-marsh"
+        ]
+      ],
+      "minAreaId": "swamp-marsh"
     },
     {
       "id": "witch-hat",
@@ -4047,7 +5460,27 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "snowy-mountains"
+        ],
+        [
+          "magma-furnace"
+        ],
+        [
+          "fortune-river",
+          "crystal-caverns",
+          "caldera-park",
+          "magma-furnace",
+          "sunscorched-desert"
+        ],
+        [
+          "crystal-caverns",
+          "overgrown-caves"
+        ]
+      ],
+      "minAreaId": "snowy-mountains"
     },
     {
       "id": "dullahans-curse",
@@ -4114,7 +5547,13 @@
         "isPercent": false,
         "isEstimated6": false
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "meteor-valley"
+        ]
+      ],
+      "minAreaId": "meteor-valley"
     },
     {
       "id": "santas-bag",
@@ -4161,7 +5600,16 @@
         }
       },
       "statusTimerReductionPct": 50,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "snowy-mountains"
+        ],
+        [
+          "swamp-marsh"
+        ]
+      ],
+      "minAreaId": "swamp-marsh"
     },
     {
       "id": "waverider",
@@ -4228,7 +5676,23 @@
           "isEstimated6": false
         }
       },
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Equipment",
+      "requiredIngredientAreas": [
+        [
+          "fortune-river",
+          "crystal-caverns",
+          "caldera-park",
+          "magma-furnace",
+          "sunscorched-desert"
+        ],
+        [
+          "fortune-river",
+          "caldera-park",
+          "magma-furnace",
+          "overgrown-caves"
+        ]
+      ],
+      "minAreaId": "fortune-river"
     }
   ],
   "panEnchants": [
@@ -4863,7 +6327,12 @@
         "dig_speed": 0.05
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Amethyst"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Amethyst",
+      "areaIds": [
+        "rubble-creek",
+        "crystal-caverns",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "blue-ice",
@@ -4874,7 +6343,10 @@
         "dig_speed": 0.05
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Blue_Ice"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Blue_Ice",
+      "areaIds": [
+        "snowy-mountains"
+      ]
     },
     {
       "id": "copper",
@@ -4885,7 +6357,15 @@
         "size_boost": 0.04
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Copper"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Copper",
+      "areaIds": [
+        "crystal-caverns",
+        "caldera-park",
+        "magma-furnace",
+        "overgrown-caves",
+        "swamp-marsh",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "gold",
@@ -4896,7 +6376,18 @@
         "sell_boost": 0.05
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Gold"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Gold",
+      "areaIds": [
+        "rubble-creek",
+        "fortune-river",
+        "crystal-caverns",
+        "caldera-park",
+        "magma-furnace",
+        "overgrown-caves",
+        "swamp-marsh",
+        "meteor-valley",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "obsidian",
@@ -4907,7 +6398,12 @@
         "size_boost": 0.04
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Obsidian"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Obsidian",
+      "areaIds": [
+        "caldera-park",
+        "magma-furnace",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "pearl",
@@ -4918,7 +6414,11 @@
         "shake_speed": 0.05
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Pearl"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Pearl",
+      "areaIds": [
+        "fortune-river",
+        "caldera-park"
+      ]
     },
     {
       "id": "platinum",
@@ -4929,7 +6429,12 @@
         "dig_speed": 0.05
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Platinum"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Platinum",
+      "areaIds": [
+        "rubble-creek",
+        "fortune-river",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "pyrite",
@@ -4940,7 +6445,11 @@
         "capacity": 0.05
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Pyrite"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Pyrite",
+      "areaIds": [
+        "rubble-creek",
+        "meteor-valley"
+      ]
     },
     {
       "id": "seashell",
@@ -4951,7 +6460,11 @@
         "capacity": 0.05
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Seashell"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Seashell",
+      "areaIds": [
+        "fortune-river",
+        "caldera-park"
+      ]
     },
     {
       "id": "silver",
@@ -4962,7 +6475,16 @@
         "shake_speed": 0.05
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Silver"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Silver",
+      "areaIds": [
+        "fortune-river",
+        "crystal-caverns",
+        "snowy-mountains",
+        "overgrown-caves",
+        "swamp-marsh",
+        "meteor-valley",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "coral",
@@ -4973,7 +6495,11 @@
         "capacity": 0.08
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Coral"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Coral",
+      "areaIds": [
+        "fortune-river",
+        "caldera-park"
+      ]
     },
     {
       "id": "electrum",
@@ -4984,7 +6510,12 @@
         "sell_boost": 0.08
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Electrum"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Electrum",
+      "areaIds": [
+        "swamp-marsh",
+        "meteor-valley",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "glowberry",
@@ -4995,7 +6526,10 @@
         "sell_boost": 0.08
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Glowberry"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Glowberry",
+      "areaIds": [
+        "overgrown-caves"
+      ]
     },
     {
       "id": "malachite",
@@ -5006,7 +6540,14 @@
         "modifier_boost": 0.08
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Malachite"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Malachite",
+      "areaIds": [
+        "crystal-caverns",
+        "caldera-park",
+        "overgrown-caves",
+        "swamp-marsh",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "neodymium",
@@ -5017,7 +6558,12 @@
         "shake_strength": 0.08
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Neodymium"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Neodymium",
+      "areaIds": [
+        "fortune-river",
+        "crystal-caverns",
+        "overgrown-caves"
+      ]
     },
     {
       "id": "nickel",
@@ -5028,7 +6574,10 @@
         "capacity": 0.08
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Nickel"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Nickel",
+      "areaIds": [
+        "meteor-valley"
+      ]
     },
     {
       "id": "rock-candy",
@@ -5039,7 +6588,8 @@
         "size_boost": 0.05
       },
       "isLimited": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Rock_Candy"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Rock_Candy",
+      "areaIds": []
     },
     {
       "id": "sapphire",
@@ -5050,7 +6600,13 @@
         "dig_speed": 0.08
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Sapphire"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Sapphire",
+      "areaIds": [
+        "rubble-creek",
+        "fortune-river",
+        "snowy-mountains",
+        "meteor-valley"
+      ]
     },
     {
       "id": "smoky-quartz",
@@ -5061,7 +6617,14 @@
         "shake_strength": 0.08
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Smoky_Quartz"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Smoky_Quartz",
+      "areaIds": [
+        "fortune-river",
+        "crystal-caverns",
+        "overgrown-caves",
+        "swamp-marsh",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "titanium",
@@ -5072,7 +6635,13 @@
         "dig_speed": 0.08
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Titanium"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Titanium",
+      "areaIds": [
+        "rubble-creek",
+        "fortune-river",
+        "snowy-mountains",
+        "swamp-marsh"
+      ]
     },
     {
       "id": "topaz",
@@ -5083,7 +6652,15 @@
         "capacity": 0.08
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Topaz"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Topaz",
+      "areaIds": [
+        "rubble-creek",
+        "fortune-river",
+        "caldera-park",
+        "magma-furnace",
+        "swamp-marsh",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "zircon",
@@ -5094,7 +6671,11 @@
         "size_boost": 0.05
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Zircon"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Zircon",
+      "areaIds": [
+        "caldera-park",
+        "magma-furnace"
+      ]
     },
     {
       "id": "amber",
@@ -5105,7 +6686,10 @@
         "sell_boost": 0.13
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Amber"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Amber",
+      "areaIds": [
+        "overgrown-caves"
+      ]
     },
     {
       "id": "azuralite",
@@ -5116,7 +6700,12 @@
         "dig_speed": 0.13
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Azuralite"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Azuralite",
+      "areaIds": [
+        "crystal-caverns",
+        "overgrown-caves",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "candy-cane",
@@ -5127,7 +6716,8 @@
         "size_boost": 0.09
       },
       "isLimited": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Candy_Cane"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Candy_Cane",
+      "areaIds": []
     },
     {
       "id": "diopside",
@@ -5138,7 +6728,10 @@
         "modifier_boost": 0.13
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Diopside"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Diopside",
+      "areaIds": [
+        "swamp-marsh"
+      ]
     },
     {
       "id": "glacial-quartz",
@@ -5149,7 +6742,10 @@
         "dig_speed": 0.13
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Glacial_Quartz"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Glacial_Quartz",
+      "areaIds": [
+        "snowy-mountains"
+      ]
     },
     {
       "id": "gloomberry",
@@ -5160,7 +6756,10 @@
         "dig_speed": 0.13
       },
       "isLimited": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Gloomberry"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Gloomberry",
+      "areaIds": [
+        "overgrown-caves"
+      ]
     },
     {
       "id": "jade",
@@ -5171,7 +6770,12 @@
         "modifier_boost": 0.13
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Jade"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Jade",
+      "areaIds": [
+        "fortune-river",
+        "snowy-mountains",
+        "meteor-valley"
+      ]
     },
     {
       "id": "lapis-lazuli",
@@ -5182,7 +6786,14 @@
         "dig_speed": 0.13
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Lapis_Lazuli"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Lapis_Lazuli",
+      "areaIds": [
+        "rubble-creek",
+        "fortune-river",
+        "snowy-mountains",
+        "meteor-valley",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "meteoric-iron",
@@ -5193,7 +6804,13 @@
         "shake_strength": 0.13
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Meteoric_Iron"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Meteoric_Iron",
+      "areaIds": [
+        "rubble-creek",
+        "fortune-river",
+        "caldera-park",
+        "meteor-valley"
+      ]
     },
     {
       "id": "natron-salt",
@@ -5204,7 +6821,10 @@
         "capacity": 0.13
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Natron_Salt"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Natron_Salt",
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "onyx",
@@ -5215,7 +6835,15 @@
         "modifier_boost": 0.13
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Onyx"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Onyx",
+      "areaIds": [
+        "fortune-river",
+        "crystal-caverns",
+        "caldera-park",
+        "magma-furnace",
+        "swamp-marsh",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "peridot",
@@ -5226,7 +6854,12 @@
         "luck": 0.13
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Peridot"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Peridot",
+      "areaIds": [
+        "caldera-park",
+        "magma-furnace",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "pyrelith",
@@ -5237,7 +6870,10 @@
         "sell_boost": 0.13
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Pyrelith"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Pyrelith",
+      "areaIds": [
+        "magma-furnace"
+      ]
     },
     {
       "id": "ruby",
@@ -5248,7 +6884,12 @@
         "shake_strength": 0.13
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Ruby"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Ruby",
+      "areaIds": [
+        "rubble-creek",
+        "fortune-river",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "sandsteel",
@@ -5259,7 +6900,10 @@
         "sell_boost": 0.13
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Sandsteel"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Sandsteel",
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "silver-clamshell",
@@ -5270,7 +6914,11 @@
         "shake_speed": 0.13
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Silver_Clamshell"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Silver_Clamshell",
+      "areaIds": [
+        "fortune-river",
+        "caldera-park"
+      ]
     },
     {
       "id": "ammonite-fossil",
@@ -5281,7 +6929,10 @@
         "capacity": 0.2
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Ammonite_Fossil"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Ammonite_Fossil",
+      "areaIds": [
+        "caldera-park"
+      ]
     },
     {
       "id": "ashvein",
@@ -5292,7 +6943,11 @@
         "size_boost": 0.14
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Ashvein"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Ashvein",
+      "areaIds": [
+        "fortune-river",
+        "crystal-caverns"
+      ]
     },
     {
       "id": "aurorite",
@@ -5303,7 +6958,12 @@
         "dig_speed": 0.2
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Aurorite"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Aurorite",
+      "areaIds": [
+        "rubble-creek",
+        "fortune-river",
+        "overgrown-caves"
+      ]
     },
     {
       "id": "blue-faience",
@@ -5314,7 +6974,10 @@
         "shake_speed": 0.2
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Blue_Faience"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Blue_Faience",
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "bone",
@@ -5325,7 +6988,11 @@
         "size_boost": 0.14
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Bone"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Bone",
+      "areaIds": [
+        "swamp-marsh",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "borealite",
@@ -5336,7 +7003,11 @@
         "dig_speed": 0.2
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Borealite"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Borealite",
+      "areaIds": [
+        "crystal-caverns",
+        "snowy-mountains"
+      ]
     },
     {
       "id": "cobalt",
@@ -5347,7 +7018,13 @@
         "dig_speed": 0.2
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Cobalt"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Cobalt",
+      "areaIds": [
+        "snowy-mountains",
+        "overgrown-caves",
+        "swamp-marsh",
+        "meteor-valley"
+      ]
     },
     {
       "id": "emerald",
@@ -5358,7 +7035,16 @@
         "luck": 0.2
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Emerald"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Emerald",
+      "areaIds": [
+        "rubble-creek",
+        "fortune-river",
+        "crystal-caverns",
+        "snowy-mountains",
+        "overgrown-caves",
+        "swamp-marsh",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "glowmoss",
@@ -5369,7 +7055,11 @@
         "modifier_boost": 0.2
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Glowmoss"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Glowmoss",
+      "areaIds": [
+        "overgrown-caves",
+        "swamp-marsh"
+      ]
     },
     {
       "id": "golden-pearl",
@@ -5380,7 +7070,10 @@
         "capacity": 0.2
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Golden_Pearl"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Golden_Pearl",
+      "areaIds": [
+        "fortune-river"
+      ]
     },
     {
       "id": "iridium",
@@ -5391,7 +7084,13 @@
         "dig_speed": 0.2
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Iridium"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Iridium",
+      "areaIds": [
+        "rubble-creek",
+        "fortune-river",
+        "snowy-mountains",
+        "meteor-valley"
+      ]
     },
     {
       "id": "lightshard",
@@ -5402,7 +7101,11 @@
         "dig_speed": 0.2
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Lightshard"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Lightshard",
+      "areaIds": [
+        "overgrown-caves",
+        "swamp-marsh"
+      ]
     },
     {
       "id": "mercury",
@@ -5413,7 +7116,12 @@
         "shake_strength": 0.2
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mercury"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mercury",
+      "areaIds": [
+        "swamp-marsh",
+        "meteor-valley",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "meteoric-gold",
@@ -5424,7 +7132,11 @@
         "sell_boost": 0.2
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Meteoric_Gold"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Meteoric_Gold",
+      "areaIds": [
+        "meteor-valley",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "moonstone",
@@ -5435,7 +7147,11 @@
         "shake_speed": 0.2
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Moonstone"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Moonstone",
+      "areaIds": [
+        "fortune-river",
+        "meteor-valley"
+      ]
     },
     {
       "id": "opal",
@@ -5446,7 +7162,14 @@
         "shake_speed": 0.2
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Opal"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Opal",
+      "areaIds": [
+        "rubble-creek",
+        "fortune-river",
+        "caldera-park",
+        "magma-furnace",
+        "meteor-valley"
+      ]
     },
     {
       "id": "osmium",
@@ -5457,7 +7180,16 @@
         "size_boost": 0.2
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Osmium"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Osmium",
+      "areaIds": [
+        "rubble-creek",
+        "fortune-river",
+        "crystal-caverns",
+        "caldera-park",
+        "magma-furnace",
+        "swamp-marsh",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "pyronium",
@@ -5468,7 +7200,11 @@
         "sell_boost": 0.2
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Pyronium"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Pyronium",
+      "areaIds": [
+        "caldera-park",
+        "magma-furnace"
+      ]
     },
     {
       "id": "scarab-amber",
@@ -5479,7 +7215,10 @@
         "luck": 0.2
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Scarab_Amber"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Scarab_Amber",
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "selenite",
@@ -5490,7 +7229,10 @@
         "shake_speed": 0.2
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Selenite"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Selenite",
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "aetherite",
@@ -5501,7 +7243,15 @@
         "dig_speed": 0.3
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Aetherite"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Aetherite",
+      "areaIds": [
+        "rubble-creek",
+        "fortune-river",
+        "crystal-caverns",
+        "snowy-mountains",
+        "overgrown-caves",
+        "swamp-marsh"
+      ]
     },
     {
       "id": "aquamarine",
@@ -5512,7 +7262,11 @@
         "dig_speed": 0.3
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Aquamarine"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Aquamarine",
+      "areaIds": [
+        "snowy-mountains",
+        "meteor-valley"
+      ]
     },
     {
       "id": "bismuth",
@@ -5523,7 +7277,10 @@
         "dig_speed": 0.3
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Bismuth"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Bismuth",
+      "areaIds": [
+        "swamp-marsh"
+      ]
     },
     {
       "id": "canopic-gold",
@@ -5534,7 +7291,10 @@
         "dig_strength": 0.3
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Canopic_Gold"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Canopic_Gold",
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "catseye",
@@ -5545,7 +7305,14 @@
         "capacity": 0.3
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Catseye"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Catseye",
+      "areaIds": [
+        "rubble-creek",
+        "fortune-river",
+        "caldera-park",
+        "magma-furnace",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "cinnabar",
@@ -5556,7 +7323,12 @@
         "size_boost": 0.21
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Cinnabar"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Cinnabar",
+      "areaIds": [
+        "caldera-park",
+        "magma-furnace",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "depleted-shard",
@@ -5567,7 +7339,11 @@
         "dig_strength": 0.3
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Depleted_Shard"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Depleted_Shard",
+      "areaIds": [
+        "meteor-valley",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "diamond",
@@ -5578,7 +7354,14 @@
         "luck": 0.3
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Diamond"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Diamond",
+      "areaIds": [
+        "rubble-creek",
+        "fortune-river",
+        "snowy-mountains",
+        "swamp-marsh",
+        "meteor-valley"
+      ]
     },
     {
       "id": "dragon-bone",
@@ -5589,7 +7372,11 @@
         "size_boost": 0.21
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Dragon_Bone"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Dragon_Bone",
+      "areaIds": [
+        "caldera-park",
+        "magma-furnace"
+      ]
     },
     {
       "id": "fire-opal",
@@ -5600,7 +7387,12 @@
         "size_boost": 0.21
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Fire_Opal"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Fire_Opal",
+      "areaIds": [
+        "caldera-park",
+        "magma-furnace",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "firefly-stone",
@@ -5611,7 +7403,11 @@
         "capacity": 0.3
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Firefly_Stone"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Firefly_Stone",
+      "areaIds": [
+        "overgrown-caves",
+        "swamp-marsh"
+      ]
     },
     {
       "id": "gloomcap",
@@ -5622,7 +7418,10 @@
         "dig_speed": 0.3
       },
       "isLimited": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Gloomcap"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Gloomcap",
+      "areaIds": [
+        "swamp-marsh"
+      ]
     },
     {
       "id": "jasper",
@@ -5633,7 +7432,10 @@
         "sell_boost": 0.3
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Jasper"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Jasper",
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "lost-soul",
@@ -5644,7 +7446,8 @@
         "dig_speed": 0.3
       },
       "isLimited": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Lost_Soul"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Lost_Soul",
+      "areaIds": []
     },
     {
       "id": "luminum",
@@ -5655,7 +7458,12 @@
         "capacity": 0.3
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Luminum"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Luminum",
+      "areaIds": [
+        "fortune-river",
+        "crystal-caverns",
+        "overgrown-caves"
+      ]
     },
     {
       "id": "nautilus-shell",
@@ -5665,8 +7473,9 @@
       "boosts": {
         "capacity": 0.3
       },
-      "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Nautilus_Shell"
+      "isLimited": true,
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Nautilus_Shell",
+      "areaIds": []
     },
     {
       "id": "palladium",
@@ -5677,7 +7486,13 @@
         "sell_boost": 0.3
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Palladium"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Palladium",
+      "areaIds": [
+        "fortune-river",
+        "crystal-caverns",
+        "snowy-mountains",
+        "meteor-valley"
+      ]
     },
     {
       "id": "peppermint-prism",
@@ -5688,7 +7503,8 @@
         "modifier_boost": 0.3
       },
       "isLimited": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Peppermint_Prism"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Peppermint_Prism",
+      "areaIds": []
     },
     {
       "id": "rose-gold",
@@ -5699,7 +7515,15 @@
         "shake_strength": 0.3
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Rose_Gold"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Rose_Gold",
+      "areaIds": [
+        "rubble-creek",
+        "fortune-river",
+        "caldera-park",
+        "magma-furnace",
+        "overgrown-caves",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "specterite",
@@ -5710,7 +7534,11 @@
         "shake_speed": 0.3
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Specterite"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Specterite",
+      "areaIds": [
+        "overgrown-caves",
+        "swamp-marsh"
+      ]
     },
     {
       "id": "starshine",
@@ -5722,7 +7550,13 @@
         "shake_speed": 0.15
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Starshine"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Starshine",
+      "areaIds": [
+        "crystal-caverns",
+        "overgrown-caves",
+        "swamp-marsh",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "tourmaline",
@@ -5733,7 +7567,10 @@
         "sell_boost": 0.3
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Tourmaline"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Tourmaline",
+      "areaIds": [
+        "snowy-mountains"
+      ]
     },
     {
       "id": "uranium",
@@ -5744,7 +7581,12 @@
         "modifier_boost": 0.3
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Uranium"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Uranium",
+      "areaIds": [
+        "fortune-river",
+        "crystal-caverns",
+        "magma-furnace"
+      ]
     },
     {
       "id": "volcanic-key",
@@ -5755,7 +7597,10 @@
         "size_boost": 0.21
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Volcanic_Key"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Volcanic_Key",
+      "areaIds": [
+        "magma-furnace"
+      ]
     },
     {
       "id": "radium",
@@ -5766,7 +7611,12 @@
         "modifier_boost": 0.3
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Radium"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Radium",
+      "areaIds": [
+        "caldera-park",
+        "meteor-valley",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "aetherium",
@@ -5777,7 +7627,11 @@
         "dig_speed": 0.5
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Aetherium"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Aetherium",
+      "areaIds": [
+        "meteor-valley",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "agate",
@@ -5788,7 +7642,10 @@
         "sell_boost": 0.5
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Agate"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Agate",
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "chrysoberyl",
@@ -5799,7 +7656,11 @@
         "luck": 0.5
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Chrysoberyl"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Chrysoberyl",
+      "areaIds": [
+        "overgrown-caves",
+        "swamp-marsh"
+      ]
     },
     {
       "id": "flarebloom",
@@ -5811,7 +7672,11 @@
         "size_boost": -0.5
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Flarebloom"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Flarebloom",
+      "areaIds": [
+        "caldera-park",
+        "magma-furnace"
+      ]
     },
     {
       "id": "frostshard",
@@ -5822,7 +7687,10 @@
         "dig_strength": 0.5
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Frostshard"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Frostshard",
+      "areaIds": [
+        "snowy-mountains"
+      ]
     },
     {
       "id": "inferlume",
@@ -5833,7 +7701,14 @@
         "luck": 0.5
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Inferlume"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Inferlume",
+      "areaIds": [
+        "fortune-river",
+        "crystal-caverns",
+        "caldera-park",
+        "magma-furnace",
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "mythril",
@@ -5844,7 +7719,12 @@
         "shake_strength": 0.5
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mythril"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Mythril",
+      "areaIds": [
+        "snowy-mountains",
+        "overgrown-caves",
+        "swamp-marsh"
+      ]
     },
     {
       "id": "painite",
@@ -5855,7 +7735,13 @@
         "size_boost": 0.35
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Painite"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Painite",
+      "areaIds": [
+        "fortune-river",
+        "caldera-park",
+        "magma-furnace",
+        "overgrown-caves"
+      ]
     },
     {
       "id": "pink-diamond",
@@ -5866,7 +7752,12 @@
         "luck": 0.5
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Pink_Diamond"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Pink_Diamond",
+      "areaIds": [
+        "rubble-creek",
+        "fortune-river",
+        "caldera-park"
+      ]
     },
     {
       "id": "prismara",
@@ -5880,7 +7771,11 @@
         "shake_strength": 0.25
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Prismara"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Prismara",
+      "areaIds": [
+        "crystal-caverns",
+        "overgrown-caves"
+      ]
     },
     {
       "id": "radiant-gold",
@@ -5891,7 +7786,11 @@
         "sell_boost": 0.5
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Radiant_Gold"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Radiant_Gold",
+      "areaIds": [
+        "overgrown-caves",
+        "swamp-marsh"
+      ]
     },
     {
       "id": "red-beryl",
@@ -5902,7 +7801,11 @@
         "size_boost": 0.35
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Red_Beryl"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Red_Beryl",
+      "areaIds": [
+        "swamp-marsh",
+        "meteor-valley"
+      ]
     },
     {
       "id": "sky-iron",
@@ -5914,7 +7817,10 @@
         "dig_strength": 0.3
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Sky_Iron"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Sky_Iron",
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "star-garnet",
@@ -5925,7 +7831,11 @@
         "size_boost": 0.35
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Star_Garnet"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Star_Garnet",
+      "areaIds": [
+        "swamp-marsh",
+        "meteor-valley"
+      ]
     },
     {
       "id": "sunstone",
@@ -5936,7 +7846,10 @@
         "sell_boost": 0.5
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Sunstone"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Sunstone",
+      "areaIds": [
+        "meteor-valley"
+      ]
     },
     {
       "id": "ushabti",
@@ -5947,7 +7860,10 @@
         "dig_speed": 0.5
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Ushabti"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Ushabti",
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "volcanic-core",
@@ -5959,7 +7875,10 @@
         "size_boost": 0.2
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Volcanic_Core"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Volcanic_Core",
+      "areaIds": [
+        "magma-furnace"
+      ]
     },
     {
       "id": "vortessence",
@@ -5970,7 +7889,14 @@
         "capacity": 0.5
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Vortessence"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Vortessence",
+      "areaIds": [
+        "fortune-river",
+        "crystal-caverns",
+        "caldera-park",
+        "snowy-mountains",
+        "meteor-valley"
+      ]
     },
     {
       "id": "adamantine",
@@ -5981,7 +7907,10 @@
         "modifier_boost": 0.8
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Adamantine"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Adamantine",
+      "areaIds": [
+        "overgrown-caves"
+      ]
     },
     {
       "id": "astral-spore",
@@ -5992,7 +7921,10 @@
         "dig_speed": 0.8
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Astral_Spore"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Astral_Spore",
+      "areaIds": [
+        "swamp-marsh"
+      ]
     },
     {
       "id": "bloodstone",
@@ -6003,7 +7935,10 @@
         "size_boost": 0.56
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Bloodstone"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Bloodstone",
+      "areaIds": [
+        "swamp-marsh"
+      ]
     },
     {
       "id": "celestium",
@@ -6015,7 +7950,10 @@
         "shake_speed": 0.48
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Celestium"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Celestium",
+      "areaIds": [
+        "meteor-valley"
+      ]
     },
     {
       "id": "cryonic-artifact",
@@ -6029,7 +7967,10 @@
         "shake_speed": -0.8
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Cryonic_Artifact"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Cryonic_Artifact",
+      "areaIds": [
+        "snowy-mountains"
+      ]
     },
     {
       "id": "dinosaur-skull",
@@ -6041,7 +7982,10 @@
         "size_boost": 0.32
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Dinosaur_Skull"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Dinosaur_Skull",
+      "areaIds": [
+        "magma-furnace"
+      ]
     },
     {
       "id": "eternal-lotus",
@@ -6053,7 +7997,10 @@
         "modifier_boost": 0.56
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Eternal_Lotus"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Eternal_Lotus",
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "eternium",
@@ -6066,7 +8013,10 @@
         "shake_speed": 0.32
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Eternium"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Eternium",
+      "areaIds": [
+        "swamp-marsh"
+      ]
     },
     {
       "id": "eye-of-the-sands",
@@ -6077,7 +8027,10 @@
         "sell_boost": 0.88
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Eye_of_the_Sands"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Eye_of_the_Sands",
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "feather-of-maat",
@@ -6096,7 +8049,10 @@
         "size_boost": 0.24
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Feather_of_Ma'at"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Feather_of_Ma'at",
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "forgotten-totem",
@@ -6106,8 +8062,9 @@
       "boosts": {
         "sell_boost": 0.8
       },
-      "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Forgotten_Totem"
+      "isLimited": true,
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Forgotten_Totem",
+      "areaIds": []
     },
     {
       "id": "key-of-life",
@@ -6118,7 +8075,10 @@
         "luck": 0.88
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Key_of_Life"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Key_of_Life",
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "moonspire",
@@ -6130,8 +8090,9 @@
         "shake_speed": 0.32,
         "walkspeed": 0.32
       },
-      "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Moonspire"
+      "isLimited": true,
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Moonspire",
+      "areaIds": []
     },
     {
       "id": "north-star",
@@ -6145,7 +8106,8 @@
         "shake_speed": 0.2
       },
       "isLimited": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/North_Star"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/North_Star",
+      "areaIds": []
     },
     {
       "id": "pumpkin-soul",
@@ -6156,7 +8118,8 @@
         "size_boost": 0.56
       },
       "isLimited": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Pumpkin_Soul"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Pumpkin_Soul",
+      "areaIds": []
     },
     {
       "id": "singularium",
@@ -6168,7 +8131,10 @@
         "size_boost": 0.48
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Singularium"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Singularium",
+      "areaIds": [
+        "meteor-valley"
+      ]
     },
     {
       "id": "solarium",
@@ -6179,7 +8145,10 @@
         "size_boost": 0.64
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Solarium"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Solarium",
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "starpiercer",
@@ -6191,7 +8160,10 @@
         "shake_strength": 0.48
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Starpiercer"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Starpiercer",
+      "areaIds": [
+        "meteor-valley"
+      ]
     },
     {
       "id": "umbrite",
@@ -6203,7 +8175,10 @@
         "shake_speed": 0.4
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Umbrite"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Umbrite",
+      "areaIds": [
+        "overgrown-caves"
+      ]
     },
     {
       "id": "vineheart",
@@ -6214,7 +8189,10 @@
         "luck": 0.8
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Vineheart"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Vineheart",
+      "areaIds": [
+        "overgrown-caves"
+      ]
     },
     {
       "id": "voidstone",
@@ -6226,7 +8204,10 @@
         "capacity": 0.4
       },
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Voidstone"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Voidstone",
+      "areaIds": [
+        "the-void"
+      ]
     }
   ],
   "museumModifiers": [
@@ -6595,7 +8576,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "overgrown-caves"
+      ]
     },
     {
       "id": "annihilation-i",
@@ -6606,7 +8590,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "overgrown-caves"
+      ]
     },
     {
       "id": "annihilation-ii",
@@ -6617,7 +8604,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "swamp-marsh"
+      ]
     },
     {
       "id": "annihilation-iii",
@@ -6628,7 +8618,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "meteor-valley"
+      ]
     },
     {
       "id": "bunny",
@@ -6639,7 +8632,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "meteor-valley"
+      ]
     },
     {
       "id": "critical-i",
@@ -6650,7 +8646,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "fortune-river"
+      ]
     },
     {
       "id": "critical-ii",
@@ -6661,7 +8660,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "caldera-park"
+      ]
     },
     {
       "id": "discovery",
@@ -6672,7 +8674,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "caldera-park"
+      ]
     },
     {
       "id": "eternity",
@@ -6683,7 +8688,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "swamp-marsh"
+      ]
     },
     {
       "id": "equalizer",
@@ -6694,7 +8702,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "fortune-river"
+      ]
     },
     {
       "id": "explorer",
@@ -6705,7 +8716,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "fortune-river"
+      ]
     },
     {
       "id": "mountain-climber",
@@ -6716,7 +8730,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "snowy-mountains"
+      ]
     },
     {
       "id": "purity",
@@ -6727,7 +8744,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "crystal-caverns"
+      ]
     },
     {
       "id": "seekers-mark",
@@ -6738,7 +8758,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "singularity-i",
@@ -6749,7 +8772,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "swamp-marsh"
+      ]
     },
     {
       "id": "singularity-ii",
@@ -6760,7 +8786,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "the-void"
+      ]
     },
     {
       "id": "solitude",
@@ -6771,7 +8800,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "caldera-park"
+      ]
     },
     {
       "id": "speed-i",
@@ -6782,7 +8814,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "rubble-creek"
+      ]
     },
     {
       "id": "summit-seeker",
@@ -6793,7 +8828,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "snowy-mountains"
+      ]
     },
     {
       "id": "sunblessed",
@@ -6804,7 +8842,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "crystal-caverns"
+      ]
     },
     {
       "id": "veteran",
@@ -6815,7 +8856,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "volcanic",
@@ -6826,7 +8870,10 @@
       "boosts": {},
       "flatStats": {},
       "condition": "utility",
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Runes",
+      "areaIds": [
+        "magma-furnace"
+      ]
     }
   ],
   "trinkets": [
@@ -6838,7 +8885,10 @@
       "obtainment": "Complete the Brewing Trouble quest for the Desert Alchemist.",
       "location": "Sunscorched Desert",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Trinkets"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Trinkets",
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "beach-umbrella",
@@ -6849,7 +8899,8 @@
       "location": "Seashell Isle",
       "isLimited": false,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Trinkets",
-      "flatLuckEstimate": 250
+      "flatLuckEstimate": 250,
+      "areaIds": []
     },
     {
       "id": "duplicator",
@@ -6859,7 +8910,10 @@
       "obtainment": "Repair the Broken Device behind the house in Meteor Valley. Must have Crafting Mastery 5.",
       "location": "Starfall River",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Trinkets"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Trinkets",
+      "areaIds": [
+        "meteor-valley"
+      ]
     },
     {
       "id": "embalmers-salt",
@@ -6872,7 +8926,10 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Trinkets",
       "boosts": {
         "sell_boost": 1
-      }
+      },
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "golden-chalice",
@@ -6882,7 +8939,10 @@
       "obtainment": "Dig at the red X in the Delta. Must have Treasure Mastery 5.",
       "location": "Fortune River Delta",
       "isLimited": false,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Trinkets"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Trinkets",
+      "areaIds": [
+        "fortune-river"
+      ]
     },
     {
       "id": "mass-reactor",
@@ -6893,7 +8953,10 @@
       "location": "Rotwood Swamp",
       "isLimited": false,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Trinkets",
-      "flatLuckEstimate": 250
+      "flatLuckEstimate": 250,
+      "areaIds": [
+        "swamp-marsh"
+      ]
     },
     {
       "id": "nomads-compass",
@@ -6906,7 +8969,10 @@
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Trinkets",
       "boosts": {
         "luck": 0.9
-      }
+      },
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "senet-die",
@@ -6917,7 +8983,10 @@
       "location": "Sunscorched Desert",
       "isLimited": false,
       "wikiUrl": "https://prospecting.miraheze.org/wiki/Trinkets",
-      "avgLuckMultiplier": 1.5
+      "avgLuckMultiplier": 1.5,
+      "areaIds": [
+        "sunscorched-desert"
+      ]
     },
     {
       "id": "tombstone",
@@ -6927,7 +8996,8 @@
       "obtainment": "1,000 Candy Candy next to the pan & shovel mentioned in the description",
       "location": "Haunted Creek",
       "isLimited": true,
-      "wikiUrl": "https://prospecting.miraheze.org/wiki/Trinkets"
+      "wikiUrl": "https://prospecting.miraheze.org/wiki/Trinkets",
+      "areaIds": []
     }
   ],
   "potions": [
@@ -7281,7 +9351,10 @@
       "flatStats": {},
       "boosts": {
         "sell_boost": 0.2
-      }
+      },
+      "areaIds": [
+        "rubble-creek"
+      ]
     },
     {
       "id": "lighthouse-blessing",
@@ -7291,7 +9364,10 @@
       "flatStats": {
         "luck": 3
       },
-      "boosts": {}
+      "boosts": {},
+      "areaIds": [
+        "fortune-river"
+      ]
     },
     {
       "id": "ancient-blessing",
@@ -7301,7 +9377,10 @@
       "flatStats": {
         "luck": 5
       },
-      "boosts": {}
+      "boosts": {},
+      "areaIds": [
+        "crystal-caverns"
+      ]
     },
     {
       "id": "blessing-of-the-spirits",
@@ -7311,7 +9390,10 @@
       "flatStats": {
         "luck": 50
       },
-      "boosts": {}
+      "boosts": {},
+      "areaIds": [
+        "overgrown-caves"
+      ]
     },
     {
       "id": "daily-login-experience",
@@ -7321,7 +9403,8 @@
       "flatStats": {
         "luck": 15
       },
-      "boosts": {}
+      "boosts": {},
+      "areaIds": []
     },
     {
       "id": "mvp-prospector",
@@ -7332,7 +9415,8 @@
       "boosts": {
         "luck": 0.2
       },
-      "isMvp": true
+      "isMvp": true,
+      "areaIds": []
     },
     {
       "id": "mvp-economist",
@@ -7343,7 +9427,8 @@
       "boosts": {
         "sell_boost": 0.3
       },
-      "isMvp": true
+      "isMvp": true,
+      "areaIds": []
     },
     {
       "id": "mvp-event-planner",
@@ -7354,7 +9439,8 @@
       "boosts": {
         "luck": 0.05
       },
-      "isMvp": true
+      "isMvp": true,
+      "areaIds": []
     }
   ]
 }

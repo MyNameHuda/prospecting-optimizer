@@ -30,7 +30,241 @@ const PAGES_TO_FETCH = [
   "Permanent Buffs",
   "MVP",
   "Shard Merchant",
+  "Minerals",
+  "Blueprint",
 ];
+
+const AREA_STAGE_ORDER = [
+  "rubble-creek",
+  "fortune-river",
+  "crystal-caverns",
+  "caldera-park",
+  "magma-furnace",
+  "snowy-mountains",
+  "overgrown-caves",
+  "swamp-marsh",
+  "meteor-valley",
+  "sunscorched-desert",
+  "the-void",
+];
+
+const LOCATION_PHRASE_TO_AREA = [
+  ["pharaoh's tomb", "sunscorched-desert"],
+  ["lifespring oasis", "sunscorched-desert"],
+  ["mystic floodplains", "sunscorched-desert"],
+  ["sandstone stream", "sunscorched-desert"],
+  ["sunscorched desert", "sunscorched-desert"],
+  ["resting traveler", "sunscorched-desert"],
+  ["craftsman", "sunscorched-desert"],
+  ["astral caverns", "meteor-valley"],
+  ["starfall river", "meteor-valley"],
+  ["meteor valley", "meteor-valley"],
+  ["meteor falls", "meteor-valley"],
+  ["timelocked sanctuary", "swamp-marsh"],
+  ["fungal marsh", "swamp-marsh"],
+  ["rotwood swamp", "swamp-marsh"],
+  ["abyssal depths", "overgrown-caves"],
+  ["abyssal depth", "overgrown-caves"],
+  ["enchanted ruins", "overgrown-caves"],
+  ["deeproot spring", "overgrown-caves"],
+  ["overgrown grotto", "overgrown-caves"],
+  ["frozen peak", "snowy-mountains"],
+  ["frostbite waterfall", "snowy-mountains"],
+  ["frostbitten path", "snowy-mountains"],
+  ["frostbite river", "snowy-mountains"],
+  ["snowy shores", "snowy-mountains"],
+  ["snowy mountain", "snowy-mountains"],
+  ["infernal heart", "magma-furnace"],
+  ["the magma furnace", "magma-furnace"],
+  ["magma furnace", "magma-furnace"],
+  ["volcano", "magma-furnace"],
+  ["ancient ruins", "caldera-park"],
+  ["waterfall temple", "caldera-park"],
+  ["windswept beach", "caldera-park"],
+  ["volcanic springs", "caldera-park"],
+  ["volcanic sands", "caldera-park"],
+  ["caldera island", "caldera-park"],
+  ["caldera park", "caldera-park"],
+  ["azuralite oasis", "crystal-caverns"],
+  ["crystal cavern river", "crystal-caverns"],
+  ["crystal caverns", "crystal-caverns"],
+  ["botanist", "crystal-caverns"],
+  ["fortune river delta", "fortune-river"],
+  ["sunset beach", "fortune-river"],
+  ["fortune river", "fortune-river"],
+  ["rubble creek deposits", "rubble-creek"],
+  ["rubble creek sands", "rubble-creek"],
+  ["rubble creek", "rubble-creek"],
+  ["the void", "the-void"],
+  ["interdimensional traveler", "the-void"],
+];
+
+function extractAreasFromText(text) {
+  if (!text) return [];
+  const lower = String(text).toLowerCase();
+  const found = new Set();
+  for (const [phrase, areaId] of LOCATION_PHRASE_TO_AREA) {
+    if (lower.includes(phrase)) {
+      found.add(areaId);
+    }
+  }
+  return AREA_STAGE_ORDER.filter((id) => found.has(id));
+}
+
+function parseMineralAreas(wiki) {
+  const map = new Map();
+  if (!wiki) return map;
+  const blocks = wiki.split("{{Mineral row slim").slice(1);
+  for (const b of blocks) {
+    const end = b.indexOf("\n}}");
+    const chunk = end > 0 ? b.slice(0, end) : b.slice(0, 700);
+    const nameM = chunk.match(/\|\s*name\s*=\s*([^\n]+)/);
+    const locM = chunk.match(/\|\s*locations\s*=\s*([^\n]+)/);
+    if (!nameM) continue;
+    const name = cleanWikiText(nameM[1]).toLowerCase();
+    const areas = new Set();
+    if (locM) {
+      // Match both {{Location}} templates and [[Location]] wikilinks
+      for (const m of locM[1].matchAll(/(?:\{\{|\[{2})([^}|[\]]+)(?:\}\}|\]{2})/g)) {
+        for (const a of extractAreasFromText(m[1])) {
+          areas.add(a);
+        }
+      }
+    }
+    map.set(
+      name,
+      AREA_STAGE_ORDER.filter((id) => areas.has(id))
+    );
+  }
+  return map;
+}
+
+function parseBlueprintAreas(wiki) {
+  const map = new Map();
+  if (!wiki) return map;
+  const tabs = wiki.split(/\|-\|\s*/);
+  for (const t of tabs) {
+    const m = t.match(/^([^=\n]+?)\s+Blueprint\s*=/i);
+    if (!m) continue;
+    const equipId = slugify(m[1].trim());
+    const head = t.slice(0, 500);
+    // Skip seasonal event shops (Haunted Creek, Easter, Seashell Isle)
+    if (/haunted creek|easter event|seashell isle|north pole/i.test(head)) {
+      continue;
+    }
+    const areas = extractAreasFromText(head);
+    if (areas.length > 0) {
+      map.set(equipId, areas[0]);
+    }
+  }
+  return map;
+}
+
+function enrichProgressionAreas({
+  pans,
+  shovels,
+  equipment,
+  museumOres,
+  runes,
+  trinkets,
+  permanentBuffs,
+  mineralAreas,
+  blueprintAreas,
+}) {
+  const stageIdx = (a) => AREA_STAGE_ORDER.indexOf(a);
+  const mineralNamesDesc = [...mineralAreas.keys()].sort(
+    (a, b) => b.length - a.length
+  );
+
+  for (const p of pans) {
+    if (/upon joining/i.test(p.location)) {
+      p.areaIds = [];
+    } else if (/the void/i.test(p.location)) {
+      p.areaIds = ["the-void"];
+    } else if (p.isLimited) {
+      p.areaIds = [];
+    } else {
+      p.areaIds = extractAreasFromText(p.location);
+    }
+  }
+
+  for (const s of shovels) {
+    if (/upon joining/i.test(s.location)) {
+      s.areaIds = [];
+    } else if (/the void/i.test(s.location)) {
+      s.areaIds = ["the-void"];
+    } else if (s.isLimited) {
+      s.areaIds = [];
+    } else {
+      s.areaIds = extractAreasFromText(s.location);
+    }
+  }
+
+  for (const o of museumOres) {
+    const areas = mineralAreas.get(o.name.toLowerCase()) || [];
+    o.areaIds = areas;
+    // Ores that only spawn in seasonal event areas (Seashell Beach, Haunted Creek, North Pole)
+    if (areas.length === 0) {
+      o.isLimited = true;
+    }
+  }
+
+  for (const r of runes) {
+    r.areaIds = extractAreasFromText(r.location);
+  }
+
+  for (const tr of trinkets) {
+    if (tr.isLimited || /seashell isle/i.test(tr.location)) {
+      tr.areaIds = [];
+    } else {
+      tr.areaIds = extractAreasFromText(`${tr.location} ${tr.obtainment}`);
+    }
+  }
+
+  for (const pb of permanentBuffs) {
+    if (pb.isMvp || /daily login/i.test(pb.source)) {
+      pb.areaIds = [];
+    } else {
+      pb.areaIds = extractAreasFromText(pb.source);
+    }
+  }
+
+  for (const eq of equipment) {
+    const bpArea = blueprintAreas.get(eq.id);
+    if (bpArea) {
+      eq.blueprintAreaId = bpArea;
+    }
+
+    let rem = `${eq.recipeText || ""} ${eq.catalyst || ""}`.toLowerCase();
+    const requiredIngredientAreas = [];
+    for (const mn of mineralNamesDesc) {
+      const escaped = mn.replace(/[.*+?^$|()[\]{}\\]/g, "\\$&");
+      const re = new RegExp(`(^|[^a-z])${escaped}($|[^a-z])`, "g");
+      if (re.test(rem)) {
+        const areas = mineralAreas.get(mn) || [];
+        if (areas.length > 0) {
+          requiredIngredientAreas.push(areas);
+        }
+        rem = rem.replace(re, " ");
+      }
+    }
+    eq.requiredIngredientAreas = requiredIngredientAreas;
+
+    // Derive earliest linear progression area for clean UI badges
+    let minStage = bpArea && bpArea !== "the-void" ? stageIdx(bpArea) : 0;
+    let needsVoid = bpArea === "the-void";
+    for (const opts of requiredIngredientAreas) {
+      const regular = opts.filter((a) => a !== "the-void");
+      if (regular.length === 0 && opts.includes("the-void")) {
+        needsVoid = true;
+        continue;
+      }
+      const earliest = Math.min(...regular.map(stageIdx).filter((i) => i >= 0));
+      if (earliest > minStage) minStage = earliest;
+    }
+    eq.minAreaId = needsVoid ? "the-void" : AREA_STAGE_ORDER[minStage];
+  }
+}
 
 function slugify(name) {
   return String(name)
@@ -1158,6 +1392,20 @@ async function main() {
   const trinkets = parseTrinkets(pages["Trinkets"] || "");
   const potions = parsePotions(pages["Potions"] || "");
   const { totems, permanentBuffs } = buildTotemsAndPermanentBuffs();
+  const mineralAreas = parseMineralAreas(pages["Minerals"] || "");
+  const blueprintAreas = parseBlueprintAreas(pages["Blueprint"] || "");
+
+  enrichProgressionAreas({
+    pans,
+    shovels,
+    equipment,
+    museumOres: museum.ores,
+    runes,
+    trinkets,
+    permanentBuffs,
+    mineralAreas,
+    blueprintAreas,
+  });
 
   const dataset = {
     syncedAt: new Date().toISOString(),

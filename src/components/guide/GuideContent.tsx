@@ -15,6 +15,7 @@ import {
   GitCompareArrows,
   Layers,
   Lock,
+  MapPin,
   PackageCheck,
   Play,
   Sliders,
@@ -296,11 +297,54 @@ export function GuideContent({ summary }: { summary: DatasetSummary }) {
         </div>
       </section>
 
-      {/* SECTION 3: GEAR & RING RULES */}
+      {/* SECTION 3: GEAR, AREA PROGRESSION & RING RULES */}
       <section id="rules" className="scroll-mt-20 space-y-3">
         <h2 className="font-display text-base font-bold text-[#f4f6fa] sm:text-lg">
-          {isId ? "3. Aturan Gear, Slot Ring & Inventaris" : "3. Gear Rules, Ring Slots & Inventory"}
+          {isId
+            ? "3. Filter Area Terbuka (Pemula → Endgame), Aturan Gear & Inventaris"
+            : "3. Unlocked Area Progression (Starter → Endgame), Gear Rules & Inventory"}
         </h2>
+
+        {/* Dedicated Unlocked Areas Callout with 1-Click Progression Demos */}
+        <div className="rounded-xl border border-[#e5a93b]/40 bg-[#171510] p-4">
+          <div className="flex flex-col justify-between gap-3 lg:flex-row lg:items-center">
+            <div className="max-w-2xl">
+              <div className="inline-flex items-center gap-1.5 font-mono text-[11px] font-bold uppercase text-[#e5a93b]">
+                <MapPin className="h-3.5 w-3.5" />
+                {isId ? "Fitur Progres Area (Pemula s/d Endgame)" : "Area Progression Filter (Starter → Endgame)"}
+              </div>
+              <p className="mt-1.5 text-xs leading-relaxed text-[#d8ccb5]">
+                {isId
+                  ? 'Pilih area terjauh yang sudah kamu buka di baris "Area Terbuka" (atau klik "Pilih Manual" untuk centang area tertentu termasuk The Void). Mesin otomatis hanya memakai Pan, Shovel, resep Equipment yang mineral & blueprint-nya ada di area tersebut, Ore Museum, Rune, Trinket, serta batas sistem asli game (Pan Enchant di Fortune River, Shovel Enchant di Crystal Caverns, 6★ Forge di Magma Furnace, Mutasi di Frozen Peak).'
+                  : 'Select your furthest unlocked area in the "Unlocked Areas" bar (or open "Custom Areas" to check off specific zones including The Void). The solver strictly uses Pans, Shovels, craftable Equipment whose recipe minerals & blueprints exist there, Museum Ores, Runes, Trinkets, and real system unlock milestones (Pan Enchant @ Fortune River, Shovel Enchant @ Crystal Caverns, 6★ Forge @ Magma Furnace, Mutations @ Frozen Peak).'}
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-2 lg:shrink-0">
+              <Link
+                href="/?area=rubble-creek&limited=0"
+                className="inline-flex min-h-[36px] items-center gap-1 rounded-lg border border-[#e5a93b]/50 bg-[#241f15] px-3 py-1.5 text-xs font-semibold text-[#e5a93b] transition hover:bg-[#e5a93b] hover:text-[#0b0d12] sm:min-h-0"
+              >
+                {isId ? "Coba Pemula (Rubble Creek)" : "Try Starter (Rubble Creek)"}
+                <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
+              <Link
+                href="/?area=caldera-park&limited=0"
+                className="inline-flex min-h-[36px] items-center gap-1 rounded-lg border border-[#343b52] bg-[#181c27] px-3 py-1.5 text-xs font-semibold text-[#f4f6fa] transition hover:border-[#e5a93b] sm:min-h-0"
+              >
+                {isId ? "Mid-Game (Caldera)" : "Mid-Game (Caldera)"}
+                <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
+              <Link
+                href="/?area=snowy-mountains&limited=0"
+                className="inline-flex min-h-[36px] items-center gap-1 rounded-lg border border-[#343b52] bg-[#181c27] px-3 py-1.5 text-xs font-semibold text-[#f4f6fa] transition hover:border-[#e5a93b] sm:min-h-0"
+              >
+                {isId ? "Late (Frozen Peak)" : "Late (Frozen Peak)"}
+                <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
+            </div>
+          </div>
+        </div>
+
         <div className="surface-card rounded-xl p-4 sm:p-5">
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {[

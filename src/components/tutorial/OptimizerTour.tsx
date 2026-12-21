@@ -42,11 +42,27 @@ const TOUR_STEPS: TourStepDef[] = [
     },
   },
   {
+    id: "areas",
+    selectors: ['[data-tour="areas"]'],
+    title: {
+      en: "2. Filter by Your Unlocked Areas (Starter → Endgame)",
+      id: "2. Pilih Area yang Sudah Terbuka (Pemula → Endgame)",
+    },
+    body: {
+      en: "New or mid-game player? Pick your furthest unlocked area (e.g. Rubble Creek, Crystal Caverns, Caldera Park, or Frozen Peak) — or click Custom Areas to check off exact areas. Every Pan, Shovel, Ring recipe, Museum Ore, Rune, and system unlock automatically matches your real progress!",
+      id: "Pemain baru atau mid-game? Pilih area terjauh yang sudah terbuka (misal Rubble Creek, Crystal Caverns, Caldera Park, atau Frozen Peak) — atau klik Pilih Manual. Semua Pan, Shovel, resep Ring, Ore Museum, Rune, dan batas sistem (Enchant / 6★ / Mutasi) otomatis menyesuaikan progres aslimu!",
+    },
+    tip: {
+      en: "Stage 1 (Rubble Creek) recommends beginner-only gear; Stage 5 unlocks 6★ Forge; Stage 6 unlocks Frozen Peak Mutations.",
+      id: "Area 1 (Rubble Creek) hanya merekomendasikan gear pemula; Area 5 membuka Forge 6★; Area 6 membuka Mutasi Frozen Peak.",
+    },
+  },
+  {
     id: "rules",
     selectors: ['[data-tour="rules"]'],
     title: {
-      en: "2. Set Ring Slots, Quality Tier & Account Rules",
-      id: "2. Atur Slot Ring, Quality Tier & Aturan Akun",
+      en: "3. Set Ring Slots, Quality Tier & Account Rules",
+      id: "3. Atur Slot Ring, Quality Tier & Aturan Akun",
     },
     body: {
       en: "Match your in-game Ring Slots (4–8) and crafting Quality (1★ to 6★ Merged). Toggle Duplicate Rings, Mutations, or Limited Items — or tap Inventory to restrict results strictly to items you already own.",
@@ -61,8 +77,8 @@ const TOUR_STEPS: TourStepDef[] = [
     id: "top5",
     selectors: ['[data-tour="top5"]'],
     title: {
-      en: "3. Compare the Top 5 Recommendations",
-      id: "3. Pilih dari Top 5 Rekomendasi Build",
+      en: "4. Compare the Top 5 Recommendations",
+      id: "4. Pilih dari Top 5 Rekomendasi Build",
     },
     body: {
       en: "The engine generates 5 distinct optimal combinations (#1 Optimal Meta, #2 Unique Rings Only, and strong alternatives) showing your target stat, Pan + Enchant, estimated cash cost, and digs per pan.",
@@ -77,8 +93,8 @@ const TOUR_STEPS: TourStepDef[] = [
     id: "loadout",
     selectors: ['[data-tour="loadout"]'],
     title: {
-      en: "4. Pin Slots, Swap Gear & Inspect Museum 18",
-      id: "4. Kunci (Pin) Item, Edit Manual & Cek Museum 18",
+      en: "5. Pin Slots, Swap Gear & Inspect Museum 18",
+      id: "5. Kunci (Pin) Item, Edit Manual & Cek Museum 18",
     },
     body: {
       en: 'Swap any Pan, Shovel, Enchant, Ring, or Mutation manually to test ideas live. Click "Pin" on any item to lock it so the optimizer auto-fills all other slots around it. Switch tabs for Museum 18, Compare A vs B, and Saved Presets.',
@@ -93,8 +109,8 @@ const TOUR_STEPS: TourStepDef[] = [
     id: "stats",
     selectors: ['[data-tour="stats-desktop"]', '[data-tour="stats-mobile"]'],
     title: {
-      en: "5. Read Live Settings → Stats & Export",
-      id: "5. Baca Panel Settings → Stats & Salin Discord",
+      en: "6. Read Live Settings → Stats & Export",
+      id: "6. Baca Panel Settings → Stats & Salin Discord",
     },
     body: {
       en: "Numbers match in-game Settings → Stats in Total (Base) format following Miraheze's Golden Rule. Tap any stat row to expand every source, check Dig Cliff / Shake Speed warnings, or copy a clean summary for Discord.",
@@ -109,8 +125,8 @@ const TOUR_STEPS: TourStepDef[] = [
     id: "guide",
     selectors: ['[data-tour="tour-trigger"]'],
     title: {
-      en: "6. Need Deep Formulas or Examples? Open the Guide",
-      id: "6. Butuh Penjelasan Rumus & FAQ? Buka Panduan",
+      en: "7. Need Deep Formulas or Examples? Open the Guide",
+      id: "7. Butuh Penjelasan Rumus & FAQ? Buka Panduan",
     },
     body: {
       en: "You're ready to optimize! Re-open this interactive tour anytime using the Tour button, or visit the full Guide page for mode walkthroughs, Golden Rule math, and frequently asked questions.",

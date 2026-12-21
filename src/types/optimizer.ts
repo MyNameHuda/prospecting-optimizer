@@ -1,5 +1,18 @@
 export type Locale = "en" | "id";
 
+export type ProgressionAreaId =
+  | "rubble-creek"
+  | "fortune-river"
+  | "crystal-caverns"
+  | "caldera-park"
+  | "magma-furnace"
+  | "snowy-mountains"
+  | "overgrown-caves"
+  | "swamp-marsh"
+  | "meteor-valley"
+  | "sunscorched-desert"
+  | "the-void";
+
 export type RarityTier =
   | "common"
   | "uncommon"
@@ -60,6 +73,7 @@ export interface PanData {
   passiveBoosts: Partial<Record<CoreStatKey, number>>; // Additive decimal boosts (e.g. Nebula 1.1x Luck -> +0.10)
   totemResonancePct?: number; // e.g. Nebula Pan increased totem buffs
   location: string;
+  areaIds?: ProgressionAreaId[];
   isLimited: boolean;
   wikiUrl: string;
 }
@@ -77,6 +91,7 @@ export interface ShovelData {
   passiveBoosts: Partial<Record<CoreStatKey, number>>; // e.g. Starcrusher +0.10 luck
   totemResonancePct?: number; // Starcrusher +25% buffs from Totems
   location: string;
+  areaIds?: ProgressionAreaId[];
   isLimited: boolean;
   wikiUrl: string;
 }
@@ -93,6 +108,9 @@ export interface EquipmentData {
   recipeText: string;
   catalyst?: string;
   requiresBlueprint: boolean;
+  blueprintAreaId?: ProgressionAreaId;
+  requiredIngredientAreas?: ProgressionAreaId[][];
+  minAreaId?: ProgressionAreaId;
   isLimited: boolean;
   maxCopies: number; // 1 for "ONLY ONE CAN BE WORN" rings (Ring of the Stars, Ring of Ra); 8 otherwise
   stats: Partial<Record<AllStatKey, StatRange>>;
@@ -148,6 +166,7 @@ export interface MuseumOreData {
   minWeightKg: number;
   /** Additive decimal boosts (e.g. 0.48 means +48% -> +0.48 to the stat's Boosts pile) */
   boosts: Partial<Record<AllStatKey, number>>;
+  areaIds?: ProgressionAreaId[];
   isLimited: boolean;
   wikiUrl: string;
 }
@@ -173,6 +192,7 @@ export interface RuneData {
   color: string;
   description: string;
   location: string;
+  areaIds?: ProgressionAreaId[];
   /** Additive decimal boosts */
   boosts: Partial<Record<CoreStatKey, number>>;
   flatStats: StatMap;
@@ -192,6 +212,7 @@ export interface TrinketData {
   perkText: string;
   obtainment: string;
   location: string;
+  areaIds?: ProgressionAreaId[];
   isLimited: boolean;
   /** Quantifiable buff when active */
   boosts?: Partial<Record<CoreStatKey, number>>; // e.g. Nomad's Compass up to +0.90 Luck, Embalmer's Salt up to +1.00 Sell
@@ -230,6 +251,7 @@ export interface PermanentBuffData {
   id: string;
   name: string;
   source: string;
+  areaIds?: ProgressionAreaId[];
   description: string;
   flatStats: StatMap;
   boosts: Partial<Record<CoreStatKey, number>>;
@@ -361,6 +383,10 @@ export interface OptimizerRequest {
   minToughness: number;
   ownedOnlyMode: boolean;
   ownedItemIds: string[];
+  /** Unlocked progression areas; empty/undefined = All Areas (Endgame) */
+  unlockedAreas?: ProgressionAreaId[];
+  /** Enforce area-gated game systems (Pan Enchant, Shovel Enchant, 6★ Magma Forge, Frozen Peak Mutations) */
+  enforceAreaSystems?: boolean;
   pinned: PinnedSlots;
   buffs: BuffConfig;
 }

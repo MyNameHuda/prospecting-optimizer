@@ -37,10 +37,19 @@ import type {
   OptimizerMode,
   OptimizerRequest,
   PinnedSlots,
+  ProgressionAreaId,
   QualityTier,
   SavedBuildPreset,
   StatThreshold,
 } from "@/types/optimizer";
+import {
+  ALL_AREA_IDS,
+  AREA_META_BY_ID,
+  detectLinearStage,
+  getAreasUpToStage,
+  isAreaFilteringActive,
+  isPermanentBuffUnlocked,
+} from "@/lib/areas";
 import {
   ALL_CORE_STATS,
   DEFAULT_BUFF_CONFIG,
@@ -58,10 +67,34 @@ import {
   OptimizerSpotlightTour,
   WelcomeTourBanner,
 } from "@/components/tutorial/OptimizerTour";
+import { AreaProgressionSelector } from "./AreaProgressionSelector";
 import { cn, formatCash, formatStatNumber, STAT_META } from "@/lib/utils";
 
 const PRESETS_KEY = "prospecting_opt_presets_v2";
 const OWNED_KEY = "prospecting_opt_owned_v2";
+const AREAS_KEY = "prospecting_opt_areas_v1";
+
+function parseAreaQueryParam(raw: string | null): ProgressionAreaId[] | null {
+  if (!raw) return null;
+  const clean = raw.trim().toLowerCase();
+  if (clean === "all") return [];
+  if (clean.startsWith("stage:")) {
+    const n = Number(clean.slice(6));
+    if (n >= 1 && n <= 10) return getAreasUpToStage(n, false);
+  }
+  if (clean.includes(",")) {
+    const valid = clean
+      .split(",")
+      .map((s) => s.trim() as ProgressionAreaId)
+      .filter((id) => id in AREA_META_BY_ID);
+    return valid.length > 0 ? valid : null;
+  }
+  if (clean in AREA_META_BY_ID) {
+    const meta = AREA_META_BY_ID[clean as ProgressionAreaId];
+    return meta.isSpecial ? ALL_AREA_IDS : getAreasUpToStage(meta.stage, false);
+  }
+  return null;
+}
 
 type WorkspaceTab = "equipment" | "stats" | "museum" | "compare" | "presets";
 type BuffPreset = "gear" | "standard" | "full";
@@ -113,11 +146,18 @@ export function OptimizerWorkbench({
   const [allowDuplicateRings, setAllowDuplicateRings] = useState<boolean>(true);
   const [qualityTier, setQualityTier] = useState<QualityTier>("max6");
   const [includeMutations, setIncludeMutations] = useState<boolean>(true);
-  const [includeLimited, setIncludeLimited] = useState<boolean>(true);
+  const [includeLimited, setIncludeLimited] = useState<boolean>(
+    () => searchParams.get("limited") !== "0"
+  );
   const [minToughness, setMinToughness] = useState<number>(1);
   const [maxBudgetCash, setMaxBudgetCash] = useState<number | null>(null);
   const [ownedOnlyMode, setOwnedOnlyMode] = useState<boolean>(false);
   const [ownedItemIds, setOwnedItemIds] = useState<string[]>([]);
+  const [unlockedAreas, setUnlockedAreas] = useState<ProgressionAreaId[]>(() => {
+    const fromUrl = parseAreaQueryParam(searchParams.get("area"));
+    return fromUrl ?? [];
+  });
+  const [enforceAreaSystems, setEnforceAreaSystems] = useState<boolean>(true);
   const [inventoryModalOpen, setInventoryModalOpen] = useState<boolean>(false);
   const [advancedOpen, setAdvancedOpen] = useState<boolean>(false);
   const [tourOpen, setTourOpen] = useState<boolean>(
@@ -162,8 +202,31 @@ export function OptimizerWorkbench({
       if (savedP) setPresets(JSON.parse(savedP));
       const savedO = localStorage.getItem(OWNED_KEY);
       if (savedO) setOwnedItemIds(JSON.parse(savedO));
+      // Restore saved unlocked areas only when URL did not explicitly specify ?area=
+      if (!searchParams.get("area")) {
+        const savedA = localStorage.getItem(AREAS_KEY);
+        if (savedA) {
+          const parsed = JSON.parse(savedA);
+          if (Array.isArray(parsed)) {
+            const valid = parsed.filter(
+              (id): id is ProgressionAreaId =>
+                typeof id === "string" && id in AREA_META_BY_ID
+            );
+            setUnlockedAreas(valid);
+          }
+        }
+      }
     } catch {
       // ignore storage errors
+    }
+  }, [searchParams]);
+
+  const persistUnlockedAreas = useCallback((next: ProgressionAreaId[]) => {
+    setUnlockedAreas(next);
+    try {
+      localStorage.setItem(AREAS_KEY, JSON.stringify(next));
+    } catch {
+      // ignore
     }
   }, []);
 
@@ -257,6 +320,8 @@ export function OptimizerWorkbench({
       minToughness: debouncedMinToughness,
       ownedOnlyMode,
       ownedItemIds,
+      unlockedAreas,
+      enforceAreaSystems,
       pinned,
       buffs,
     }),
@@ -274,6 +339,8 @@ export function OptimizerWorkbench({
       debouncedMinToughness,
       ownedOnlyMode,
       ownedItemIds,
+      unlockedAreas,
+      enforceAreaSystems,
       pinned,
       buffs,
     ]
@@ -295,7 +362,18 @@ export function OptimizerWorkbench({
   const activeBuild: EvaluatedBuild = useMemo(() => {
     const baseChoice = top5Builds[selectedRankIdx] ?? top5Builds[0];
     if (!manualLoadout) return baseChoice;
-    const ev = evaluateLoadout(manualLoadout, buffs, dataset);
+    const areaRestricted = isAreaFilteringActive(unlockedAreas);
+    const unlockedSet = areaRestricted ? new Set(unlockedAreas) : null;
+    const effectiveBuffs = unlockedSet
+      ? {
+          ...buffs,
+          permanentBuffIds: buffs.permanentBuffIds.filter((id) => {
+            const pb = dataset.permanentBuffs.find((b) => b.id === id);
+            return !pb || isPermanentBuffUnlocked(pb, unlockedSet);
+          }),
+        }
+      : buffs;
+    const ev = evaluateLoadout(manualLoadout, effectiveBuffs, dataset);
     return {
       ...baseChoice,
       loadout: manualLoadout,
@@ -303,7 +381,7 @@ export function OptimizerWorkbench({
       derived: ev.derived,
       label: `${baseChoice.label} (Edited)`,
     };
-  }, [top5Builds, selectedRankIdx, manualLoadout, buffs, dataset]);
+  }, [top5Builds, selectedRankIdx, manualLoadout, buffs, dataset, unlockedAreas]);
 
   const highlightedStats: CoreStatKey[] = useMemo(() => {
     if (mode === "hybrid") {
@@ -390,6 +468,16 @@ export function OptimizerWorkbench({
     url.searchParams.set("stat", primaryStat);
     url.searchParams.set("pinType", "pan");
     url.searchParams.set("pinId", activeBuild.loadout.panId);
+    if (isAreaFilteringActive(unlockedAreas)) {
+      const linear = detectLinearStage(unlockedAreas);
+      if (linear && !linear.includeVoid) {
+        url.searchParams.set("area", `stage:${linear.stage}`);
+      } else {
+        url.searchParams.set("area", unlockedAreas.join(","));
+      }
+    } else {
+      url.searchParams.delete("area");
+    }
     try {
       await navigator.clipboard.writeText(url.toString());
       setCopiedFlag("link");
@@ -397,7 +485,7 @@ export function OptimizerWorkbench({
     } catch {
       // ignore
     }
-  }, [mode, primaryStat, activeBuild.loadout.panId]);
+  }, [mode, primaryStat, activeBuild.loadout.panId, unlockedAreas]);
 
   const copyDiscordSummary = useCallback(async () => {
     const l = activeBuild.loadout;
@@ -786,9 +874,22 @@ export function OptimizerWorkbench({
           </div>
         )}
 
-        {/* ROW 2: ESSENTIAL COMPACT RULES STRIP */}
+        {/* ROW 2: UNLOCKED PROGRESSION AREAS SELECTOR */}
         </div>
 
+        <AreaProgressionSelector
+          unlockedAreas={unlockedAreas}
+          enforceAreaSystems={enforceAreaSystems}
+          includeLimited={includeLimited}
+          qualityTier={qualityTier}
+          includeMutations={includeMutations}
+          dataset={dataset}
+          onChangeUnlockedAreas={persistUnlockedAreas}
+          onChangeEnforceAreaSystems={setEnforceAreaSystems}
+          onToggleIncludeLimited={setIncludeLimited}
+        />
+
+        {/* ROW 3: ESSENTIAL COMPACT RULES STRIP */}
         <div
           data-tour="rules"
           className="flex flex-col gap-2.5 border-t border-[#1e2330] pt-3 text-xs sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-4 sm:gap-y-2.5"

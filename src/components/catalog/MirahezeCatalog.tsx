@@ -1,11 +1,17 @@
 "use client";
 
 import { useDeferredValue, useMemo, useState } from "react";
-import { ExternalLink, Search, Sliders } from "lucide-react";
+import { ExternalLink, MapPin, Search, Sliders } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { RarityBadge } from "@/components/ui/Badges";
-import type { Locale, MirahezeDataset, RarityTier } from "@/types/optimizer";
+import type {
+  Locale,
+  MirahezeDataset,
+  ProgressionAreaId,
+  RarityTier,
+} from "@/types/optimizer";
+import { ALL_PROGRESSION_AREAS, AREA_META_BY_ID } from "@/lib/areas";
 import { cn, formatCash } from "@/lib/utils";
 
 type CatalogTab =
@@ -31,6 +37,7 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
     "all" | "ring" | "necklace" | "charm"
   >("all");
   const [rarityFilter, setRarityFilter] = useState<RarityTier | "all">("all");
+  const [areaFilter, setAreaFilter] = useState<ProgressionAreaId | "all">("all");
   const [hideLimited, setHideLimited] = useState(false);
 
   const q = deferredQuery.trim().toLowerCase();
@@ -80,10 +87,19 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
         if (hideLimited && e.isLimited) return false;
         if (slotFilter !== "all" && e.slot !== slotFilter) return false;
         if (rarityFilter !== "all" && e.rarity !== rarityFilter) return false;
+        if (areaFilter !== "all" && e.minAreaId !== areaFilter) return false;
         if (!q) return true;
         return (searchIndex.equipment.get(e.id) ?? "").includes(q);
       }),
-    [dataset.equipment, searchIndex.equipment, hideLimited, slotFilter, rarityFilter, q]
+    [
+      dataset.equipment,
+      searchIndex.equipment,
+      hideLimited,
+      slotFilter,
+      rarityFilter,
+      areaFilter,
+      q,
+    ]
   );
 
   const filteredPans = useMemo(
@@ -91,12 +107,13 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
       dataset.pans.filter(
         (p) =>
           (!hideLimited || !p.isLimited) &&
+          (areaFilter === "all" || (p.areaIds ?? []).includes(areaFilter)) &&
           (!q ||
             p.name.toLowerCase().includes(q) ||
             p.passiveText.toLowerCase().includes(q) ||
             p.location.toLowerCase().includes(q))
       ),
-    [dataset.pans, hideLimited, q]
+    [dataset.pans, hideLimited, areaFilter, q]
   );
 
   const filteredShovels = useMemo(
@@ -104,12 +121,13 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
       dataset.shovels.filter(
         (s) =>
           (!hideLimited || !s.isLimited) &&
+          (areaFilter === "all" || (s.areaIds ?? []).includes(areaFilter)) &&
           (!q ||
             s.name.toLowerCase().includes(q) ||
             s.passiveText.toLowerCase().includes(q) ||
             s.location.toLowerCase().includes(q))
       ),
-    [dataset.shovels, hideLimited, q]
+    [dataset.shovels, hideLimited, areaFilter, q]
   );
 
   const filteredMuseumOres = useMemo(
@@ -117,10 +135,20 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
       dataset.museumOres.filter((o) => {
         if (hideLimited && o.isLimited) return false;
         if (rarityFilter !== "all" && o.rarity !== rarityFilter) return false;
+        if (areaFilter !== "all" && !(o.areaIds ?? []).includes(areaFilter)) {
+          return false;
+        }
         if (!q) return true;
         return (searchIndex.museumOres.get(o.id) ?? "").includes(q);
       }),
-    [dataset.museumOres, searchIndex.museumOres, hideLimited, rarityFilter, q]
+    [
+      dataset.museumOres,
+      searchIndex.museumOres,
+      hideLimited,
+      rarityFilter,
+      areaFilter,
+      q,
+    ]
   );
 
   return (
@@ -232,10 +260,36 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
             </select>
           )}
 
+          {(tab === "equipment" ||
+            tab === "pans" ||
+            tab === "shovels" ||
+            tab === "museumOres") && (
+            <select
+              value={areaFilter}
+              onChange={(e) =>
+                setAreaFilter(e.target.value as ProgressionAreaId | "all")
+              }
+              className="min-h-[40px] w-full rounded-lg border border-[#242938] bg-[#12151e] px-3 py-2 text-xs text-[#d1d5e2] sm:min-h-0 sm:w-auto"
+            >
+              <option value="all">
+                {locale === "id" ? "Semua Area" : "All Areas"}
+              </option>
+              {ALL_PROGRESSION_AREAS.map((a) => (
+                <option key={a.id} value={a.id}>
+                  {a.name[locale]}
+                </option>
+              ))}
+            </select>
+          )}
+
           <label
             className={cn(
               "flex min-h-[40px] cursor-pointer items-center gap-2 rounded-lg border border-[#242938] bg-[#12151e] px-3 py-2 text-xs text-[#c5cbdc] sm:min-h-0",
-              tab === "equipment" && "col-span-2 sm:col-span-1"
+              tab !== "equipment" &&
+                tab !== "museumOres" &&
+                tab !== "pans" &&
+                tab !== "shovels" &&
+                "col-span-2 sm:col-span-1"
             )}
           >
             <input
@@ -272,6 +326,12 @@ export function MirahezeCatalog({ dataset }: { dataset: MirahezeDataset }) {
                     {eq.maxCopies === 1 && eq.slot === "ring" && (
                       <span className="rounded bg-[#242938] px-1.5 py-0.5 font-mono text-[10px] text-[#9ca3b8]">
                         1-Only
+                      </span>
+                    )}
+                    {eq.minAreaId && !eq.isLimited && (
+                      <span className="inline-flex items-center gap-1 rounded bg-[#181c27] px-1.5 py-0.5 font-mono text-[10px] text-[#a5acc0]">
+                        <MapPin className="h-2.5 w-2.5 text-[#e5a93b]" />
+                        {AREA_META_BY_ID[eq.minAreaId].shortName[locale]}
                       </span>
                     )}
                   </div>

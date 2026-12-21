@@ -9,6 +9,7 @@ import type {
   OptimizerRequest,
   PanData,
   PanEnchantData,
+  ProgressionAreaId,
   RarityTier,
   ShovelData,
   ShovelEnchantData,
@@ -22,6 +23,16 @@ import {
   getDatasetIndex,
   resolveStatRange,
 } from "./stat-engine.ts";
+import {
+  getAreaSystemUnlocks,
+  isEquipmentUnlocked,
+  isMuseumOreUnlocked,
+  isPanUnlocked,
+  isPermanentBuffUnlocked,
+  isRuneUnlocked,
+  isShovelUnlocked,
+  isTrinketUnlocked,
+} from "./areas.ts";
 
 /**
  * ============================================================================
@@ -172,12 +183,13 @@ function buildEquipVariant(
 export function optimizeMuseumSlots(
   req: OptimizerRequest,
   weightsVec: Float64Array,
-  dataset: MirahezeDataset
+  dataset: MirahezeDataset,
+  unlockedSet: Set<ProgressionAreaId> | null = null
 ): MuseumSlotSelection[] {
   if (!req.buffs.includeMuseum) return [];
   const tierCounts = dataset.museumSlotTiers[req.buffs.museumTier];
   const validOres = dataset.museumOres.filter(
-    (o) => req.includeLimited || !o.isLimited
+    (o) => (req.includeLimited || !o.isLimited) && isMuseumOreUnlocked(o, unlockedSet)
   );
   const validMods = dataset.museumModifiers.filter(
     (m) => m.stats.length > 0 && (req.includeLimited || !m.isLimited)
@@ -237,7 +249,8 @@ export function optimizeMuseumSlots(
 function optimizeRunes(
   req: OptimizerRequest,
   weightsVec: Float64Array,
-  dataset: MirahezeDataset
+  dataset: MirahezeDataset,
+  unlockedSet: Set<ProgressionAreaId> | null = null
 ): string[] {
   if (!req.buffs.includeRunes || req.buffs.runeSlots <= 0) return [];
   const pinnedRunes = req.pinned.runeIds ?? [];
@@ -247,6 +260,7 @@ function optimizeRunes(
   for (let i = 0; i < dataset.runes.length; i++) {
     const r = dataset.runes[i];
     if (chosen.includes(r.id)) continue;
+    if (!isRuneUnlocked(r, unlockedSet)) continue;
     if (r.disablesModifiers && !req.buffs.allowPurityRune) continue;
     if (r.condition === "night" && !req.buffs.isNightTime) continue;
     if (r.condition === "sunlight" && !req.buffs.isSunlight) continue;
@@ -286,8 +300,34 @@ function solveFastCombination(
   dataset: MirahezeDataset,
   opts: SolverOptions = {}
 ): EvaluatedBuild | null {
+  const unlockFlags = getAreaSystemUnlocks(
+    baseReq.unlockedAreas,
+    baseReq.enforceAreaSystems !== false
+  );
+  const unlockedSet =
+    unlockFlags.isRestricted && baseReq.unlockedAreas
+      ? new Set<ProgressionAreaId>(baseReq.unlockedAreas)
+      : null;
+
+  const idx = getDatasetIndex(dataset);
+
+  // Filter permanent buffs to those reachable in unlocked areas so early-game evaluations match reality
+  const filteredPermBuffIds = unlockedSet
+    ? baseReq.buffs.permanentBuffIds.filter((id) => {
+        const pb = idx.permanentBuffs.get(id);
+        return !pb || isPermanentBuffUnlocked(pb, unlockedSet);
+      })
+    : baseReq.buffs.permanentBuffIds;
+
+  const effectiveQuality =
+    !unlockFlags.magmaForge6StarUnlocked && baseReq.qualityTier === "max6"
+      ? "max5"
+      : baseReq.qualityTier;
+
   const req: OptimizerRequest = {
     ...baseReq,
+    qualityTier: effectiveQuality,
+    includeMutations: unlockFlags.mutationsUnlocked && baseReq.includeMutations,
     includeLimited: opts.overrideIncludeLimited ?? baseReq.includeLimited,
     maxBudgetCash:
       opts.overrideMaxBudgetCash !== undefined
@@ -295,6 +335,9 @@ function solveFastCombination(
         : baseReq.maxBudgetCash,
     allowDuplicateRings:
       opts.overrideAllowDuplicateRings ?? baseReq.allowDuplicateRings,
+    buffs: unlockedSet
+      ? { ...baseReq.buffs, permanentBuffIds: filteredPermBuffIds }
+      : baseReq.buffs,
   };
 
   const weightsVec = getNormalizedWeightsVec(req);
@@ -304,7 +347,6 @@ function solveFastCombination(
     weightsVec[2] += 0.14; // dig_strength
   }
 
-  const idx = getDatasetIndex(dataset);
   const ownedSet = new Set(req.ownedItemIds);
   const canUse = (id: string, isLimited: boolean, price: number, currency: string) => {
     if (!req.includeLimited && isLimited) return false;
@@ -319,7 +361,8 @@ function solveFastCombination(
   const rawPans = dataset.pans.filter(
     (p) =>
       req.pinned.panId === p.id ||
-      (canUse(p.id, p.isLimited, p.price, p.currency) &&
+      (isPanUnlocked(p, unlockedSet) &&
+        canUse(p.id, p.isLimited, p.price, p.currency) &&
         !(opts.excludedPanIds ?? []).includes(p.id))
   );
   const usablePans = rawPans.length > 0 ? rawPans : [dataset.pans[0]];
@@ -354,12 +397,14 @@ function solveFastCombination(
 
   const usablePanEnchants: (PanEnchantData | null)[] = req.pinned.panEnchantId
     ? [idx.panEnchants.get(req.pinned.panEnchantId) ?? null]
-    : [
-        null,
-        ...dataset.panEnchants.filter(
-          (e) => !(opts.excludedPanEnchantIds ?? []).includes(e.id)
-        ),
-      ];
+    : !unlockFlags.panEnchantsUnlocked
+      ? [null]
+      : [
+          null,
+          ...dataset.panEnchants.filter(
+            (e) => !(opts.excludedPanEnchantIds ?? []).includes(e.id)
+          ),
+        ];
 
   const panPairs: PanPairVec[] = [];
   for (const p of candPans) {
@@ -386,11 +431,20 @@ function solveFastCombination(
   let usableShovels = dataset.shovels.filter(
     (s) =>
       req.pinned.shovelId === s.id ||
-      (canUse(s.id, s.isLimited, s.price, s.currency) &&
+      (isShovelUnlocked(s, unlockedSet) &&
+        canUse(s.id, s.isLimited, s.price, s.currency) &&
         s.toughness >= req.minToughness)
   );
   if (usableShovels.length === 0) {
-    usableShovels = dataset.shovels.filter((s) => req.includeLimited || !s.isLimited);
+    // Graceful fallback: relax toughness/budget within unlocked areas first, never leak locked endgame shovels!
+    usableShovels = dataset.shovels.filter(
+      (s) =>
+        isShovelUnlocked(s, unlockedSet) &&
+        (req.includeLimited || !s.isLimited)
+    );
+  }
+  if (usableShovels.length === 0) {
+    usableShovels = [dataset.shovels[0]];
   }
   const candShovels = req.pinned.shovelId
     ? usableShovels.filter((s) => s.id === req.pinned.shovelId)
@@ -408,16 +462,18 @@ function solveFastCombination(
 
   const usableShvEnchants: (ShovelEnchantData | null)[] = req.pinned.shovelEnchantId
     ? [idx.shovelEnchants.get(req.pinned.shovelEnchantId) ?? null]
-    : [
-        null,
-        ...dataset.shovelEnchants.filter(
-          (e) =>
-            e.flatToughness ||
-            e.conditionalBoosts ||
-            e.digStrengthCritMult ||
-            e.mythicExoticDupChance
-        ),
-      ];
+    : !unlockFlags.shovelEnchantsUnlocked
+      ? [null]
+      : [
+          null,
+          ...dataset.shovelEnchants.filter(
+            (e) =>
+              e.flatToughness ||
+              e.conditionalBoosts ||
+              e.digStrengthCritMult ||
+              e.mythicExoticDupChance
+          ),
+        ];
 
   const shovelPairs: ShovelPairVec[] = [];
   for (const s of candShovels) {
@@ -453,7 +509,9 @@ function solveFastCombination(
     const items = dataset.equipment.filter(
       (e) =>
         e.slot === slot &&
-        (pinnedSet.has(e.id) || canUse(e.id, e.isLimited, e.price, e.currency))
+        (pinnedSet.has(e.id) ||
+          (isEquipmentUnlocked(e, unlockedSet) &&
+            canUse(e.id, e.isLimited, e.price, e.currency)))
     );
     const variants: EquipVariantVec[] = [];
     for (const item of items) {
@@ -532,8 +590,8 @@ function solveFastCombination(
   );
 
   // 4. Museum & Runes & Static Buff Pools (Pre-computed ONCE!)
-  const museumSlots = optimizeMuseumSlots(req, weightsVec, dataset);
-  const runeIds = optimizeRunes(req, weightsVec, dataset);
+  const museumSlots = optimizeMuseumSlots(req, weightsVec, dataset, unlockedSet);
+  const runeIds = optimizeRunes(req, weightsVec, dataset, unlockedSet);
 
   const staticFlats = new Float64Array(9);
   const staticBoosts = new Float64Array(9);
@@ -644,6 +702,7 @@ function solveFastCombination(
           null,
           ...dataset.trinkets.filter(
             (t) =>
+              isTrinketUnlocked(t, unlockedSet) &&
               (req.includeLimited || !t.isLimited) &&
               (t.boosts || t.avgLuckMultiplier || t.flatLuckEstimate)
           ),
@@ -743,7 +802,11 @@ function solveFastCombination(
     } else {
       score =
         totalsBuf[primaryIdx] +
-        (totalsBuf[0] * 0.0001 + totalsBuf[1] * 0.00005 + totalsBuf[6] * 0.00005) /
+        (totalsBuf[0] * 0.0001 +
+          totalsBuf[1] * 0.00005 +
+          totalsBuf[2] * 0.00005 +
+          totalsBuf[6] * 0.00005 +
+          shvP.toughness * 0.0001) /
           100;
     }
 
@@ -903,7 +966,11 @@ function solveFastCombination(
 
     // Fast Museum Threshold Repair (ONLY when thresholds are active and not yet met!)
     if (hasThresholds && req.buffs.includeMuseum && museumSlots.length > 0 && bestScore < 0) {
-      const validOres = dataset.museumOres.filter((o) => req.includeLimited || !o.isLimited);
+      const validOres = dataset.museumOres.filter(
+        (o) =>
+          (req.includeLimited || !o.isLimited) &&
+          isMuseumOreUnlocked(o, unlockedSet)
+      );
       for (let mIdx = 0; mIdx < museumSlots.length; mIdx++) {
         const slot = museumSlots[mIdx];
         const oldOre = idx.museumOres.get(slot.oreId);
@@ -1048,18 +1115,22 @@ export function generateTop5Builds(
   const topCost = best?.derived.estimatedCashCost ?? 0;
   const budgetCap =
     req.maxBudgetCash !== null
-      ? Math.max(5_000_000, Math.floor(req.maxBudgetCash * 0.25))
+      ? Math.max(2_000, Math.floor(req.maxBudgetCash * 0.35))
       : topCost > 10_000_000_000_000
         ? 1_000_000_000_000
         : topCost > 50_000_000_000
           ? 10_000_000_000
-          : 500_000_000;
+          : topCost > 1_000_000_000
+            ? 250_000_000
+            : topCost > 10_000_000
+              ? Math.floor(topCost * 0.35)
+              : Math.max(1_000, Math.floor(topCost * 0.4));
   const budgetBuild = solveFastCombination(req, dataset, {
     overrideMaxBudgetCash: budgetCap,
   });
   pushIfUnique(budgetBuild, "#4 Budget Progression", "budget_efficient", {
-    en: "High-efficiency build at a fraction of the cash cost for mid-to-late progression.",
-    id: "Build hemat biaya dengan performa tinggi untuk progres mid-to-late game.",
+    en: "High-efficiency build at a fraction of the cash cost for smoother progression.",
+    id: "Build hemat biaya dengan performa tinggi untuk progres yang lebih cepat.",
   });
 
   const balanced = solveFastCombination(req, dataset, {
@@ -1075,14 +1146,16 @@ export function generateTop5Builds(
     : [];
   const triedPans: string[] = best ? [best.loadout.panId] : [];
 
-  while (results.length < 5 && triedEnchants.length < 6) {
+  let fallbackAttempts = 0;
+  while (results.length < 5 && fallbackAttempts < 6) {
+    fallbackAttempts++;
     const alt = solveFastCombination(req, dataset, {
       excludedPanEnchantIds: triedEnchants,
-      excludedPanIds: !req.pinned.panId && triedPans.length < 3 ? triedPans : [],
+      excludedPanIds: !req.pinned.panId && triedPans.length < 4 ? triedPans : [],
     });
     if (!alt) break;
     if (alt.loadout.panEnchantId) triedEnchants.push(alt.loadout.panEnchantId);
-    triedPans.push(alt.loadout.panId);
+    if (!triedPans.includes(alt.loadout.panId)) triedPans.push(alt.loadout.panId);
     const rankNum = results.length + 1;
     pushIfUnique(alt, `#${rankNum} Alternative Combo`, "custom_alt", {
       en: "Distinct Pan / Enchant / Jewelry combination for flexible playstyle or inventory.",
